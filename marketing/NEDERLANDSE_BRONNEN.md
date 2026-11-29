@@ -486,3 +486,12 @@ Geen herinneringsreeks: hooguit één reactie afwachten; wie niet reageert krijg
 - Let op: de App Store-link heet sinds 1.4 **apps.apple.com/nl/app/duski-witte-ruis-slaap/id6806373286** (iTunes-lookup
   28 november 2026); de oude "duski-by-the-it-crowd"-link werkt nog, maar gebruik voortaan de nieuwe.
 - Kandidaat voor een volgende run: **Vereniging Groot Gezin** (grootgezin.nl; adres en regels nog controleren).
+
+## Ronde 29 november 2026 — geen NL-mail
+- **Vereniging Groot Gezin** (grootgezin.nl): de site gaf een time-out (DNS werkt, server reageert niet) → niet
+  gemaild, volgende run opnieuw proberen.
+- **Care4Neo** (patiëntenvereniging voor te vroeg, te klein en ziek geboren baby's; tijdschrift Kleine Maatjes,
+  nieuwsbrief) ⛔: algemene adressen info@ en communicatie@care4neo.nl, maar bedrijven komen in beeld via een betaald
+  partnership (€ 2.500 per jaar, contact via de partnershipmanager) → telt als betaald kanaal, niet gemaild. Bovendien
+  gevoelige doelgroep (medisch kwetsbare baby's).
+- Deze run is Duski daarom internationaal gegaan (iPhone Life, zie `SOCIAL_EN_MEER.md`).

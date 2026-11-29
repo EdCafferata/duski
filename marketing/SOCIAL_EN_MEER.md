@@ -675,3 +675,18 @@ Eerst de checklist in dit bestand nagelopen: iPhone in Canada stond er nog niet 
   zonder reactie.
 - Kandidaat voor een volgende run: een **NL-ouderkanaal** (al een paar runs alleen Engelstalig iOS-nieuws gedaan) of
   **9to5Mac Indie App Spotlight** (Engelse UI is nu live; route en regels nog controleren in de checklist).
+
+## Ronde 29 november 2026 — Engelstalig iOS-nieuws
+- [x] **iPhone Life** (VS, Apple-tips-magazine van Mango Life Media, digitaal magazine + iphonelife.com + podcast):
+  de contactpagina (iphonelife.com/contactus) noemt apart **reviews@iphonelife.com** voor "Review Requests", los van
+  tips@, media@ en sales@ (advertenties, niet gebruikt). Geen verbod op app-pitches, zelfpromotie of AI-content
+  gevonden. Gemaild op 29 november 2026 via het SMTP-script. **Eerste contact.** Inhoud: geluiden live op het toestel
+  gegenereerd, "Voor jou"-mix per leeftijd (altijd gratis), eigen mix uit 29 lagen met volume per laag, sleeptimer met
+  fade-out en doorspelen met vergrendeld scherm, babymodus met begrensd volume, geen account/reclame/tracking, offline,
+  8 talen (Engelse UI en v1.4 gecontroleerd via de iTunes-lookup), gratis download + Premium met 30 dagen proef, App
+  Store (US, nieuwe link `duski-white-noise-sleep`) + Google Play, aanbod van een promocode, "not a paid promotion or an
+  advertising request", met afmeldregel. Niet nog eens mailen zonder reactie.
+- NL-kant deze run: **Vereniging Groot Gezin** (grootgezin.nl) gaf een time-out (site onbereikbaar) → volgende run
+  opnieuw proberen. **Care4Neo** (vroeggeboren baby's, info@care4neo.nl) ⛔: zichtbaarheid voor bedrijven loopt via een
+  betaald partnership (€ 2.500/jaar) → betaald kanaal, niet gemaild. Zie ook `NEDERLANDSE_BRONNEN.md`.
+- Kandidaat voor een volgende run: Vereniging Groot Gezin (opnieuw proberen) of een ander NL-ouderkanaal.
