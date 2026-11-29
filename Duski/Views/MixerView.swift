@@ -39,6 +39,15 @@ struct MixerView: View {
 
                     VoorJouKaart(groep: leeftijdsGroep, mixer: mixer)
 
+                    // Direct onder "Voor jou" zodat je niet hoeft te scrollen (#7).
+                    SlaapTimerKaart(
+                        timer: slaapTimer,
+                        mixer: mixer,
+                        toontScreensaverKnop: !mixer.actieveOpties.isEmpty,
+                        onScreensaver: { toontScreensaver = true }
+                    )
+                    .id("timer")
+
                     ForEach(GeluidCategorie.allCases) { categorie in
                         VStack(alignment: .leading, spacing: 12) {
                             Text(categorie.titel)
@@ -60,25 +69,7 @@ struct MixerView: View {
                         }
                     }
 
-                    SlaapTimerKaart(
-                        timer: slaapTimer,
-                        mixer: mixer,
-                        toontScreensaverKnop: !mixer.actieveOpties.isEmpty,
-                        onScreensaver: { toontScreensaver = true }
-                    )
-                    .id("timer")
 
-                    // Handmatige beoordeelknop (#1). Apple raadt voor een knop de
-                    // write-review-link aan; de automatische vraag (requestReview)
-                    // blijft daarnaast in ContentView/BeoordelingsVerzoek.
-                    Link(destination: URL(string: "https://apps.apple.com/app/id6806373286?action=write-review")!) {
-                        Label("Beoordeel Duski", systemImage: "star")
-                            .font(.footnote.weight(.semibold))
-                            .foregroundStyle(.secondary)
-                    }
-                    .tint(.secondary)
-                    .frame(maxWidth: .infinity)
-                    .padding(.top, 8)
                 }
                 .padding()
             }
@@ -89,7 +80,7 @@ struct MixerView: View {
                 if let minuten = Demo.tekst("demoTimer").flatMap(Int.init) {
                     slaapTimer.start(minuten: minuten, mixer: mixer)
                     try? await Task.sleep(for: .seconds(0.6))
-                    scroller.scrollTo("timer", anchor: .bottom)
+                    scroller.scrollTo("timer", anchor: .center)
                 }
                 if Demo.tekst("demoScreensaver") != nil { toontScreensaver = true }
             }

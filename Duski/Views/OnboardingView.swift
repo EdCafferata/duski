@@ -20,7 +20,7 @@ struct OnboardingView: View {
                     .font(.title3)
                     .foregroundStyle(.secondary)
             }
-            .padding(.top, 40)
+            .padding(.top, 24)
 
             VStack(spacing: 14) {
                 ForEach(LeeftijdsGroep.allCases) { groep in
@@ -41,7 +41,22 @@ struct OnboardingView: View {
             }
             .padding(.horizontal, 24)
 
-            Spacer()
+            // Spacer + link zonder de VStack-spacing van 32, anders past het
+            // scherm niet meer op een iPhone SE (667 pt).
+            VStack(spacing: 0) {
+            Spacer(minLength: 8)
+
+            // Handmatige beoordeelknop (#1), sinds #7 hier i.p.v. onderaan de mixer.
+            // Apple raadt voor een knop de write-review-link aan; de automatische
+            // vraag (requestReview) blijft in ContentView/BeoordelingsVerzoek.
+            Link(destination: URL(string: "https://apps.apple.com/app/id6806373286?action=write-review")!) {
+                Label("Beoordeel Duski", systemImage: "star")
+                    .font(.footnote.weight(.semibold))
+                    .foregroundStyle(.secondary)
+            }
+            .tint(.secondary)
+            .padding(.bottom, 8)
+            }
         }
     }
 }
