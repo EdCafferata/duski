@@ -55,10 +55,12 @@ struct MixerView: View {
 
                     if !favorieteOpties.isEmpty {
                         geluidRij(titel: String(localized: "Favorieten"), emoji: "⭐️", opties: favorieteOpties)
+                            .id("favorieten")
                     }
 
                     ForEach(GeluidBibliotheek.rijen) { rij in
                         geluidRij(titel: rij.titel, emoji: rij.emoji, opties: rij.opties)
+                            .id(rij.id)
                     }
                 }
                 .padding()
@@ -75,6 +77,11 @@ struct MixerView: View {
                     scroller.scrollTo("timer", anchor: .center)
                 }
                 if Demo.tekst("demoScreensaver") != nil { toontScreensaver = true }
+                if let tekst = Demo.tekst("demoZoek") { zoekTekst = tekst }
+                if let rij = Demo.tekst("demoRij") {
+                    try? await Task.sleep(for: .seconds(0.6))
+                    scroller.scrollTo(rij, anchor: .top)
+                }
             }
             }
             .navigationTitle(Text(verbatim: "\(leeftijdsGroep.emoji) \(leeftijdsGroep.titel)"))
