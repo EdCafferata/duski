@@ -68,6 +68,8 @@ ALLE_RIJEN = RIJEN + [MIX]
 ids = [g["id"] for r in ALLE_RIJEN for g in r["geluiden"]]
 dubbel = {i for i in ids if ids.count(i) > 1}
 assert not dubbel, f"dubbele ids: {dubbel}"
+import re
+assert all(re.fullmatch(r"[a-z0-9_]+", i) for i in ids), [i for i in ids if not re.fullmatch(r"[a-z0-9_]+", i)]
 gratis = [g["id"] for r in ALLE_RIJEN for g in r["geluiden"] if not g["premium"]]
 assert sorted(gratis) == ["hartslag", "klankschaal", "regen", "wit"], gratis
 for r in ALLE_RIJEN:
