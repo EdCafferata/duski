@@ -3,38 +3,38 @@
   [
    "bruin",
    "baarmoeder",
-   0.54
+   0.55
   ],
   [
-   "bruin",
-   "vliegtuigcabine",
-   0.6
+   "vuur_strand",
+   "mix_roze__water_branding",
+   0.62
   ]
  ],
  "naaste": {
   "wit": [
    "mix_wit__golven",
-   1.26
+   1.12
   ],
   "roze": [
    "vuur",
-   1.05
+   1.09
   ],
   "bruin": [
    "baarmoeder",
-   0.54
+   0.55
   ],
   "grijs": [
    "mix_grijs__regen",
-   2.13
+   1.3
   ],
   "blauw": [
    "ruis_wit_helder",
-   2.22
+   2.21
   ],
   "ruis_wit_zacht": [
    "stofzuiger",
-   1.7
+   1.61
   ],
   "ruis_wit_helder": [
    "ruis_4000",
@@ -98,7 +98,7 @@
   ],
   "ruis_golvend_wit": [
    "weer_onweer_dichtbij",
-   2.46
+   2.44
   ],
   "ruis_golvend_bruin": [
    "ruis_brom",
@@ -118,7 +118,7 @@
   ],
   "ruis_tv": [
    "mix_baarmoeder__wit",
-   1.82
+   1.75
   ],
   "ruis_cassette": [
    "ruis_8000",
@@ -134,7 +134,7 @@
   ],
   "ruis_roze_bruin": [
    "vliegtuigcabine",
-   0.93
+   0.98
   ],
   "ruis_wit_bruin": [
    "vuur_stoomlocomotief",
@@ -158,7 +158,7 @@
   ],
   "regen": [
    "mix_regen__huis_staande_klok",
-   1.32
+   1.31
   ],
   "regen_motregen": [
    "regen_zomer",
@@ -222,7 +222,7 @@
   ],
   "regen_goot": [
    "regen_tent",
-   2.54
+   2.55
   ],
   "regen_druppelgoot": [
    "regen_gestaag",
@@ -282,7 +282,7 @@
   ],
   "regen_fijn": [
    "regen",
-   3.13
+   3.11
   ],
   "regen_tuin": [
    "regen_ochtend",
@@ -290,7 +290,7 @@
   ],
   "regen_regenpijp": [
    "mix_beek__natuur_krekels",
-   1.18
+   1.26
   ],
   "regen_ochtend": [
    "regen_raam",
@@ -298,7 +298,7 @@
   ],
   "regen_onweer_ver": [
    "mix_baarmoeder__regen",
-   1.26
+   1.2
   ],
   "regen_schuur": [
    "regen_veranda",
@@ -310,11 +310,11 @@
   ],
   "golven": [
    "weer_storm",
-   1.38
+   1.3
   ],
   "beek": [
    "mix_beek__vuur",
-   1.57
+   1.51
   ],
   "water_branding": [
    "water_golven_rotsen",
@@ -346,7 +346,7 @@
   ],
   "water_waterval": [
    "mix_vliegtuigcabine__roze",
-   1.09
+   1.23
   ],
   "water_kleine_waterval": [
    "water_douche",
@@ -406,7 +406,7 @@
   ],
   "water_regen_zee": [
    "vuur_regen",
-   1.8
+   1.74
   ],
   "water_baai": [
    "weer_zeilen",
@@ -453,7 +453,7 @@
    3.46
   ],
   "water_leiding": [
-   "mix_klankschaal__ruis_groen",
+   "ruis_500",
    3.24
   ],
   "wind": [
@@ -462,7 +462,7 @@
   ],
   "onweer": [
    "mix_onweer__huis_staande_klok",
-   1.07
+   0.87
   ],
   "weer_bries": [
    "weer_fluitend",
@@ -494,7 +494,7 @@
   ],
   "weer_bladeren": [
    "mix_regen__golven",
-   1.97
+   1.98
   ],
   "weer_raam": [
    "weer_fluitend",
@@ -510,11 +510,11 @@
   ],
   "weer_onweer_dichtbij": [
    "regen_gestaag",
-   1.43
+   1.58
   ],
   "weer_zomeronweer": [
    "mix_regen__bruin",
-   1.19
+   1.15
   ],
   "weer_donder_rommel": [
    "reis_schip",
@@ -538,7 +538,7 @@
   ],
   "weer_toendra": [
    "mix_grijs__regen",
-   2.25
+   2.42
   ],
   "weer_tent_wind": [
    "reis_snelweg",
@@ -597,8 +597,8 @@
    1.61
   ],
   "weer_regen_wind_nacht": [
-   "weer_zomeronweer",
-   1.63
+   "water_kiezelstrand",
+   1.7
   ],
   "weer_warme_wind": [
    "water_kalme_zee",
@@ -702,7 +702,7 @@
   ],
   "natuur_boerderij": [
    "mix_bachair__golven",
-   4.79
+   4.75
   ],
   "natuur_schapen": [
    "natuur_koekoek",
@@ -738,7 +738,7 @@
   ],
   "natuur_avond": [
    "mix_natuur_krekels__vuur",
-   3.96
+   3.99
   ],
   "natuur_wolven": [
    "natuur_ganzen",
@@ -753,8 +753,8 @@
    4.33
   ],
   "natuur_kolibrie": [
-   "bruin",
-   2.38
+   "huis_luidruchtige_fan",
+   2.61
   ],
   "natuur_grot": [
    "vuur_houtkachel",
@@ -762,7 +762,7 @@
   ],
   "vuur": [
    "roze",
-   1.05
+   1.09
   ],
   "vuur_haard": [
    "vuur_boerderij",
@@ -786,15 +786,15 @@
   ],
   "vuur_regen": [
    "mix_trein__regen_nacht",
-   1.31
+   1.33
   ],
   "vuur_wind": [
    "vuur_strand",
-   1.4
+   1.28
   ],
   "vuur_strand": [
    "mix_roze__water_branding",
-   0.71
+   0.62
   ],
   "vuur_sneeuw": [
    "mix_vuur_haard__regen_raam",
@@ -802,7 +802,7 @@
   ],
   "vuur_kampbos": [
    "mix_natuur_krekels__vuur",
-   1.3
+   1.33
   ],
   "vuur_smidse": [
    "weer_lente",
@@ -862,7 +862,7 @@
   ],
   "vuur_steppe": [
    "mix_natuur_krekels__vuur",
-   1.94
+   2.0
   ],
   "vuur_stoomlocomotief": [
    "regen_onweer_ver",
@@ -882,23 +882,23 @@
   ],
   "baarmoeder": [
    "bruin",
-   0.54
+   0.55
   ],
   "ademhaling": [
    "water_branding",
-   1.23
+   0.9
   ],
   "sussen": [
    "vuur_grill",
-   4.45
+   4.44
   ],
   "fohn": [
    "mix_fohn__hartslag",
-   1.82
+   1.71
   ],
   "stofzuiger": [
    "ruis_wit_zacht",
-   1.7
+   1.61
   ],
   "lichaam_hart_rust": [
    "lichaam_hart_diep",
@@ -922,7 +922,7 @@
   ],
   "lichaam_hart_regen": [
    "mix_autorijden__regen_zacht",
-   2.1
+   2.2
   ],
   "lichaam_hart_wit": [
    "lichaam_hart_regen",
@@ -934,7 +934,7 @@
   ],
   "lichaam_baarmoeder_zacht": [
    "mix_hartslag__baarmoeder",
-   1.73
+   1.67
   ],
   "lichaam_sussen_zacht": [
    "lichaam_sussen_lang",
@@ -948,7 +948,7 @@
    "weer_sneeuwstorm",
    2.37
   ],
-  "lichaam_neuriën": [
+  "lichaam_neurien": [
    "toon_puls_iso",
    8.51
   ],
@@ -1014,7 +1014,7 @@
   ],
   "lichaam_ventilator_baby": [
    "ventilator",
-   1.34
+   1.6
   ],
   "lichaam_kraamkamer": [
    "reis_tunnel",
@@ -1022,7 +1022,7 @@
   ],
   "lichaam_sussen_hart": [
    "mix_lichaam_hart_moeder__sussen",
-   3.56
+   3.57
   ],
   "lichaam_fohn_zacht": [
    "ruis_focus",
@@ -1030,7 +1030,7 @@
   ],
   "ventilator": [
    "lichaam_ventilator_baby",
-   1.34
+   1.6
   ],
   "klok": [
    "water_kraan",
@@ -1041,8 +1041,8 @@
    0.88
   ],
   "huis_ventilator_hoog": [
-   "huis_trommel",
-   1.95
+   "mix_beek__wind",
+   1.92
   ],
   "huis_plafondventilator": [
    "natuur_kat",
@@ -1089,8 +1089,8 @@
    1.96
   ],
   "huis_bladeren_boek": [
-   "mix_onweer__huis_staande_klok",
-   2.44
+   "lichaam_sussen_lang",
+   2.48
   ],
   "huis_bibliotheek": [
    "reis_metro",
@@ -1186,15 +1186,15 @@
   ],
   "trein": [
    "mix_huis_staande_klok__vuur",
-   1.57
+   1.61
   ],
   "vliegtuigcabine": [
    "bruin",
-   0.6
+   0.69
   ],
   "autorijden": [
    "lichaam_baarmoeder_zacht",
-   3.39
+   3.07
   ],
   "reis_nachttrein": [
    "lichaam_wieg",
@@ -1229,8 +1229,8 @@
    2.16
   ],
   "reis_ruitenwissers": [
-   "mix_trein__regen_nacht",
-   2.08
+   "vuur_regen",
+   2.01
   ],
   "reis_schip": [
    "weer_donder_rommel",
@@ -1302,7 +1302,7 @@
   ],
   "reis_rijdende_trein_regen": [
    "mix_trein__regen_nacht",
-   0.92
+   0.73
   ],
   "reis_hoge_snelheid": [
    "reis_vliegveld",
@@ -1334,7 +1334,7 @@
   ],
   "reis_ruimtestation": [
    "mix_klankschaal__ruis_groen",
-   2.37
+   2.47
   ],
   "reis_veerpont": [
    "ruis_63",
@@ -1342,7 +1342,7 @@
   ],
   "klankschaal": [
    "clairdelune",
-   5.93
+   5.36
   ],
   "toon_kom_c": [
    "toon_stemvork",
@@ -1481,8 +1481,8 @@
    3.13
   ],
   "toon_meditatie_beek": [
-   "mix_natuur_bos__beek",
-   2.42
+   "mix_wind__klankschaal",
+   2.33
   ],
   "toon_hang": [
    "muziek_harp_akkoorden",
@@ -1634,7 +1634,7 @@
   ],
   "muziek_grace_strijkers": [
    "klankschaal",
-   7.27
+   7.05
   ],
   "muziek_rockabye_speeldoos": [
    "muziek_frere_speeldoos",
@@ -1674,199 +1674,199 @@
   ],
   "mix_regen__bruin": [
    "mix_onweer__bruin",
-   0.93
+   0.89
   ],
   "mix_regen__roze": [
    "mix_baarmoeder__regen",
-   0.88
+   1.03
   ],
   "mix_regen__golven": [
    "mix_onweer__golven",
-   1.31
+   1.61
   ],
   "mix_regen__huis_staande_klok": [
    "regen",
-   1.32
+   1.31
   ],
   "mix_regen__klankschaal": [
    "regen",
-   2.23
+   2.19
   ],
   "mix_regen__ventilator": [
-   "mix_onweer__golven",
-   1.86
+   "mix_regen__golven",
+   1.92
   ],
   "mix_regen__wit": [
    "mix_wit__golven",
-   1.8
+   1.96
   ],
   "mix_regen__hartslag": [
-   "mix_onweer__lichaam_hart_rust",
-   1.45
+   "mix_onweer__huis_staande_klok",
+   1.42
   ],
   "mix_golven__weer_fluitend": [
    "weer_warme_wind",
-   1.26
+   1.18
   ],
   "mix_golven__toon_windgong_laag": [
    "mix_bachair__golven",
-   1.84
+   1.77
   ],
   "mix_golven__klankschaal": [
    "mix_reis_kajuit__water_storm_zee",
-   1.9
+   2.24
   ],
   "mix_golven__hartslag": [
-   "mix_vliegtuigcabine__lichaam_hart_rust",
+   "mix_hartslag__baarmoeder",
    2.03
   ],
   "mix_golven__natuur_meeuwen": [
-   "ruis_ademend",
+   "weer_storm",
    1.1
   ],
   "mix_beek__natuur_vogels_ochtend": [
    "mix_natuur_nachtegaal__beek",
-   1.0
+   1.04
   ],
   "mix_beek__wind": [
-   "mix_beek__vuur",
-   1.36
+   "wind",
+   1.41
   ],
   "mix_beek__vuur": [
-   "mix_beek__wind",
-   1.36
+   "roze",
+   1.14
   ],
   "mix_beek__natuur_krekels": [
    "mix_beek__natuur_vogels_ochtend",
-   1.12
+   1.11
   ],
   "mix_wind__klankschaal": [
    "golven",
-   1.62
+   1.55
   ],
   "mix_onweer__lichaam_hart_rust": [
    "mix_regen__hartslag",
-   1.45
+   1.48
   ],
   "mix_onweer__bruin": [
    "mix_regen__bruin",
-   0.93
+   0.89
   ],
   "mix_onweer__trein": [
-   "mix_trein__regen",
-   0.86
+   "mix_onweer__golven",
+   0.74
   ],
   "mix_onweer__huis_staande_klok": [
    "onweer",
-   1.07
+   0.87
   ],
   "mix_onweer__golven": [
    "mix_onweer__trein",
-   1.0
+   0.74
   ],
   "mix_trein__bruin": [
    "mix_vliegtuigcabine__roze",
-   1.13
+   1.06
   ],
   "mix_trein__regen": [
    "mix_onweer__trein",
-   0.86
+   1.02
   ],
   "mix_vliegtuigcabine__roze": [
-   "water_waterval",
-   1.09
+   "mix_trein__bruin",
+   1.06
   ],
   "mix_vliegtuigcabine__lichaam_hart_rust": [
    "mix_hartslag__baarmoeder",
-   1.16
+   1.11
   ],
   "mix_hartslag__baarmoeder": [
    "mix_vliegtuigcabine__lichaam_hart_rust",
-   1.16
+   1.11
   ],
   "mix_baarmoeder__regen": [
-   "mix_regen__roze",
-   0.88
+   "mix_onweer__trein",
+   1.01
   ],
   "mix_baarmoeder__wit": [
    "ruis_tv",
-   1.82
+   1.75
   ],
   "mix_sussen__wit": [
    "mix_regen__wit",
-   2.54
+   2.59
   ],
   "mix_sussen__regen": [
    "regen",
-   2.52
+   2.45
   ],
   "mix_fohn__hartslag": [
    "fohn",
-   1.82
+   1.71
   ],
   "mix_stofzuiger__sussen": [
    "stofzuiger",
-   2.06
+   2.27
   ],
   "mix_ventilator__bruin": [
    "baarmoeder",
-   1.08
+   1.13
   ],
   "mix_huis_staande_klok__vuur": [
    "vuur",
-   1.39
+   1.2
   ],
   "mix_speeldoos__golven": [
    "water_meer",
-   3.17
+   3.15
   ],
   "mix_clairdelune__regen": [
    "mix_gymnopedie__regen",
-   2.7
+   2.65
   ],
   "mix_gymnopedie__regen": [
    "mix_clairdelune__regen",
-   2.7
+   2.65
   ],
   "mix_bachair__golven": [
    "mix_golven__toon_windgong_laag",
-   1.84
+   1.77
   ],
   "mix_canon__beek": [
    "vuur_steppe",
-   2.8
+   2.97
   ],
   "mix_bachprelude__vuur": [
    "regen_regenpijp",
-   2.31
+   2.16
   ],
   "mix_klankschaal__ruis_groen": [
    "reis_ruimtestation",
-   2.37
+   2.47
   ],
   "mix_bruin__vuur": [
    "mix_trein__bruin",
-   1.37
+   1.49
   ],
   "mix_roze__water_branding": [
    "vuur_strand",
-   0.71
+   0.62
   ],
   "mix_grijs__regen": [
    "grijs",
-   2.13
+   1.3
   ],
   "mix_natuur_krekels__vuur": [
    "vuur_kampbos",
-   1.3
+   1.33
   ],
   "mix_natuur_bos__beek": [
    "mix_natuur_nachtegaal__beek",
-   1.06
+   1.07
   ],
   "mix_natuur_kikkers__regen": [
    "mix_regen__huis_staande_klok",
-   2.66
+   2.68
   ],
   "mix_water_branding__natuur_meeuwen": [
    "water_branding",
@@ -1894,11 +1894,11 @@
   ],
   "mix_autorijden__regen_zacht": [
    "lichaam_hart_regen",
-   2.1
+   2.2
   ],
   "mix_trein__regen_nacht": [
    "reis_rijdende_trein_regen",
-   0.92
+   0.73
   ],
   "mix_toon_kom_c__water_meer": [
    "mix_toon_kristal__weer_bries",
@@ -1910,11 +1910,11 @@
   ],
   "mix_muziek_stillenacht_celesta__vuur_haard": [
    "mix_speeldoos__golven",
-   3.61
+   3.62
   ],
   "mix_lichaam_hart_rust__golven": [
    "lichaam_baarmoeder_zacht",
-   2.41
+   2.61
   ],
   "mix_natuur_kat__vuur_haard": [
    "ruis_roze_bruin",
@@ -1922,23 +1922,23 @@
   ],
   "mix_bruin__regen_tent": [
    "reis_hoge_snelheid",
-   1.23
+   1.28
   ],
   "mix_roze__regen_bladeren": [
    "mix_regen__roze",
-   1.56
+   1.47
   ],
   "mix_wit__golven": [
    "wit",
-   1.26
+   1.12
   ],
   "mix_ventilator__regen_zacht": [
-   "reis_rijdende_trein_regen",
-   1.96
+   "mix_water_haven__regen_zacht",
+   1.92
   ],
   "mix_water_haven__regen_zacht": [
-   "mix_trein__regen_nacht",
-   1.62
+   "vuur_regen",
+   1.76
   ],
   "mix_weer_sneeuwstorm__vuur_haard": [
    "mix_reis_nachttrein__weer_sneeuwstorm",
@@ -1946,11 +1946,11 @@
   ],
   "mix_weer_dennen__natuur_uil": [
    "mix_natuur_bos__beek",
-   2.13
+   2.15
   ],
   "mix_natuur_cicaden__water_kalme_zee": [
    "golven",
-   3.09
+   2.97
   ],
   "mix_natuur_kikkers__natuur_krekels": [
    "natuur_zomernacht",
@@ -2002,11 +2002,11 @@
   ],
   "mix_lichaam_hart_moeder__sussen": [
    "ruis_wit_bruin",
-   3.49
+   3.5
   ],
   "mix_natuur_nachtegaal__beek": [
    "mix_beek__natuur_vogels_ochtend",
-   1.0
+   1.04
   ]
  }
 }
