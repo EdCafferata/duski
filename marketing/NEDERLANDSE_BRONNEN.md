@@ -515,3 +515,10 @@ Geen herinneringsreeks: hooguit één reactie afwachten; wie niet reageert krijg
   gecontroleerd → kandidaat voor een volgende run, na een eventuele reactie van Naviva.
 - Kandidaat voor een volgende run: **Kraamzorg De Waarden** (contactpagina noemt info@kraamzorg.org; regels nog
   controleren) of Go-Kids.
+- Nagekomen (30 november 2026, tweede ronde): beide kandidaten nagelopen, geen mail gestuurd.
+  - **Kraamzorg De Waarden** ⚠️: heeft een eigen ouder-app (BabyManager) en verder alleen een contactformulier met
+    reCAPTCHA (info@kraamzorg.org staat er alleen als algemeen adres) → past slecht, overgeslagen.
+  - **Go-Kids** ⚠️: een regionale gids voor uitjes en activiteiten. Bedrijven tippen zich via het formulier "Tip ons",
+    en er zijn uitgelichte vermeldingen en deals. Een slaap-app past er slecht en er is geen redactieadres → overgeslagen.
+  - Volgende run: een nieuwe NL-hoek zoeken (bijv. een consultatiebureau-/JGZ-nieuwsbrief, of een ouderblog met
+    een eigen redactieadres).
