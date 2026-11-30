@@ -84,7 +84,7 @@ KLANK = {  # nl|en|de|fr|es|it|ja|pt
 
 TITEL = {  # nl|en|de|fr|es|it|ja|pt
     "brahms": "Brahms – Wiegenlied|Brahms – Lullaby|Brahms – Wiegenlied|Brahms – Berceuse|Brahms – Canción de cuna|Brahms – Ninna nanna|ブラームスの子守歌|Brahms – Canção de ninar",
-    "twinkle": "Twinkle, twinkle little star|Twinkle, twinkle little star|Funkel, funkel, kleiner Stern|Ah ! vous dirai-je, maman|Estrellita, ¿dónde estás?|Brilla brilla la stellina|きらきら星|Brilha, brilha, estrelinha",
+    "twinkle": "Altijd is Kortjakje ziek|Twinkle, twinkle little star|Funkel, funkel, kleiner Stern|Ah ! vous dirai-je, maman|Estrellita, ¿dónde estás?|Brilla brilla la stellina|きらきら星|Brilha, brilha, estrelinha",
     "frere": "Vader Jacob|Are you sleeping, Brother John|Bruder Jakob|Frère Jacques|Martinillo|Fra Martino|フレール・ジャック|Frei Martinho",
     "auclair": "Au clair de la lune|Au clair de la lune|Au clair de la lune|Au clair de la lune|Au clair de la lune|Au clair de la lune|月の光に|Au clair de la lune",
     "slaapkindje": "Slaap, kindje, slaap|Sleep, baby, sleep|Schlaf, Kindlein, schlaf|Dors, mon enfant|Duerme, niño, duerme|Dormi, bambino, dormi|ねむれよい子|Dorme, nenê, dorme",
@@ -111,7 +111,7 @@ EMOJI = {"speeldoos": "🎠", "harp": "🪉", "piano": "🎹", "celesta": "✨",
 
 def _versie(stuk, klank):
     titels, klanken = TITEL[stuk].split("|"), KLANK[klank].split("|")
-    naam = "|".join(f"{t} ({k})" for t, k in zip(titels, klanken))
+    naam = "|".join(f"{k[:1].upper() + k[1:]}: {t}" for t, k in zip(titels, klanken))
     oct = -1 if klank in ("strijkers",) else (1 if klank in ("speeldoos", "celesta") and stuk not in ("elise", "menuet", "morgen", "greensleeves") else 0)
     return G(f"muziek_{stuk}_{klank}", EMOJI[klank], naam,
              M(MEL[stuk], klank=klank, bpm=TEMPO[stuk] * (0.85 if klank == "strijkers" else 1), oct=oct,
