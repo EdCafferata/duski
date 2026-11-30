@@ -7,7 +7,7 @@ final class VoorJouMixTests: XCTestCase {
             let mix = VoorJouMix.voor(groep)
             XCTAssertFalse(mix.lagen.isEmpty, "\(groep) heeft geen lagen")
             for laag in mix.lagen {
-                XCTAssertNotNil(GeluidCategorie.optie(id: laag.id), "\(groep): onbekend geluid \(laag.id)")
+                XCTAssertNotNil(GeluidBibliotheek.optie(id: laag.id), "\(groep): onbekend geluid \(laag.id)")
             }
         }
     }
