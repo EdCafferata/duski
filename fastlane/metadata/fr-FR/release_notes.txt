@@ -1,6 +1,5 @@
-Nouveautés de la 1.3 :
-• Bouton « Toujours actif » : le son joue toute la nuit, sans fondu ni arrêt automatique.
-• Le son continue désormais écran verrouillé, et reprend tout seul après un appel, une alarme ou Siri.
-• Les sons comme les vagues, la pluie et la respiration ne se figent plus après quelques minutes.
-• Fonctionne désormais à partir d'iOS 18, donc sur beaucoup plus d'iPhone et d'iPad.
-• Informations de confidentialité dans votre langue et un bouton pour noter Duski.
+Nouveautés 1.5 :
+• 499 sons en 12 rangées, tous générés en direct sur ton appareil : pluie, eau, vent, nature, feu, maison, voyage, sons, musique et mélanges.
+• Recherche par nom, dans toutes les langues.
+• Favoris : appuie longuement sur un son.
+• Minuteur juste sous « Pour toi », « Toujours allumé » en bouton rouge.
