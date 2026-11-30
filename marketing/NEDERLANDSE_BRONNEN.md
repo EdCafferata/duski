@@ -495,3 +495,23 @@ Geen herinneringsreeks: hooguit één reactie afwachten; wie niet reageert krijg
   partnership (€ 2.500 per jaar, contact via de partnershipmanager) → telt als betaald kanaal, niet gemaild. Bovendien
   gevoelige doelgroep (medisch kwetsbare baby's).
 - Deze run is Duski daarom internationaal gegaan (iPhone Life, zie `SOCIAL_EN_MEER.md`).
+
+## Ronde 30 november 2026 — kraamzorg
+- **Vereniging Groot Gezin** (grootgezin.nl): opnieuw een time-out (tweede run op rij) → on hold, pas opnieuw proberen
+  als de site weer bereikbaar is.
+- [x] **Naviva Kraamzorg** (grote kraamzorgorganisatie, hoofdkantoor Deventer; eigen nieuwspagina, Facebook en
+  Instagram): de contactpagina (naviva.nl/contact) noemt voor "Leveranciers en relaties" uitdrukkelijk
+  **info@naviva.nl** (klantenservice@ en werken@ niet gebruikt). Geen advertentie- of samenwerkingsregels en geen
+  zelfpromotie-/AI-verbod gevonden; geen betaald kanaal. Gemaild op 30 november 2026 via het SMTP-script, met het
+  verzoek het door te sturen naar wie de communicatie of het nieuws verzorgt. **Eerste contact.** Invalshoek: tip voor
+  kersverse ouders na de kraamweek. Inhoud: live gegenereerde geluiden zonder loops (witte/roze/bruine ruis, regen,
+  wind, hartslag, sssh), "Voor jou"-mix per leeftijd (altijd gratis), eigen mix met volume per geluid, sleeptimer met
+  fade-out en doorspelen met vergrendeld scherm, babymodus met begrensd volume, geen account/reclame/tracking, offline,
+  Premium 30 dagen gratis en daarna € 0,99/mnd, App Store (NL, nieuwe link `duski-witte-ruis-slaap`, v1.4 gecontroleerd
+  via de iTunes-lookup) + Google Play, "geen verzoek om een betaalde samenwerking of advertentie", met afmeldregel.
+  Niet nog eens mailen zonder reactie.
+- Gevonden en nog niet gebruikt: **Go-Kids** (go-kids.nl, ouderplatform dat samenwerkt met Naviva en blogs van Naviva
+  plaatst; contactpagina noemt info@thedutchlab.com, het bedrijf achter de site). Regels (betaald/gesponsord?) nog niet
+  gecontroleerd → kandidaat voor een volgende run, na een eventuele reactie van Naviva.
+- Kandidaat voor een volgende run: **Kraamzorg De Waarden** (contactpagina noemt info@kraamzorg.org; regels nog
+  controleren) of Go-Kids.
