@@ -1,6 +1,5 @@
-Nieuw in 1.3:
-• Knop "Altijd aan": het geluid speelt de hele nacht door, zonder uitfaden of automatische stop.
-• Het geluid speelt nu door met vergrendeld scherm, en gaat vanzelf verder na een telefoontje, wekker of Siri.
-• Geluiden zoals golven, regen en ademhaling bevriezen niet meer na een paar minuten.
-• Werkt nu vanaf iOS 18, dus op veel meer iPhones en iPads.
-• Privacy-informatie in je eigen taal en een knop om Duski te beoordelen.
+Nieuw in 1.5:
+• 499 geluiden in 12 rijen, allemaal live op je toestel gemaakt: regen, water, wind, natuur, vuur, huis, reizen, tonen, muziek en mixen.
+• Zoeken op naam, ook in andere talen.
+• Favorieten: houd een geluid ingedrukt.
+• Sleeptimer direct onder "Voor jou", "Altijd aan" als rode knop, en "Beoordeel Duski" op het eerste scherm.

@@ -1,6 +1,5 @@
-Novedades de la 1.3:
-• Botón «Siempre activo»: el sonido suena toda la noche, sin desvanecerse ni detenerse solo.
-• El sonido ahora sigue sonando con la pantalla bloqueada y se reanuda solo tras una llamada, una alarma o Siri.
-• Sonidos como las olas, la lluvia y la respiración ya no se congelan tras unos minutos.
-• Ahora funciona desde iOS 18, en muchos más iPhone y iPad.
-• Información de privacidad en tu idioma y un botón para valorar Duski.
+Novedades de la 1.5:
+• 499 sonidos en 12 filas, todos generados en vivo en tu dispositivo: lluvia, agua, viento, naturaleza, fuego, hogar, viajes, tonos, música y mezclas.
+• Búsqueda por nombre, en cualquier idioma.
+• Favoritos: mantén pulsado un sonido.
+• Temporizador justo debajo de «Para ti», «Siempre activo» como botón rojo.
