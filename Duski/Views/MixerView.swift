@@ -13,6 +13,8 @@ struct MixerView: View {
     @State private var toontPremium = Self.startMetPaywall
     @State private var toontScreensaver = false
     @State private var toontVeiligheidsBanner = true
+    @State private var zoekTekst = ""
+    @State private var favorieten = Favorieten.laad()
     @Environment(\.dynamicTypeSize) private var tekstgrootte
 
     /// Alleen in Debug: `-toonPaywall` als launch-argument opent direct de paywall
@@ -29,6 +31,9 @@ struct MixerView: View {
         NavigationStack {
             ScrollViewReader { scroller in
             ScrollView {
+                if !zoekTekst.trimmingCharacters(in: .whitespaces).isEmpty {
+                    zoekResultaten
+                } else {
                 VStack(alignment: .leading, spacing: 28) {
                     if leeftijdsGroep == .baby && toontVeiligheidsBanner {
                         VeiligheidsBanner(onVerlopen: {
@@ -48,35 +53,22 @@ struct MixerView: View {
                     )
                     .id("timer")
 
-                    ForEach(GeluidCategorie.allCases) { categorie in
-                        VStack(alignment: .leading, spacing: 12) {
-                            Text(categorie.titel)
-                                .font(.title3.weight(.semibold))
-
-                            ScrollView(.horizontal, showsIndicators: false) {
-                                HStack(spacing: 12) {
-                                    ForEach(categorie.opties) { optie in
-                                        GeluidTegel(
-                                            optie: optie,
-                                            mixer: mixer,
-                                            vergrendeld: optie.isPremium && !abonnement.heeftPremium,
-                                            onVergrendeldTikken: { toontPremium = true }
-                                        )
-                                    }
-                                }
-                                .padding(.horizontal, 2)
-                            }
-                        }
+                    if !favorieteOpties.isEmpty {
+                        geluidRij(titel: String(localized: "Favorieten"), emoji: "⭐️", opties: favorieteOpties)
                     }
 
-
+                    ForEach(GeluidBibliotheek.rijen) { rij in
+                        geluidRij(titel: rij.titel, emoji: rij.emoji, opties: rij.opties)
+                    }
                 }
                 .padding()
+                }
             }
+            .searchable(text: $zoekTekst, prompt: Text("Zoek in \(GeluidBibliotheek.alleOpties.count) geluiden"))
             .task {
                 // Alleen in Debug: startsituaties voor screenshots (zie Demo).
                 if Demo.aan("demoVoorJou") { mixer.speelVoorJou(VoorJouMix.voor(leeftijdsGroep)) }
-                if let id = Demo.tekst("demoGeluid"), let optie = GeluidCategorie.optie(id: id) { mixer.schakel(optie) }
+                if let id = Demo.tekst("demoGeluid"), let optie = GeluidBibliotheek.optie(id: id) { mixer.schakel(optie) }
                 if let minuten = Demo.tekst("demoTimer").flatMap(Int.init) {
                     slaapTimer.start(minuten: minuten, mixer: mixer)
                     try? await Task.sleep(for: .seconds(0.6))
@@ -118,7 +110,7 @@ struct MixerView: View {
             // De "Voor jou"-mix is altijd gratis en mag doorspelen.
             guard !heeftPremium, !mixer.voorJouActief else { return }
             for id in mixer.actieveOpties {
-                if GeluidCategorie.optie(id: id)?.isPremium == true {
+                if GeluidBibliotheek.optie(id: id)?.isPremium == true {
                     mixer.stopAlles()
                     break
                 }
@@ -133,13 +125,70 @@ struct MixerView: View {
     }
 }
 
+extension MixerView {
+    private var favorieteOpties: [GeluidOptie] { favorieten.compactMap(GeluidBibliotheek.optie(id:)) }
+
+    private func schakelFavoriet(_ optie: GeluidOptie) {
+        if let i = favorieten.firstIndex(of: optie.id) { favorieten.remove(at: i) } else { favorieten.insert(optie.id, at: 0) }
+        Favorieten.bewaar(favorieten)
+    }
+
+    private func tegel(_ optie: GeluidOptie) -> some View {
+        GeluidTegel(
+            optie: optie,
+            mixer: mixer,
+            vergrendeld: optie.isPremium && !abonnement.heeftPremium,
+            isFavoriet: favorieten.contains(optie.id),
+            onVergrendeldTikken: { toontPremium = true },
+            onFavoriet: { schakelFavoriet(optie) }
+        )
+    }
+
+    private func geluidRij(titel: String, emoji: String, opties: [GeluidOptie]) -> some View {
+        VStack(alignment: .leading, spacing: 12) {
+            HStack(alignment: .firstTextBaseline, spacing: 6) {
+                Text(verbatim: "\(emoji) \(titel)")
+                    .font(.title3.weight(.semibold))
+                Text(verbatim: "\(opties.count)")
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+            }
+            ScrollView(.horizontal, showsIndicators: false) {
+                LazyHStack(alignment: .top, spacing: 12) {
+                    ForEach(opties) { optie in tegel(optie) }
+                }
+                .padding(.horizontal, 2)
+            }
+        }
+    }
+
+    private var zoekResultaten: some View {
+        let treffers = GeluidBibliotheek.zoek(zoekTekst)
+        return VStack(alignment: .leading, spacing: 12) {
+            if treffers.isEmpty {
+                Text("Geen geluiden gevonden")
+                    .foregroundStyle(.secondary)
+                    .frame(maxWidth: .infinity)
+                    .padding(.top, 40)
+            } else {
+                LazyVGrid(columns: [GridItem(.adaptive(minimum: 104), spacing: 12)], spacing: 12) {
+                    ForEach(treffers) { optie in tegel(optie) }
+                }
+            }
+        }
+        .padding()
+    }
+}
+
 /// Eén tegel voor een geluidslaag: aan/uit + volumeslider zodra actief.
 /// Premium-geluiden tonen een slotje en openen de paywall in plaats van te spelen.
 private struct GeluidTegel: View {
     let optie: GeluidOptie
     @ObservedObject var mixer: GeluidsMixer
     let vergrendeld: Bool
+    let isFavoriet: Bool
     let onVergrendeldTikken: () -> Void
+    let onFavoriet: () -> Void
 
     private let breedte: CGFloat = 104
 
@@ -157,6 +206,12 @@ private struct GeluidTegel: View {
                 VStack(spacing: 4) {
                     ZStack(alignment: .topTrailing) {
                         Text(optie.emoji).font(.system(size: 24))
+                        if isFavoriet {
+                            Image(systemName: "star.fill")
+                                .font(.system(size: 9))
+                                .foregroundStyle(.yellow)
+                                .offset(x: -30, y: -4)
+                        }
                         if vergrendeld {
                             Image(systemName: "lock.fill")
                                 .font(.system(size: 10))
@@ -166,8 +221,10 @@ private struct GeluidTegel: View {
                     }
                     Text(optie.titel)
                         .font(.caption2.weight(.medium))
-                        .lineLimit(1)
-                        .minimumScaleFactor(0.6)
+                        .lineLimit(2)
+                        .multilineTextAlignment(.center)
+                        .minimumScaleFactor(0.7)
+                        .frame(height: 28)
                 }
                 .frame(width: breedte)
                 .padding(.horizontal, 4)
@@ -175,6 +232,15 @@ private struct GeluidTegel: View {
                 .opacity(vergrendeld ? 0.6 : 1)
             }
             .buttonStyle(.plain)
+            .contextMenu {
+                Button(action: onFavoriet) {
+                    if isFavoriet {
+                        Label("Verwijderen uit favorieten", systemImage: "star.slash")
+                    } else {
+                        Label("Toevoegen aan favorieten", systemImage: "star")
+                    }
+                }
+            }
 
             if actief {
                 Slider(

@@ -84,7 +84,7 @@ final class GeluidsMixer: ObservableObject {
     func speelVoorJou(_ mix: VoorJouMix) {
         for id in Array(actieveOpties) { stopLaag(id: id) }
         for laag in mix.lagen {
-            guard let optie = GeluidCategorie.optie(id: laag.id) else { continue }
+            guard let optie = GeluidBibliotheek.optie(id: laag.id) else { continue }
             volumes[optie.id] = min(laag.volume, maximaalVolume)
             startLaag(optie)
         }
@@ -92,7 +92,7 @@ final class GeluidsMixer: ObservableObject {
     }
 
     private func startLaag(_ optie: GeluidOptie) {
-        let generator = GeluidGeneratorFabriek.maak(voor: optie.type)
+        let generator = GeluidGeneratorFabriek.maak(voor: optie)
         generators[optie.id] = generator
         if volumes[optie.id] == nil {
             volumes[optie.id] = min(0.7, maximaalVolume)

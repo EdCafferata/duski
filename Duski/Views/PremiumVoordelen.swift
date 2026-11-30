@@ -4,7 +4,7 @@ import SwiftUI
 struct PremiumVoordelen: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 6) {
-            Label("Alle \(GeluidCategorie.alleOpties.count) geluiden", systemImage: "checkmark.circle.fill")
+            Label("Alle \(GeluidBibliotheek.alleOpties.count) geluiden", systemImage: "checkmark.circle.fill")
             Label("Onbeperkt mixen", systemImage: "checkmark.circle.fill")
             Label("Geen account, geen advertenties", systemImage: "checkmark.circle.fill")
         }

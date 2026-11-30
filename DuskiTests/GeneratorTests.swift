@@ -22,14 +22,24 @@ final class GeneratorTests: XCTestCase {
         }
     }
 
-    func testAlleGeluidTypesLeverenGeldigeSamples() {
-        let alleTypes = GeluidCategorie.allCases.flatMap(\.opties).map(\.type)
-        XCTAssertFalse(alleTypes.isEmpty)
-        for type in alleTypes {
-            let s = samples(GeluidGeneratorFabriek.maak(voor: type), seconden: 1)
-            XCTAssertFalse(s.contains { $0.isNaN || $0.isInfinite }, "\(type) geeft NaN/oneindig")
-            XCTAssertLessThanOrEqual(s.map(abs).max() ?? 0, 2.0, "\(type) geeft extreme pieken")
+    func testAlleGeluidenLeverenGeldigeSamples() {
+        let alle = GeluidBibliotheek.alleOpties
+        XCTAssertGreaterThanOrEqual(alle.count, 499)
+        for optie in alle {
+            let s = samples(GeluidGeneratorFabriek.maak(voor: optie), seconden: 0.5)
+            XCTAssertFalse(s.contains { $0.isNaN || $0.isInfinite }, "\(optie.id) geeft NaN/oneindig")
+            XCTAssertLessThanOrEqual(s.map(abs).max() ?? 0, 2.0, "\(optie.id) geeft extreme pieken")
         }
+    }
+
+    func testBibliotheekIsCompleet() {
+        let alle = GeluidBibliotheek.alleOpties
+        XCTAssertEqual(Set(alle.map(\.id)).count, alle.count, "dubbele id's")
+        XCTAssertEqual(Set(alle.filter { !$0.isPremium }.map(\.id)), ["wit", "regen", "hartslag", "klankschaal"])
+        XCTAssertEqual(GeluidBibliotheek.rijen.count, 12)
+        XCTAssertFalse(alle.contains { $0.titel.isEmpty || $0.lagen.isEmpty })
+        XCTAssertFalse(GeluidBibliotheek.zoek("regen").isEmpty)
+        XCTAssertFalse(GeluidBibliotheek.zoek("rain").isEmpty, "zoeken werkt in alle talen")
     }
 
     func testHartslagHeeftRustigTempo() {
