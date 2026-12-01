@@ -522,3 +522,14 @@ Geen herinneringsreeks: hooguit één reactie afwachten; wie niet reageert krijg
     en er zijn uitgelichte vermeldingen en deals. Een slaap-app past er slecht en er is geen redactieadres → overgeslagen.
   - Volgende run: een nieuwe NL-hoek zoeken (bijv. een consultatiebureau-/JGZ-nieuwsbrief, of een ouderblog met
     een eigen redactieadres).
+
+## Ronde 1 december 2026 — geen NL-mail (tijdslimiet)
+- Gezocht naar een JGZ-/consultatiebureau-nieuwsbrief met een eigen redactieadres: alleen GGD-GroeiGids-pdf's en
+  NCJ-richtlijnen gevonden, geen redactie-ingang → geen kanaal.
+- Borstvoedingsorganisaties (Vereniging Borstvoeding Natuurlijk, La Leche League): geen redactieadres gevonden, en ze
+  hanteren doorgaans commerciële neutraliteit → niet geschikt.
+- Kandidaat (twijfelachtige fit): **NVA – Autisme Magazine** (redactie@autisme.nl, vraagt in eerdere nummers om
+  suggesties). Duski is geen hulpmiddel voor autisme; alleen benaderen met een zuivere, niet-medische invalshoek
+  (rustig, voorspelbaar geluid bij het slapengaan) en na controle van de regels op autisme.nl (site laadde niet in de
+  browser deze run). Liever eerst een betere ouderhoek zoeken.
+- Run liep over de tijdslimiet (sessie lag stil), daarom geen mail verstuurd.
