@@ -533,3 +533,18 @@ Geen herinneringsreeks: hooguit één reactie afwachten; wie niet reageert krijg
   (rustig, voorspelbaar geluid bij het slapengaan) en na controle van de regels op autisme.nl (site laadde niet in de
   browser deze run). Liever eerst een betere ouderhoek zoeken.
 - Run liep over de tijdslimiet (sessie lag stil), daarom geen mail verstuurd.
+
+## Ronde 2 december 2026 — babyproduct-adviessite
+- [x] **Babyspullen advies** (babyspullen-advies.nl, Babyspullen advies B.V., Voorburg; ook babyspezialist.de): koopadvies
+  voor babyspullen, met een categorie Slapen en een uitgebreid stuk "Beste white noise apparaat baby? Ons koopadvies
+  (2026)" (update 28 mei 2026) dat ook afspelen via de telefoon noemt. De contactpagina noemt **info@babyspullen-advies.nl**
+  (mailto); een teamlid nodigt uit om nieuwe producten te sturen. Verdient aan affiliate-links en zegt niet in opdracht
+  van merken te werken; geen betaalde plaatsing aangeboden of gevraagd, geen zelfpromotie- of AI-verbod gevonden.
+  Let op: ze verkopen een eigen white noise-apparaat (kappie ease), dus kans op plaatsing is beperkt. Gemaild op
+  2 december 2026 via het SMTP-script. **Eerste contact.** Invalshoek: app als telefoonalternatief / eerst uitproberen
+  vóór een apparaat. Inhoud: live gegenereerde geluiden zonder loops, "Voor jou"-mix per leeftijd (altijd gratis), eigen
+  mix, sleeptimer met fade-out en doorspelen met vergrendeld scherm, babymodus met begrensd volume, geen
+  account/reclame/tracking, offline, Premium 30 dagen gratis en daarna € 0,99/mnd, App Store (NL, v1.4 gecontroleerd via
+  de iTunes-lookup) + Google Play, aanbod van een Premium-code, "geen verzoek om een betaalde samenwerking of
+  advertentie", met afmeldregel. Niet nog eens mailen zonder reactie.
+- Volgende run: een nieuwe NL-hoek (NVA – Autisme Magazine blijft twijfelachtig) of weer internationaal.
