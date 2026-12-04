@@ -548,3 +548,10 @@ Geen herinneringsreeks: hooguit één reactie afwachten; wie niet reageert krijg
   de iTunes-lookup) + Google Play, aanbod van een Premium-code, "geen verzoek om een betaalde samenwerking of
   advertentie", met afmeldregel. Niet nog eens mailen zonder reactie.
 - Volgende run: een nieuwe NL-hoek (NVA – Autisme Magazine blijft twijfelachtig) of weer internationaal.
+
+## Ronde 4 december 2026 — geen Duski-mail (tijdslimiet)
+- Deze run ging naar Dicom Viewer (SCWUS). De sessie lag uren stil en de tijdslimiet was overschreden voordat er een
+  Duski-kanaal was gezocht, dus geen mail verstuurd.
+- Volgende run: **Duski eerst**. Zoek een nieuwe NL-ouderhoek of een internationaal slaap-/wellnesskanaal (NVA – Autisme
+  Magazine blijft twijfelachtig).
+
