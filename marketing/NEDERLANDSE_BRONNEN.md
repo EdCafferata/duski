@@ -555,3 +555,21 @@ Geen herinneringsreeks: hooguit één reactie afwachten; wie niet reageert krijg
 - Volgende run: **Duski eerst**. Zoek een nieuwe NL-ouderhoek of een internationaal slaap-/wellnesskanaal (NVA – Autisme
   Magazine blijft twijfelachtig).
 
+
+## Ronde 5 december 2026 — Duski 1.5 (499 geluiden) naar iCulture
+- [x] **iCulture** (redactie@iculture.nl): korte update-mail over **Duski 1.5**, die op 5 december 2026 live ging in de
+  App Store (09:22 UTC, gecontroleerd via de iTunes-lookup; Android vc10 sinds 4 december). Dit is het **tweede en laatste**
+  bericht aan iCulture: het eerste was het persbericht van 10 oktober. Echt nieuws, dus geen herhaalde pitch. Gemaild op
+  5 december 2026 via het SMTP-script (onderwerp "Duski 1.5: nu 499 slaapgeluiden, allemaal live op de iPhone gemaakt").
+  Inhoud: 499 geluiden in 12 rijen (was 29), live gegenereerd zonder opnames/loops/streaming en offline, zoeken op naam
+  (ook in andere talen), favorieten, sleeptimer onder "Voor jou" (altijd gratis), geen account/reclame/tracking,
+  babymodus met begrensd volume, Premium 30 dagen gratis en daarna € 0,99/mnd, App Store (NL) + Google Play, aanbod van een
+  Premium-code of screenshots, "geen verzoek om een betaalde samenwerking of advertentie", met afmeldregel. Geen derde
+  mail naar iCulture.
+- Andere persronde-redacties die maar één mail kregen (bijv. iPhoned, iCreate, Emerce) komen in aanmerking voor dezelfde
+  eenmalige 1.5-update, één of twee per run, nooit in bulk. Niet aan Happinez of How About Mom: die kregen al twee mails.
+- Nieuwe kandidaat (internationaal, nog niet gecontroleerd): de **ORCHA**-appbibliotheken (bijv. apps4healthcareni.hscni.net,
+  "App collection: sleep hygiene"). Eerst nagaan of een beoordeling voor ontwikkelaars gratis is. Een ORCHA-review is vaak
+  betaald, en dan valt het af.
+- Volgende run: de 1.5-update naar iPhoned (redactie@iphoned.nl) of iCreate, of een nieuwe NL-ouderhoek. Vereniging Groot
+  Gezin blijft on hold.
