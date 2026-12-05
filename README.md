@@ -1,6 +1,6 @@
 # Duski
 
-🔒 Laatste security check: 2026-12-04 21:02 CET
+🔒 Laatste security check: 2026-12-05 21:01 CET
 
 **Duski** is een native iOS-app (SwiftUI) met slaapgeluiden en witte ruis, gericht op een wereldwijd publiek. Alle geluiden worden 100% op het toestel zelf gegenereerd via `AVAudioEngine` — geen opnames, geen streaming, geen rechtenrisico.
 
