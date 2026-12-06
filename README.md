@@ -2,6 +2,9 @@
 
 🔒 Laatste security check: 2026-12-05 21:01 CET
 
+[![Available on the App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/nl/app/id6806373286)
+![App Store](https://img.shields.io/badge/App%20Store-live%20🟢-brightgreen)
+
 **Duski** is een native iOS-app (SwiftUI) met slaapgeluiden en witte ruis, gericht op een wereldwijd publiek. Alle geluiden worden 100% op het toestel zelf gegenereerd via `AVAudioEngine` — geen opnames, geen streaming, geen rechtenrisico.
 
 ## Functies
@@ -32,4 +35,6 @@ open Duski.xcodeproj
 
 ## Status
 
-Nog in ontwikkeling — App Store-indiening is voorbereid (fastlane/metadata/screenshots) maar wacht op afronding van de Apple Developer-accountverificatie. Zie `onderzoek/00_PRODUCTCONCEPT.md` in deze repo voor het volledige productconcept en de onderliggende research.
+🟢 **Live in de App Store** sinds 27 november 2026 (v1.4). Het abonnement (StoreKit 2, 30 dagen gratis proefperiode) is actief. Download: **[apps.apple.com/nl/app/id6806373286](https://apps.apple.com/nl/app/id6806373286)**.
+
+Zie `onderzoek/00_PRODUCTCONCEPT.md` in deze repo voor het volledige productconcept en de onderliggende research.
