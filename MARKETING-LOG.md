@@ -106,3 +106,7 @@
 
 ## 19 nov 2026
 - Perstip "Tip: Duski, a calm sleep sound app for iPhone and Android" aan stevejackr@macdailynews.com is **gebounced** (550 5.1.1, adres bestaat niet, 22:27). Niet opnieuw proberen op dat adres; MacDailyNews alleen via hun tipformulier als Ed dat wil.
+
+## 6 dec 2026 (22:2x-routine)
+- **Launchkit Duski 1.5 (draft)** — `marketing/LAUNCH-1.5-499-GELUIDEN.md`: social post NL+EN (beide store-links), 15-s TikTok/Shorts-concept,
+  korte update-mail voor eerdere contacten (Ed beslist wie), één zin voor de influencer-DM. Niets gepubliceerd of verstuurd.
