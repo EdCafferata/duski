@@ -573,3 +573,16 @@ Geen herinneringsreeks: hooguit één reactie afwachten; wie niet reageert krijg
   betaald, en dan valt het af.
 - Volgende run: de 1.5-update naar iPhoned (redactie@iphoned.nl) of iCreate, of een nieuwe NL-ouderhoek. Vereniging Groot
   Gezin blijft on hold.
+
+## Ronde 6 december 2026 — Duski 1.5-update naar iPhoned
+- [x] **iPhoned** (redactie@iphoned.nl): korte update-mail over **Duski 1.5** (live in de App Store sinds 5 december 2026,
+  v1.5 gecontroleerd via de iTunes-lookup). Dit is het **tweede en laatste** bericht aan iPhoned: het eerste was het
+  persbericht van 10 oktober. Gemaild op 6 december 2026 via het SMTP-script (onderwerp "Duski 1.5: nu 499 slaapgeluiden,
+  live gemaakt op de iPhone"). Inhoud gelijk aan de iCulture-update: 499 geluiden in 12 rijen, live gegenereerd en offline,
+  zoeken en favorieten, sleeptimer en "Voor jou" altijd gratis, geen account/reclame/tracking, babymodus, Premium 30 dagen
+  gratis en daarna € 0,99/mnd, App Store (NL) + Google Play, aanbod van een Premium-code of screenshots, "geen verzoek om
+  een betaalde samenwerking of advertentie", met afmeldregel. Geen derde mail naar iPhoned.
+- **ORCHA**-appbibliotheken ⚠️: een beoordeling aanvragen kost de ontwikkelaar een (niet gepubliceerde) vergoeding volgens
+  de FAQ's van ORCHA/APTA → betaald kanaal, valt af.
+- Volgende run: de 1.5-update naar iCreate (redactie@icreatemagazine.nl, kreeg alleen het persbericht van 11 oktober) of
+  Emerce, of een nieuwe NL-ouderhoek. Vereniging Groot Gezin blijft on hold.
