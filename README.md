@@ -35,6 +35,6 @@ open Duski.xcodeproj
 
 ## Status
 
-🟢 **Live in de App Store** sinds 27 november 2026 (v1.4). Het abonnement (StoreKit 2, 30 dagen gratis proefperiode) is actief. Download: **[apps.apple.com/nl/app/id6806373286](https://apps.apple.com/nl/app/id6806373286)**.
+🟢 **Live in de App Store** sinds 27 november 2026 (nu v1.5 — geluidenbibliotheek met 499 geluiden in 12 rijen, zoeken en favorieten). Het abonnement (StoreKit 2, 30 dagen gratis proefperiode) is actief. Download: **[apps.apple.com/nl/app/id6806373286](https://apps.apple.com/nl/app/id6806373286)**.
 
 Zie `onderzoek/00_PRODUCTCONCEPT.md` in deze repo voor het volledige productconcept en de onderliggende research.
