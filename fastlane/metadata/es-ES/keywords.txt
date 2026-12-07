@@ -1,1 +1,1 @@
-ruido marrón,ruido rosa,insomnio,relajación,calma,temporizador,nana,siesta,ronquidos,recién nacido
+marrón,rosa,insomnio,relajación,calma,temporizador,nana,siesta,ronquidos,recién nacido,meditación
