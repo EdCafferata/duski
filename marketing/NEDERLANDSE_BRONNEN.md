@@ -586,3 +586,14 @@ Geen herinneringsreeks: hooguit één reactie afwachten; wie niet reageert krijg
   de FAQ's van ORCHA/APTA → betaald kanaal, valt af.
 - Volgende run: de 1.5-update naar iCreate (redactie@icreatemagazine.nl, kreeg alleen het persbericht van 11 oktober) of
   Emerce, of een nieuwe NL-ouderhoek. Vereniging Groot Gezin blijft on hold.
+
+## Ronde 7 december 2026 — Duski 1.5-update naar iCreate
+- [x] **iCreate** (redactie@icreatemagazine.nl): korte update-mail over **Duski 1.5** (live in de App Store sinds
+  5 december 2026, v1.5 gecontroleerd via de iTunes-lookup). Dit is het **tweede en laatste** bericht aan iCreate: het
+  eerste was het persbericht van 11 oktober. Gemaild op 7 december 2026 via het SMTP-script (onderwerp "Duski 1.5: nu 499
+  slaapgeluiden, live gemaakt op de iPhone"). Inhoud gelijk aan de iCulture-/iPhoned-update: 499 geluiden in 12 rijen, live
+  gegenereerd en offline, zoeken en favorieten, sleeptimer en "Voor jou" altijd gratis, geen account/reclame/tracking,
+  babymodus, Premium 30 dagen gratis en daarna € 0,99/mnd, App Store (NL) + Google Play, aanbod van een Premium-code of
+  screenshots, "geen verzoek om een betaalde samenwerking of advertentie", met afmeldregel. Geen derde mail naar iCreate.
+- Volgende run: de 1.5-update naar Emerce (kreeg alleen het persbericht) of een nieuwe NL-ouderhoek. Vereniging Groot
+  Gezin blijft on hold.
