@@ -610,3 +610,16 @@ Geen herinneringsreeks: hooguit één reactie afwachten; wie niet reageert krijg
 - Kort gezocht naar een nieuwe NL-ouderhoek: alleen Ouders van Nu kwam boven, en die kreeg al een pitch en een follow-up,
   dus geen mail. Volgende run: een nieuwe NL-ouderhoek of een internationaal slaap-/wellnesskanaal (ORCHA eerst op kosten
   controleren). Vereniging Groot Gezin blijft on hold.
+
+### Nieuwe vondst (8 december 2026) — ID.nl ✅ gemaild
+- [x] **ID.nl** (Reshift Digital, opvolger van de sites van Computer!Totaal, Computer Idee en Tips&Trucs). Ze hebben een
+  maandelijkse rubriek "6 apps voor <maand>" voor iOS en Android. Het redactieadres **redactie@id.nl** staat op hun eigen
+  referentiepagina (id.nl/ai-info.html). Volgens die pagina zijn er "geen betaalde reviews"; betaalde content wordt
+  gelabeld als partnerbijdrage, maar daar vragen we niet om. Geen zelfpromotie- of AI-verbod gevonden. Gemaild op
+  8 december 2026 via het SMTP-script (onderwerp "Appsuggestie: Duski, 499 slaapgeluiden die live op je telefoon worden
+  gemaakt"). **Eerste contact.** Inhoud: 499 geluiden in 12 rijen, live gegenereerd en offline, zoeken en favorieten,
+  sleeptimer en "Voor jou" altijd gratis, babymodus, geen account/reclame/tracking, Premium 30 dagen gratis en daarna
+  € 0,99/mnd, App Store (NL, v1.5) + Google Play, aanbod van een Premium-code of screenshots, "geen verzoek om een betaalde
+  samenwerking of advertentie", met afmeldregel. Niet nogmaals mailen zonder reactie.
+- Andere vondsten uit dezelfde zoektocht: **AppFish** (NL-appreviews, vraagt om tips, maar er is nog geen adres gevonden)
+  is een kandidaat voor een volgende run. Android Planet blijft alleen bereikbaar via een tipformulier.
