@@ -597,3 +597,16 @@ Geen herinneringsreeks: hooguit één reactie afwachten; wie niet reageert krijg
   screenshots, "geen verzoek om een betaalde samenwerking of advertentie", met afmeldregel. Geen derde mail naar iCreate.
 - Volgende run: de 1.5-update naar Emerce (kreeg alleen het persbericht) of een nieuwe NL-ouderhoek. Vereniging Groot
   Gezin blijft on hold.
+
+## Ronde 8 december 2026 — Duski 1.5-update naar Emerce
+- [x] **Emerce** (redactie@emerce.nl): korte update-mail over **Duski 1.5** (live in de App Store sinds 5 december 2026,
+  v1.5 gecontroleerd via de iTunes-lookup). Dit is het **tweede en laatste** bericht aan Emerce: het eerste was het
+  persbericht van oktober. Gemaild op 8 december 2026 via het SMTP-script (onderwerp "Duski 1.5: nu 499 slaapgeluiden, live
+  gemaakt op de telefoon"). Inhoud gelijk aan de iCulture-/iPhoned-/iCreate-update, met wat meer nadruk op het
+  businessmodel (geen account/reclame/tracking, Premium 30 dagen gratis en daarna € 0,99/mnd, kleine NL-indie). App Store
+  (NL) + Google Play, aanbod van een Premium-code of screenshots, "geen verzoek om een betaalde samenwerking of advertentie",
+  met afmeldregel. Geen derde mail naar Emerce.
+- De ronde met 1.5-updates naar persredacties die maar één mail kregen is hiermee klaar (iCulture, iPhoned, iCreate, Emerce).
+- Kort gezocht naar een nieuwe NL-ouderhoek: alleen Ouders van Nu kwam boven, en die kreeg al een pitch en een follow-up,
+  dus geen mail. Volgende run: een nieuwe NL-ouderhoek of een internationaal slaap-/wellnesskanaal (ORCHA eerst op kosten
+  controleren). Vereniging Groot Gezin blijft on hold.
