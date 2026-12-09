@@ -21,6 +21,24 @@
 <!-- Nieuwste bovenaan. Elke entry: datum, welke app, status (klaargezet/
      gepost), de tekst zelf. -->
 
+## 2026-12-09 — Duski
+**Status:** klaargezet in composer (nog niet verzonden door Ed). Ingebouwde browser van de Claude-app, ingelogd als linkedin.com/in/ed-cafferata/ (het juiste account). Invalshoek: v1.5 (499 geluiden, zoeken, favorieten) plus de ASO-refresh van de store-teksten van 7 dec.
+
+Wie 's nachts een baby in slaap sust, wil niet eindeloos scrollen naar dat ene geluid dat wél werkt.
+
+Daarom is Duski 1.5 er nu: 499 slaapgeluiden in 12 rijen, voor iPhone én Android. Typ "regen", "zee" of "trein" in het zoekveld en je hebt 'm meteen. Houd een geluid lang ingedrukt en het staat voortaan bovenaan bij je favorieten.
+
+Wat niet veranderde: elk geluid wordt in de app zelf gegenereerd. Geen opnames, geen account, geen dataverzameling, en een sleeptimer die rustig uitdooft.
+
+Deze week schaafde ik de teksten in de App Store en op Google Play bij, in alle talen, zodat ouders Duski makkelijker vinden.
+
+Downloaden is gratis, Premium probeer je 30 dagen gratis.
+
+👉 iOS: https://apps.apple.com/nl/app/duski-by-the-it-crowd/id6806373286
+👉 Android: https://play.google.com/store/apps/details?id=info.cafferata.duski
+
+#indiedev #buildinpublic #babyslaap
+
 ## 2026-11-19 — Duski
 **Status:** alleen tekst klaargezet (geen browserverbinding). Er was geen Chrome-extensie verbonden. NB: de run draaide pas donderdagavond in plaats van woensdagochtend. Invalshoek: v1.2 live, 1.3 in voorbereiding (min. iOS 18). Over 1.3 staat er bewust niet "nu beschikbaar" in, want die versie is nog niet ingediend.
 
