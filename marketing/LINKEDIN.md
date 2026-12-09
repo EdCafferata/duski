@@ -22,7 +22,7 @@
      gepost), de tekst zelf. -->
 
 ## 2026-12-09 — Duski
-**Status:** klaargezet in composer (nog niet verzonden door Ed). Ingebouwde browser van de Claude-app, ingelogd als linkedin.com/in/ed-cafferata/ (het juiste account). Invalshoek: v1.5 (499 geluiden, zoeken, favorieten) plus de ASO-refresh van de store-teksten van 7 dec.
+**Status:** gepost door Ed op 9 dec 2026 (vanuit de composer in Chrome). Eerst klaargezet in de ingebouwde browser, ingelogd als linkedin.com/in/ed-cafferata/ (het juiste account). Invalshoek: v1.5 (499 geluiden, zoeken, favorieten) plus de ASO-refresh van de store-teksten van 7 dec.
 
 Wie 's nachts een baby in slaap sust, wil niet eindeloos scrollen naar dat ene geluid dat wél werkt.
 
