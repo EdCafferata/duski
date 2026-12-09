@@ -623,3 +623,9 @@ Geen herinneringsreeks: hooguit één reactie afwachten; wie niet reageert krijg
   samenwerking of advertentie", met afmeldregel. Niet nogmaals mailen zonder reactie.
 - Andere vondsten uit dezelfde zoektocht: **AppFish** (NL-appreviews, vraagt om tips, maar er is nog geen adres gevonden)
   is een kandidaat voor een volgende run. Android Planet blijft alleen bereikbaar via een tipformulier.
+
+## Ronde 9 december 2026 — geen Duski-mail (tijdslimiet)
+- **AppFish** ⛔: appfish.nl stuurt nu door naar een SEO-bureau (datagedrevengroei.nl), dus de site bestaat niet meer.
+  Valt af als kanaal.
+- De sessie lag ruim 12 uur stil, dus de tijdslimiet was overschreden voordat er een mail uit kon. Niets verstuurd.
+- Volgende run: een nieuwe NL-ouderhoek of een internationaal slaap-/wellnesskanaal. Vereniging Groot Gezin blijft on hold.
