@@ -690,3 +690,19 @@ Eerst de checklist in dit bestand nagelopen: iPhone in Canada stond er nog niet 
   opnieuw proberen. **Care4Neo** (vroeggeboren baby's, info@care4neo.nl) ⛔: zichtbaarheid voor bedrijven loopt via een
   betaald partnership (€ 2.500/jaar) → betaald kanaal, niet gemaild. Zie ook `NEDERLANDSE_BRONNEN.md`.
 - Kandidaat voor een volgende run: Vereniging Groot Gezin (opnieuw proberen) of een ander NL-ouderkanaal.
+
+## Run 11 december 2026 — Lucie's List ✅ gemaild
+- [x] **Lucie's List** (lucieslist.com, grote VS-site met eerlijke babyproduct-reviews; de Sleep-sectie heeft een gids
+  "Baby Sound Machines" en reviews van o.a. de Hatch Rest en de Moshi-app). Volgens de About-pagina: "we haven't taken any
+  money from sponsors or investors", ze kopen hun eigen testexemplaren en beloven geen positieve review; wel affiliate-links.
+  Geen zelfpromotie- of AI-verbod gevonden. PR-adres van managing editor Charlène Barkulis: **charlene@lucieslist.com**
+  (algemeen: admin@lucieslist.com). Gemaild op 11 december 2026 via het SMTP-script (onderwerp "App suggestion for your
+  Sleep section: Duski, 499 offline sleep sounds"). **Eerste contact.** Inhoud: 499 geluiden in 12 rijen (o.a. witte en
+  bruine ruis, hartslag, regen, onweer, stofzuiger, speeldoos), live gegenereerd en offline, zoeken en favorieten, "For you"
+  per leeftijd, sleeptimer en babymodus altijd gratis, geen account/reclame/tracking, Premium 30 dagen gratis en daarna
+  $0.99/mnd of $9.99/jaar, App Store (US, v1.5 gecontroleerd via de iTunes-lookup) + Google Play, aanbod van een
+  Premium-code of screenshots, "not a request for a paid collaboration, sponsorship or advertising", met afmeldregel.
+  Niet nogmaals mailen zonder reactie.
+- Kandidaat voor een volgende run: **Babylist** (babylist.com, gids "Best Sound Machines"); eerst controleren of er een
+  redactie-/PR-adres is en of vermelding niet betaald is. Zoekresultaten voor "beste babyslaap-apps" waren verder vooral
+  SEO-lijstjes (narcosis-the-game.com, foliumbiosciences.com) → geen echte kanalen.
