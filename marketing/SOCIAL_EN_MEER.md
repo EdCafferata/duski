@@ -718,4 +718,6 @@ Eerst de checklist in dit bestand nagelopen: iPhone in Canada stond er nog niet 
   **Eerste contact.** Inhoud zoals bij Lucie's List (499 geluiden, live en offline, zoeken/favorieten, "For you", timer en
   babymodus gratis, geen account/reclame/tracking, Premium $0.99/mnd of $9.99/jaar), App Store (US, v1.5) + Google Play,
   aanbod van een Premium-code of screenshots, geen betaalde samenwerking, met afmeldregel. Niet nogmaals mailen zonder reactie.
+  **Reactie 12 dec 15:51 (Christian, Babylist Support, ticket 73RGLY-62695):** pitch wordt doorgestuurd naar de redactie; zij
+  nemen zelf contact op bij interesse. Geen antwoord nodig, niet opvolgen (een reply heropent het supportticket).
 - Kandidaat voor een volgende run: een NL-ouderhoek, of een ander internationaal slaap-/wellnesskanaal.
