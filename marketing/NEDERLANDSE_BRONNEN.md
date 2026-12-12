@@ -629,3 +629,17 @@ Geen herinneringsreeks: hooguit één reactie afwachten; wie niet reageert krijg
   Valt af als kanaal.
 - De sessie lag ruim 12 uur stil, dus de tijdslimiet was overschreden voordat er een mail uit kon. Niets verstuurd.
 - Volgende run: een nieuwe NL-ouderhoek of een internationaal slaap-/wellnesskanaal. Vereniging Groot Gezin blijft on hold.
+
+### Nieuwe vondst (12 december 2026) — BabyBytes ✅ gemaild
+- [x] **BabyBytes** (babybytes.nl, uitgave van PXR, sinds 2005 een van de grootste NL-platforms voor (aanstaande) ouders, met
+  magazine, forum en podcast). Volgens de contactpagina (babybytes.nl/pages/contact.php) mail je de redactie via
+  **info@babybytes.nl**. Adverteren en samenwerkingen lopen apart via NextDay Media (info@nextday.media); dat is betaald en
+  niet gebruikt. Geen zelfpromotie- of AI-verbod gevonden voor mail aan de redactie. Het forum is niet gebruikt. Gemaild op
+  12 december 2026 via het SMTP-script (onderwerp "Appsuggestie voor jullie babyslaap-artikelen: Duski, 499 offline
+  slaapgeluiden"). **Eerste contact.** Inhoud: 499 geluiden in 12 rijen, live en offline, zoeken en favorieten, "Voor jou",
+  sleeptimer en babymodus gratis, geen account/reclame/tracking, Premium 30 dagen gratis en daarna € 0,99/mnd, App Store
+  (NL, v1.5) + Google Play, aanbod van een Premium-code of screenshots, geen betaalde samenwerking, met afmeldregel. Niet
+  nogmaals mailen zonder reactie.
+- Afgevallen: **Zwangerschapspagina.nl** is een forum zonder redactieadres (alleen het contactformulier van het forum), dus
+  geen kanaal. **Babyplein.com**: de contactpagina gaf een lege pagina, dus niet gecontroleerd.
+- Volgende run: een ander NL-ouderkanaal of een internationaal slaap-/wellnesskanaal.
