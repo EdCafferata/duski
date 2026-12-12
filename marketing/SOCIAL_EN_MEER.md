@@ -706,3 +706,16 @@ Eerst de checklist in dit bestand nagelopen: iPhone in Canada stond er nog niet 
 - Kandidaat voor een volgende run: **Babylist** (babylist.com, gids "Best Sound Machines"); eerst controleren of er een
   redactie-/PR-adres is en of vermelding niet betaald is. Zoekresultaten voor "beste babyslaap-apps" waren verder vooral
   SEO-lijstjes (narcosis-the-game.com, foliumbiosciences.com) → geen echte kanalen.
+
+## Run 12 december 2026 — Babylist ✅ gemaild
+- [x] **Babylist** (babylist.com, grote VS-babysite met de gids "Best Sound Machines"). Volgens hun Product Reviews Policy
+  (babylist.com/lp/product-review-processes) hebben de redacteuren editorial independence en kunnen merken producten pitchen
+  per mail. Opname hangt niet af van betaling (alleen affiliate-links, die volgens de pagina de keuze niet beïnvloeden). Geen
+  zelfpromotie- of AI-verbod gevonden; de pagina met de Editorial Guidelines gaf een 406 en is dus niet gelezen. Het adres op
+  de pagina is versleuteld (Cloudflare) en wordt ontsleuteld **support@babylist.com**. Er staat geen apart redactieadres;
+  press@ is voor media/booking en partners@ voor betaalde samenwerkingen, dus die zijn niet gebruikt. Gemaild op
+  12 december 2026 via het SMTP-script (onderwerp "Product pitch for the editorial team: Duski, 499 offline sleep sounds").
+  **Eerste contact.** Inhoud zoals bij Lucie's List (499 geluiden, live en offline, zoeken/favorieten, "For you", timer en
+  babymodus gratis, geen account/reclame/tracking, Premium $0.99/mnd of $9.99/jaar), App Store (US, v1.5) + Google Play,
+  aanbod van een Premium-code of screenshots, geen betaalde samenwerking, met afmeldregel. Niet nogmaals mailen zonder reactie.
+- Kandidaat voor een volgende run: een NL-ouderhoek, of een ander internationaal slaap-/wellnesskanaal.
