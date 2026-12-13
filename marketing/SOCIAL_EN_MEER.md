@@ -721,3 +721,17 @@ Eerst de checklist in dit bestand nagelopen: iPhone in Canada stond er nog niet 
   **Reactie 12 dec 15:51 (Christian, Babylist Support, ticket 73RGLY-62695):** pitch wordt doorgestuurd naar de redactie; zij
   nemen zelf contact op bij interesse. Geen antwoord nodig, niet opvolgen (een reply heropent het supportticket).
 - Kandidaat voor een volgende run: een NL-ouderhoek, of een ander internationaal slaap-/wellnesskanaal.
+
+## Run 13 december 2026 — Techlicious ✅ gemaild
+- [x] **Techlicious** (techlicious.com, VS-consumententechsite van Suzanne Kantra, ex-techredacteur van Popular Science en
+  Martha Stewart Living; gids "The Best White Noise Apps"). Contactpagina: info@ is algemeen, en "We do not accept sponsored
+  links"; affiliate-links worden pas na het schrijven toegevoegd. Geen zelfpromotie- of AI-verbod gevonden. Op de teampagina
+  staat het adres van de founder & editor-in-chief (en schrijver van de gids): **suzanne@techlicious.com**. josh@ (sponsoring)
+  niet gebruikt. Gemaild op 13 december 2026 via het SMTP-script (onderwerp "App suggestion for your white noise apps guide:
+  Duski, 499 offline sleep sounds"). **Eerste contact.** Inhoud zoals bij Lucie's List (499 geluiden in 12 rijen, live en
+  offline, zoeken/favorieten, "For you", timer en babymodus gratis, geen account/reclame/tracking, Premium $0.99/mnd of
+  $9.99/jaar), App Store (US, v1.5 en Engelse UI gecontroleerd via de iTunes-lookup) + Google Play, aanbod van een
+  Premium-code of screenshots, geen betaalde samenwerking of sponsored link, met afmeldregel. Niet nogmaals mailen zonder
+  reactie.
+- Kandidaten voor een volgende run (nog niet gecontroleerd): **The Bump** (thebump.com, gids "best baby soothers / white noise
+  sound machines") en **Mumsnet** (UK, "Swears By"-gidsen; let op de regels voor bedrijfsberichten op het forum).
