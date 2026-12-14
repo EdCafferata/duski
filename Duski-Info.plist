@@ -9,5 +9,17 @@
 	<array>
 		<string>audio</string>
 	</array>
+	<!-- duski:// opent de app; nodig als deep link voor App Store in-app events. -->
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>info.cafferata.duski</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>duski</string>
+			</array>
+		</dict>
+	</array>
 </dict>
 </plist>
