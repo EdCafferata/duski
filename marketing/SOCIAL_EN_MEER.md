@@ -735,3 +735,14 @@ Eerst de checklist in dit bestand nagelopen: iPhone in Canada stond er nog niet 
   reactie.
 - Kandidaten voor een volgende run (nog niet gecontroleerd): **The Bump** (thebump.com, gids "best baby soothers / white noise
   sound machines") en **Mumsnet** (UK, "Swears By"-gidsen; let op de regels voor bedrijfsberichten op het forum).
+
+## Run 14 december 2026 — The Bump gecontroleerd, niet gemaild (tijdslimiet)
+- [ ] **The Bump** (thebump.com, VS-babysite van The Knot Worldwide). Volgens de About-pagina (thebump.com/about-us) gaan
+  "product or story pitches" naar **editorial@thebump.com**. newsfeed@ is voor nieuws, pr@ voor pers en
+  GMSsalesinquiries@ voor adverteerders (betaald, niet gebruiken). Volgens het Product Review Process
+  (thebump.com/a/product-review-process, bijgewerkt 14 sep 2026) kiest de redactie zelf op basis van onderzoek en tests,
+  met alleen affiliate-commissie. Geen zelfpromotie- of AI-verbod gevonden. Best of The Bump-awards lopen via een eigen
+  formulier, niet via mail. App Store US gecontroleerd: v1.5, Engelse UI. **Klaar om te mailen** (zelfde inhoud als bij
+  Techlicious/Lucie's List), maar niet verstuurd: de Mac sliep van 10:43 tot 20:21, dus de tijdslimiet was voorbij.
+  Volgende run: als eerste deze mail versturen.
+- Mumsnet blijft kandidaat (nog niet gecontroleerd).
