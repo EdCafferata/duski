@@ -737,7 +737,7 @@ Eerst de checklist in dit bestand nagelopen: iPhone in Canada stond er nog niet 
   sound machines") en **Mumsnet** (UK, "Swears By"-gidsen; let op de regels voor bedrijfsberichten op het forum).
 
 ## Run 14 december 2026 — The Bump gecontroleerd, niet gemaild (tijdslimiet)
-- [ ] **The Bump** (thebump.com, VS-babysite van The Knot Worldwide). Volgens de About-pagina (thebump.com/about-us) gaan
+- [x] **The Bump** (thebump.com, VS-babysite van The Knot Worldwide). ✅ Gemaild op 15 december 2026 (zie hieronder). Volgens de About-pagina (thebump.com/about-us) gaan
   "product or story pitches" naar **editorial@thebump.com**. newsfeed@ is voor nieuws, pr@ voor pers en
   GMSsalesinquiries@ voor adverteerders (betaald, niet gebruiken). Volgens het Product Review Process
   (thebump.com/a/product-review-process, bijgewerkt 14 sep 2026) kiest de redactie zelf op basis van onderzoek en tests,
@@ -746,3 +746,21 @@ Eerst de checklist in dit bestand nagelopen: iPhone in Canada stond er nog niet 
   Techlicious/Lucie's List), maar niet verstuurd: de Mac sliep van 10:43 tot 20:21, dus de tijdslimiet was voorbij.
   Volgende run: als eerste deze mail versturen.
 - Mumsnet blijft kandidaat (nog niet gecontroleerd).
+
+## Run 15 december 2026 — The Bump ✅ gemaild
+- [x] **The Bump** (editorial@thebump.com, het adres voor "product or story pitches" volgens thebump.com/about-us; gecontroleerd
+  op 14 december). Gemaild op 15 december 2026 via het SMTP-script (onderwerp "Product pitch for your baby soothers guide:
+  Duski, 499 offline sleep sounds"). **Eerste contact.** Inhoud zoals bij Techlicious/Lucie's List: 499 geluiden in 12 rijen,
+  live gegenereerd en offline, "For you" per leeftijd, zoeken/favorieten, sleeptimer met fade-out en babymodus gratis, geen
+  account/reclame/tracking, Premium 30 dagen gratis en daarna $0.99/mnd of $9.99/jaar, App Store (US, v1.5 en Engelse UI
+  gecontroleerd via de iTunes-lookup) + Google Play, aanbod van een Premium-code of screenshots, geen betaalde samenwerking,
+  sponsoring of advertentie, met afmeldregel. Niet nogmaals mailen zonder reactie.
+- **Mumsnet** (UK) gecontroleerd: de "Swears By"-gidsen zijn onafhankelijk (merken kunnen niet betalen voor opname, alleen
+  affiliate-links). Gesponsorde artikelen bestaan wel apart en zijn betaald, dus niet gebruiken. De gids "best white noise
+  machines" gaat alleen over hardware. Op "Meet the editorial team" en "How Mumsnet content works" staat geen redactie- of
+  pitchadres, alleen contactus@mumsnet.com voor feedback. /i/contact-us geeft een 404. Daarom **niet gemaild**. Het forum
+  is geen kanaal: zelfpromotie door bedrijven is daar niet de bedoeling. Kandidaat alleen als er een redactieadres opduikt
+  (bv. van Laura, Deputy Head of Editorial Content voor baby/zwangerschap).
+- De Mac sliep tussendoor (10:44 → 19:32), dus de tijdslimiet was voorbij. Daarna niets nieuws meer gedaan.
+- Kandidaat voor een volgende run: een NL-ouderhoek (Vereniging Groot Gezin opnieuw proberen) of een ander internationaal
+  slaap-/wellnesskanaal.
