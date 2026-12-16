@@ -764,3 +764,15 @@ Eerst de checklist in dit bestand nagelopen: iPhone in Canada stond er nog niet 
 - De Mac sliep tussendoor (10:44 → 19:32), dus de tijdslimiet was voorbij. Daarna niets nieuws meer gedaan.
 - Kandidaat voor een volgende run: een NL-ouderhoek (Vereniging Groot Gezin opnieuw proberen) of een ander internationaal
   slaap-/wellnesskanaal.
+
+## Run 16 december 2026 — MadeForMums ✅ gemaild
+- [x] **MadeForMums** (madeformums.com, grote UK-ouder-/babyproductsite van Immediate Media). De contactpagina
+  (madeformums.com/contact-us/) noemt voor "Products for review" het adres **emily.longmanwall@immediate.co.uk**; advertenties
+  en affiliates lopen via aparte adressen (betaald, niet gebruiken). Geen vermelding dat opname alleen betaald kan of dat
+  pitches niet welkom zijn. Gemaild op 16 december 2026 via het SMTP-script (onderwerp "Product for review: Duski, 499 offline
+  sleep sounds for babies (iPhone + Android)"). **Eerste contact.** Inhoud zoals bij The Bump (499 geluiden in 12 rijen, live
+  en offline, "For you" per leeftijd, zoeken/favorieten, timer met fade-out en babymodus gratis, geen account/reclame/tracking,
+  Premium 30 dagen gratis), App Store (GB, v1.5 gecontroleerd via de iTunes-lookup) + Google Play, aanbod van een
+  Premium-code of screenshots, geen betaalde samenwerking, met afmeldregel. Niet nogmaals mailen zonder reactie.
+- Nog niet benaderde Engelstalige oudersites (geen van alle staat al in dit bestand): Fatherly, BabyCenter, What to Expect,
+  Netmums, Emma's Diary, Mother&Baby, Today's Parent, Kidspot. Eerst per site de regels en het pitchadres controleren.
