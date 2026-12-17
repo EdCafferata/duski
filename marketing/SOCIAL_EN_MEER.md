@@ -776,3 +776,17 @@ Eerst de checklist in dit bestand nagelopen: iPhone in Canada stond er nog niet 
   Premium-code of screenshots, geen betaalde samenwerking, met afmeldregel. Niet nogmaals mailen zonder reactie.
 - Nog niet benaderde Engelstalige oudersites (geen van alle staat al in dit bestand): Fatherly, BabyCenter, What to Expect,
   Netmums, Emma's Diary, Mother&Baby, Today's Parent, Kidspot. Eerst per site de regels en het pitchadres controleren.
+
+## Run 17 december 2026 — Today's Parent ✅ gemaild
+- [x] **Today's Parent** (todaysparent.com, grote Canadese oudersite/-tijdschrift, St. Joseph Communications, Toronto). De
+  contactpagina (todaysparent.com/contact-us/) noemt voor "Editorial / Content" het adres **editors@todaysparent.com**;
+  advertenties lopen apart. Geen vermelding dat opname alleen betaald kan of dat pitches niet welkom zijn. Gemaild op
+  17 december 2026 via het SMTP-script (onderwerp "Duski: 499 offline sleep sounds for babies (iPhone + Android)").
+  **Eerste contact.** Inhoud zoals bij MadeForMums (499 geluiden in 12 rijen, live en offline, "For you" per leeftijd,
+  zoeken/favorieten, timer met fade-out en babymodus gratis, geen account/reclame/tracking, Premium 30 dagen gratis),
+  App Store (CA, v1.5 gecontroleerd via de iTunes-lookup) + Google Play, aanbod van een Premium-code of screenshots, geen
+  betaalde samenwerking, met afmeldregel. Niet nogmaals mailen zonder reactie.
+- ⚠️ **Mother&Baby** (motherandbaby.com, Bauer): de contactpagina geeft geautomatiseerde bezoekers een betaalmuur (HTTP 402,
+  TollBit) → regels niet te controleren, overgeslagen. Ed kan de pagina zelf bekijken.
+- Kidspot (AU): niet op te halen in deze run. Nog open: Fatherly, BabyCenter, What to Expect, Netmums, Emma's Diary, Kidspot.
+- De Mac sliep tijdens de run (ca. 10:50 → 22:14), dus de tijdslimiet was voorbij.
