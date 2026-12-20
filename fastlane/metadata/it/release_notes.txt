@@ -1,5 +1,3 @@
-Novità della 1.5:
-• 499 suoni in 12 file, tutti generati dal vivo sul tuo dispositivo: pioggia, acqua, vento, natura, fuoco, casa, viaggi, toni, musica e mix.
-• Ricerca per nome, in ogni lingua.
-• Preferiti: tieni premuto un suono.
-• Timer subito sotto «Per te», «Sempre attivo» come pulsante rosso.
+Novità della 1.6:
+• Il primo suono di ogni fila ora è gratuito: 12 suoni gratuiti, uno per ogni fila.
+• Ascolta prima: ogni suono bloccato ha un pulsante per provarlo per 30 secondi.

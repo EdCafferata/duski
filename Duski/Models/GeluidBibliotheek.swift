@@ -1,7 +1,7 @@
 import Foundation
 
 /// Eén losse, mixbare geluidslaag uit geluiden.json (#8). `isPremium` bepaalt of
-/// het abonnement nodig is; gratis zijn witte ruis, regen, hartslag en klankschaal
+/// het abonnement nodig is; gratis is het eerste geluid van elke rij
 /// (plus altijd de "Voor jou"-mix).
 struct GeluidOptie: Identifiable, Hashable {
     let id: String

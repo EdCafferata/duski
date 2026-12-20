@@ -1,5 +1,3 @@
-Novedades de la 1.5:
-• 499 sonidos en 12 filas, todos generados en vivo en tu dispositivo: lluvia, agua, viento, naturaleza, fuego, hogar, viajes, tonos, música y mezclas.
-• Búsqueda por nombre, en cualquier idioma.
-• Favoritos: mantén pulsado un sonido.
-• Temporizador justo debajo de «Para ti», «Siempre activo» como botón rojo.
+Novedades de la 1.6:
+• El primer sonido de cada fila ahora es gratis: 12 sonidos gratis, uno de cada fila.
+• Escucha primero: cada sonido bloqueado tiene un botón para probarlo durante 30 segundos.

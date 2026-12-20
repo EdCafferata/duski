@@ -71,6 +71,7 @@ struct MixerView: View {
                 // Alleen in Debug: startsituaties voor screenshots (zie Demo).
                 if Demo.aan("demoVoorJou") { mixer.speelVoorJou(VoorJouMix.voor(leeftijdsGroep)) }
                 if let id = Demo.tekst("demoGeluid"), let optie = GeluidBibliotheek.optie(id: id) { mixer.schakel(optie) }
+                if let id = Demo.tekst("demoVoorproef"), let optie = GeluidBibliotheek.optie(id: id) { mixer.schakelVoorproef(optie) }
                 if let minuten = Demo.tekst("demoTimer").flatMap(Int.init) {
                     slaapTimer.start(minuten: minuten, mixer: mixer)
                     try? await Task.sleep(for: .seconds(0.6))
@@ -201,6 +202,7 @@ private struct GeluidTegel: View {
 
     var body: some View {
         let actief = !vergrendeld && mixer.isActief(optie)
+        let voorproef = vergrendeld && mixer.voorproefID == optie.id
 
         VStack(spacing: 7) {
             Button {
@@ -236,7 +238,7 @@ private struct GeluidTegel: View {
                 .frame(width: breedte)
                 .padding(.horizontal, 4)
                 .padding(.vertical, 10)
-                .opacity(vergrendeld ? 0.6 : 1)
+                .opacity(vergrendeld && !voorproef ? 0.6 : 1)
             }
             .buttonStyle(.plain)
             .contextMenu {
@@ -247,6 +249,17 @@ private struct GeluidTegel: View {
                         Label("Toevoegen aan favorieten", systemImage: "star")
                     }
                 }
+            }
+
+            // Ook vrije tegels reserveren de ruimte van de knop: een rij (LazyHStack) krijgt de
+            // hoogte van de eerste tegel, en die is meestal gratis; anders vallen knoppen weg.
+            if vergrendeld {
+                VoorproefKnop(optie: optie, mixer: mixer)
+                    .padding(.bottom, 8)
+            } else if !actief {
+                VoorproefKnop(optie: optie, mixer: mixer)
+                    .padding(.bottom, 8)
+                    .hidden()
             }
 
             if actief {
@@ -262,7 +275,39 @@ private struct GeluidTegel: View {
             }
         }
         .frame(width: breedte)
-        .background(actief ? AnyShapeStyle(.tint.opacity(0.25)) : AnyShapeStyle(.thinMaterial), in: .rect(cornerRadius: 14))
+        .background(actief || voorproef ? AnyShapeStyle(.tint.opacity(0.25)) : AnyShapeStyle(.thinMaterial), in: .rect(cornerRadius: 14))
+    }
+}
+
+/// Knop onder een vergrendeld geluid: 30 seconden gratis luisteren, met aftellen.
+private struct VoorproefKnop: View {
+    let optie: GeluidOptie
+    @ObservedObject var mixer: GeluidsMixer
+
+    var body: some View {
+        let speelt = mixer.voorproefID == optie.id
+        Button {
+            mixer.schakelVoorproef(optie)
+        } label: {
+            HStack(spacing: 4) {
+                Image(systemName: speelt ? "stop.fill" : "play.fill")
+                    .font(.system(size: 9))
+                if speelt, let einde = mixer.voorproefEinde {
+                    TimelineView(.periodic(from: .now, by: 1)) { context in
+                        Text(verbatim: "\(max(0, Int(einde.timeIntervalSince(context.date).rounded(.up)))) s")
+                            .monospacedDigit()
+                    }
+                } else {
+                    Text(verbatim: "\(Int(GeluidsMixer.voorproefDuur)) s")
+                }
+            }
+            .font(.caption2.weight(.semibold))
+            .padding(.horizontal, 10)
+            .padding(.vertical, 4)
+            .background(.tint.opacity(speelt ? 0.35 : 0.15), in: .capsule)
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(speelt ? Text("Voorproef stoppen") : Text("Voorproef van 30 seconden"))
     }
 }
 

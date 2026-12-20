@@ -63,6 +63,9 @@ def maak_mix(a, b):
 
 MIX = RIJ("mixen", "🎛️", "Mixen|Mixes|Mischungen|Mélanges|Mezclas|Mix|ミックス|Misturas", [maak_mix(a, b) for a, b in MIXEN])
 ALLE_RIJEN = RIJEN + [MIX]
+# Het eerste geluid van elke rij is gratis (Ed, 20 dec 2026), zodat je elke rij kunt proberen.
+for r in ALLE_RIJEN:
+    r["geluiden"][0]["premium"] = False
 
 # ---------------------------------------------------------------- controles
 ids = [g["id"] for r in ALLE_RIJEN for g in r["geluiden"]]
@@ -71,7 +74,7 @@ assert not dubbel, f"dubbele ids: {dubbel}"
 import re
 assert all(re.fullmatch(r"[a-z0-9_]+", i) for i in ids), [i for i in ids if not re.fullmatch(r"[a-z0-9_]+", i)]
 gratis = [g["id"] for r in ALLE_RIJEN for g in r["geluiden"] if not g["premium"]]
-assert sorted(gratis) == ["hartslag", "klankschaal", "regen", "wit"], gratis
+assert sorted(gratis) == sorted(r["geluiden"][0]["id"] for r in ALLE_RIJEN), gratis
 for r in ALLE_RIJEN:
     for g in r["geluiden"]:
         for t, n in g["titel"].items():

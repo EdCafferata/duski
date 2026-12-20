@@ -1,5 +1,3 @@
-Neu in 1.5:
-• 499 Klänge in 12 Reihen, alle live auf deinem Gerät erzeugt: Regen, Wasser, Wind, Natur, Feuer, Zuhause, Reisen, Töne, Musik und Mischungen.
-• Suche nach Namen, in jeder Sprache.
-• Favoriten: einen Klang gedrückt halten.
-• Sleeptimer direkt unter „Für dich“, „Immer an“ als roter Knopf.
+Neu in 1.6:
+• Der erste Klang jeder Reihe ist jetzt kostenlos: 12 kostenlose Klänge, einer aus jeder Reihe.
+• Erst reinhören: Jeder gesperrte Klang hat eine Taste, um ihn 30 Sekunden lang auszuprobieren.

@@ -35,7 +35,8 @@ final class GeneratorTests: XCTestCase {
     func testBibliotheekIsCompleet() {
         let alle = GeluidBibliotheek.alleOpties
         XCTAssertEqual(Set(alle.map(\.id)).count, alle.count, "dubbele id's")
-        XCTAssertEqual(Set(alle.filter { !$0.isPremium }.map(\.id)), ["wit", "regen", "hartslag", "klankschaal"])
+        // Precies het eerste geluid van elke rij is gratis.
+        XCTAssertEqual(Set(alle.filter { !$0.isPremium }.map(\.id)), Set(GeluidBibliotheek.rijen.compactMap { $0.opties.first?.id }))
         XCTAssertEqual(GeluidBibliotheek.rijen.count, 12)
         XCTAssertFalse(alle.contains { $0.titel.isEmpty || $0.lagen.isEmpty })
         XCTAssertFalse(GeluidBibliotheek.zoek("regen").isEmpty)

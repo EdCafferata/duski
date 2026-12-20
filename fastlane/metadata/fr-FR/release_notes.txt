@@ -1,5 +1,3 @@
-Nouveautés 1.5 :
-• 499 sons en 12 rangées, tous générés en direct sur ton appareil : pluie, eau, vent, nature, feu, maison, voyage, sons, musique et mélanges.
-• Recherche par nom, dans toutes les langues.
-• Favoris : appuie longuement sur un son.
-• Minuteur juste sous « Pour toi », « Toujours allumé » en bouton rouge.
+Nouveautés de la 1.6 :
+• Le premier son de chaque rangée est désormais gratuit : 12 sons gratuits, un par rangée.
+• Écoute d'abord : chaque son verrouillé a un bouton pour l'essayer pendant 30 secondes.

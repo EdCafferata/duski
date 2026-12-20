@@ -13,6 +13,11 @@ final class GeluidsMixer: ObservableObject {
     @Published var volumes: [String: Float] = [:]
     /// Speelt nu de "Voor jou"-mix van de leeftijdsgroep (altijd gratis, ook met premium-lagen).
     @Published private(set) var voorJouActief = false
+    /// Voorproef van een vergrendeld geluid: speelt maximaal `voorproefDuur` seconden en stopt dan vanzelf.
+    @Published private(set) var voorproefID: String?
+    @Published private(set) var voorproefEinde: Date?
+    static let voorproefDuur: TimeInterval = 30
+    private var voorproefTaak: Task<Void, Never>?
 
     private var maximaalVolume: Float = 1.0
 
@@ -61,6 +66,7 @@ final class GeluidsMixer: ObservableObject {
     /// Slechts één geluid tegelijk actief: een nieuwe keuze stopt eerst alle
     /// andere lagen, zodat altijd de laatste keuze overblijft.
     func schakel(_ optie: GeluidOptie) {
+        stopVoorproefTimer()
         if voorJouActief {
             // Na de "Voor jou"-mix: lagen weer op het standaardvolume laten starten.
             let mixLagen = actieveOpties
@@ -82,6 +88,7 @@ final class GeluidsMixer: ObservableObject {
     /// Start de "Voor jou"-mix: stopt wat er speelt en start alle lagen tegelijk,
     /// elk op het eigen volume (begrensd door de leeftijdslimiet).
     func speelVoorJou(_ mix: VoorJouMix) {
+        stopVoorproefTimer()
         for id in Array(actieveOpties) { stopLaag(id: id) }
         for laag in mix.lagen {
             guard let optie = GeluidBibliotheek.optie(id: laag.id) else { continue }
@@ -139,7 +146,32 @@ final class GeluidsMixer: ObservableObject {
         }
     }
 
+    /// Speelt een (premium-)geluid 30 seconden als voorproef; nog eens tikken stopt hem.
+    @MainActor
+    func schakelVoorproef(_ optie: GeluidOptie) {
+        if voorproefID == optie.id {
+            stopAlles()
+            return
+        }
+        if isActief(optie) { stopVoorproefTimer() } else { schakel(optie) }
+        voorproefID = optie.id
+        voorproefEinde = Date().addingTimeInterval(Self.voorproefDuur)
+        voorproefTaak = Task { [weak self] in
+            try? await Task.sleep(for: .seconds(Self.voorproefDuur))
+            guard !Task.isCancelled, let self, self.voorproefID == optie.id else { return }
+            self.stopAlles()
+        }
+    }
+
+    private func stopVoorproefTimer() {
+        voorproefTaak?.cancel()
+        voorproefTaak = nil
+        voorproefID = nil
+        voorproefEinde = nil
+    }
+
     func stopAlles() {
+        stopVoorproefTimer()
         for id in Array(actieveOpties) {
             guard let node = nodes[id] else { continue }
             engine.disconnectNodeOutput(node)
