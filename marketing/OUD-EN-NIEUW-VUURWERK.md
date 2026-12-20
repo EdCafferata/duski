@@ -1,0 +1,48 @@
+# Duski: oud en nieuw / vuurwerk (DRAFT, niets gepubliceerd)
+
+Gemaakt door de inbox-run van 20 dec 2026. Het moment is **27 tot 31 dec**: in NL en BE knalt het vuurwerk al dagen
+voor de jaarwisseling, en ouders zoeken dan naar manieren om de baby te laten doorslapen. Ed beslist of en waar dit
+geplaatst wordt. Altijd beide store-links gebruiken.
+
+Feiten (alleen wat al vaststaat): 499 geluiden in 12 rijen, alles live op het toestel gegenereerd, werkt offline,
+geen account, geen advertenties, babymodus met volumelimiet. **Geen medische claims** ("beschermt het gehoor", "voorkomt
+schrikken" e.d. niet gebruiken).
+
+## Social post NL (Instagram / Facebook / LinkedIn)
+
+Knallen buiten, slapen binnen. 🎆🌙
+
+Rond oud en nieuw is het dagenlang onrustig op straat. Een gelijkmatig achtergrondgeluid kan helpen om losse knallen
+minder op te laten vallen, zodat je kleintje (en jij) wat makkelijker doorslaapt.
+
+Duski heeft 499 rustige geluiden: regen, bruine ruis, ventilator, zee en nog veel meer. Alles wordt live op je telefoon
+gemaakt, dus het werkt ook zonder internet. En met de babymodus blijft het volume binnen een veilige grens.
+
+Geen account, geen advertenties.
+📱 iPhone: https://apps.apple.com/app/id6806373286
+🤖 Android: https://play.google.com/store/apps/details?id=info.cafferata.duski
+
+#oudennieuw #vuurwerk #babyslaap #slaapgeluiden #whitenoise #duski
+
+## Social post EN (kort)
+
+Fireworks outside, sleep inside. 🎆
+A steady background sound can make sudden bangs stand out less. Duski has 499 calm sounds (rain, brown noise, fan,
+ocean…), generated live on your phone and fully offline, with a baby mode that caps the volume. No account, no ads.
+iPhone: https://apps.apple.com/app/id6806373286 · Android: https://play.google.com/store/apps/details?id=info.cafferata.duski
+
+## 10-s Shorts/TikTok-concept
+
+1. (0–3 s) Donkere babykamer, buiten flitsen en een gedempte knal. Tekst: *"Oud en nieuw, dag 3…"*
+2. (3–6 s) Hand pakt de telefoon en tikt in Duski op **Bruine ruis**, met de babymodus aan. De knallen klinken zachter onder de ruis.
+3. (6–10 s) Rustig beeld van het bedje. Tekst: *"499 geluiden · offline · Duski"* + "link in bio".
+Audio: opnemen uit de app-engine (zoals de eerdere Shorts), vuurwerk alleen als zachte, rechtenvrije sfeerlaag.
+
+## Optioneel: één zin voor de influencer-DM (alleen 27–31 dec)
+
+"Handig met het vuurwerk rond oud en nieuw: Duski draait een gelijkmatig geluid op de achtergrond, ook offline."
+
+## Ed doet dit
+
+- [ ] Kiezen of en waar de post komt (IG, FB, LinkedIn), plaatsen rond 27 of 28 dec
+- [ ] Shorts-clip opnemen (of overslaan)

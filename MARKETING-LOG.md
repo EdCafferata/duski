@@ -110,3 +110,6 @@
 ## 6 dec 2026 (22:2x-routine)
 - **Launchkit Duski 1.5 (draft)** — `marketing/LAUNCH-1.5-499-GELUIDEN.md`: social post NL+EN (beide store-links), 15-s TikTok/Shorts-concept,
   korte update-mail voor eerdere contacten (Ed beslist wie), één zin voor de influencer-DM. Niets gepubliceerd of verstuurd.
+
+## 20 dec 2026 (inbox-run ~21:2x)
+- **Oud en nieuw / vuurwerk (draft)**: `marketing/OUD-EN-NIEUW-VUURWERK.md` bevat een NL- en een EN-post (met beide store-links), een Shorts-concept van 10 s en één DM-zin. Bedoeld voor 27 tot 31 dec. Zonder medische claims. Niets gepubliceerd.
