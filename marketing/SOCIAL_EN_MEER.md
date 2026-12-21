@@ -790,3 +790,15 @@ Eerst de checklist in dit bestand nagelopen: iPhone in Canada stond er nog niet 
   TollBit) → regels niet te controleren, overgeslagen. Ed kan de pagina zelf bekijken.
 - Kidspot (AU): niet op te halen in deze run. Nog open: Fatherly, BabyCenter, What to Expect, Netmums, Emma's Diary, Kidspot.
 - De Mac sliep tijdens de run (ca. 10:50 → 22:14), dus de tijdslimiet was voorbij.
+
+## Run 21 december 2026 — gezocht, niets gemaild
+- **Fatherly** (fatherly.com/how-to-pitch-fatherly): pitches@fatherly.com is alleen voor **verhaalpitches van freelance
+  schrijvers** ("2-3 sentence story pitch, as well as any clips"), niet voor product-/merkpitches → **niet gemaild**, geen
+  kanaal voor een app-pitch.
+- **Netmums** (UK): alleen help@netmums.com (helpdesk) gevonden, geen redactie-/productadres → niet gemaild.
+- **BabyCenter**, **Emma's Diary** (UK, nu Everyday Health) en **Kidspot** (AU): geen officieel redactie- of pitchadres in de
+  zoekresultaten, alleen gegokte adrespatronen van contactdatabases → niet gebruikt. What to Expect: niet geopend in de browser.
+- Kandidaat: **Sleep Foundation** (sleepfoundation.org, slaapsite met productreviews). Volgens zoekresultaten gaan vragen over
+  "product selection" en suggesties naar contact@sleepfoundation.org; "Pitch Us" is voor betaalde schrijvers. De pagina's
+  (advertising disclosure, editorial policy) gaven een 403 voor geautomatiseerd lezen, dus niet gecontroleerd of opname
+  betaald is → **nog niet gemaild**. Ed kan de advertising-disclosure-pagina zelf bekijken; daarna eventueel mailen.
