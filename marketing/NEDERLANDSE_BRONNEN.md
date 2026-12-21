@@ -181,7 +181,7 @@ edcafferata@icloud.com
 
 ## Checklist
 
-- [ ] Zozwanger.nl — contactformulier bevestigd + tekst klaargezet (18 september
+- [ ] ~~Zozwanger.nl~~ — **afgevallen 21 december 2026 (besluit Ed: "laat maar vallen")**, niet meer benaderen. Historie: contactformulier bevestigd + tekst klaargezet (18 september
   2026, zie boven). 21 december 2026 op verzoek van Ed ingevuld (bijgewerkte tekst: iOS +
   Android, 499 geluiden, v1.6) en op Verzenden geklikt in Claude's ingebouwde browser →
   foutmelding "Er is een fout opgetreden bij het versturen van het bericht" (waarschijnlijk
