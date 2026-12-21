@@ -182,8 +182,16 @@ edcafferata@icloud.com
 ## Checklist
 
 - [ ] Zozwanger.nl — contactformulier bevestigd + tekst klaargezet (18 september
-  2026, zie boven), wacht op invullen/verzenden door Ed (CAPTCHA aanwezig)
-- [ ] Slaaptipsvoorbabys.nl — contactformulier daadwerkelijk ingevuld (17 september
+  2026, zie boven). 21 december 2026 op verzoek van Ed ingevuld (bijgewerkte tekst: iOS +
+  Android, 499 geluiden, v1.6) en op Verzenden geklikt in Claude's ingebouwde browser →
+  foutmelding "Er is een fout opgetreden bij het versturen van het bericht" (waarschijnlijk
+  de reCAPTCHA-check op een geautomatiseerde browser). **Niet verzonden**, niet omzeild;
+  Ed kan het formulier zelf versturen (zozwanger.nl/vragen/)
+- [x] Slaaptipsvoorbabys.nl — ✅ **verzonden 21 december 2026** via het contactformulier
+  (op verzoek van Ed, ingebouwde browser, bevestiging "Gelukt! Je ontvangt snel een reactie").
+  Bijgewerkte tekst: iOS + Android, 499 geluiden, v1.6, gepositioneerd als aanvulling op hun
+  eigen Slaaptips+ (geen coaching, alleen geluiden), antwoordadres the-it-crowd@cafferata.info,
+  aanbod Premium-code, geen betaalde samenwerking. Historie: formulier eerder ingevuld (17 september
   2026, via Claude's ingebouwde browser: naam/e-mail/bericht staan klaar op
   slaaptipsvoorbabys.nl/contact/ met de positionerings-tekst t.o.v. Slaaptips+),
   **niet verzonden** — dit is Claude's eigen geïsoleerde browserpane, niet Eds
@@ -194,7 +202,9 @@ edcafferata@icloud.com
   waarschijnlijk); opnieuw onderzocht 20 augustus 2026, nog steeds geen aparte
   redactie-ingang gevonden. Blijft kandidaat om over te slaan tenzij een beter
   contact opduikt
-- [ ] De Moeder De Vrouw — contact nog niet gevonden (contactpagina blokkeert
+- [ ] ~~De Moeder De Vrouw~~ — **afgevallen 21 december 2026**: demoederdevrouw.nl toont
+  alleen nog een standaardpagina "CyberPanel Installed" en /contact/ geeft een 404; de site
+  bestaat niet meer. Historie: contact nog niet gevonden (contactpagina blokkeert
   geautomatiseerde toegang, 403 bij herhaalde poging 18 augustus 2026; opnieuw
   gezocht 20 augustus 2026, geen los redactie-e-mailadres via websearch
   gevonden, blijft "on hold" voor handmatig opzoeken door Ed)
@@ -213,7 +223,10 @@ edcafferata@icloud.com
 - [x] Webwijzer.nl — info@webwijzer.nl — 6 september 2026, verzonden via het SMTP-script
 - [x] Androidworld.nl — redactie@androidworld.nl — 25 september 2026, verzonden via
   het SMTP-script (Android-invalshoek: 100% on-device gegenereerd geluid, offline)
-- [ ] Android Planet — alleen tipformulier (androidplanet.nl/over-ons/tip-redactie/,
+- [x] Android Planet — ✅ **verzonden 21 december 2026** via het tipformulier (categorie
+  "App", op verzoek van Ed, ingebouwde browser; cookies geweigerd; bevestiging "Bedankt voor je
+  tip"). Tech-invalshoek: 499 geluiden live op het toestel gegenereerd, offline, Play + App
+  Store, aanbod Premium-code voor een review. Historie: alleen tipformulier (androidplanet.nl/over-ons/tip-redactie/,
   categorie "App"); het in zoekresultaten genoemde redactie@androidplanet.nl staat
   niet op de site zelf, dus niet gemaild. Kandidaat voor webformulier-voorbereiding
   (Androidworld-tekst hergebruiken), wacht op verzending door Ed
