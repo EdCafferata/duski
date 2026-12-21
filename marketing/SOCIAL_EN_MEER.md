@@ -809,3 +809,11 @@ Eerst de checklist in dit bestand nagelopen: iPhone in Canada stond er nog niet 
   account/reclame/tracking, Premium vanaf $0.99/mnd of $9.99/jaar, App Store (US, v1.6 gecontroleerd via de iTunes-lookup) +
   Google Play, aanbod van een Premium-code of screenshots, geen betaalde samenwerking, met afmeldregel. Niet nogmaals mailen
   zonder reactie. Biedt Sleep Foundation alleen betaalde opname aan, dan niet ingaan.
+- [x] **Mother&Baby** (motherandbaby.com, UK, Bauer) — op verzoek van Ed ("mail Mother&Baby ook maar gewoon") gemaild naar
+  Products Editor **lorna.white@bauermedia.co.uk** (adres van hun contactpagina volgens de zoekresultaten; de pagina zelf gaf
+  op 17 dec een HTTP 402 voor geautomatiseerde bezoekers). Gemaild op 21 december 2026 via het SMTP-script (onderwerp
+  "Product suggestion: Duski, 499 offline sleep sounds for babies (iPhone + Android)"). **Eerste contact.** Inhoud zoals bij
+  Sleep Foundation (499 geluiden, offline, "For you", timer en babymodus gratis, eerste geluid per rij gratis + 30 s
+  voorproef, geen account/reclame/tracking, optioneel Premium), App Store (GB, v1.6 gecontroleerd via de iTunes-lookup) +
+  Google Play, aanbod van een Premium-code of screenshots, geen betaalde samenwerking, met afmeldregel. Niet nogmaals mailen
+  zonder reactie.
