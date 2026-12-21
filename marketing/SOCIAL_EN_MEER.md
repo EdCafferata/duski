@@ -802,3 +802,10 @@ Eerst de checklist in dit bestand nagelopen: iPhone in Canada stond er nog niet 
   "product selection" en suggesties naar contact@sleepfoundation.org; "Pitch Us" is voor betaalde schrijvers. De pagina's
   (advertising disclosure, editorial policy) gaven een 403 voor geautomatiseerd lezen, dus niet gecontroleerd of opname
   betaald is → **nog niet gemaild**. Ed kan de advertising-disclosure-pagina zelf bekijken; daarna eventueel mailen.
+- [x] **Sleep Foundation** — op verzoek van Ed ("mail Sleep Foundation maar gewoon") toch gemaild naar
+  **contact@sleepfoundation.org**, op 21 december 2026 via het SMTP-script (onderwerp "App suggestion: Duski, 499 offline sleep
+  sounds (iPhone + Android)"). **Eerste contact.** Inhoud: 499 geluiden in 12 rijen, live en offline, zoeken/favorieten,
+  "For you" per leeftijd, timer met fade-out en babymodus gratis, eerste geluid per rij gratis + 30 s voorproef (v1.6), geen
+  account/reclame/tracking, Premium vanaf $0.99/mnd of $9.99/jaar, App Store (US, v1.6 gecontroleerd via de iTunes-lookup) +
+  Google Play, aanbod van een Premium-code of screenshots, geen betaalde samenwerking, met afmeldregel. Niet nogmaals mailen
+  zonder reactie. Biedt Sleep Foundation alleen betaalde opname aan, dan niet ingaan.
