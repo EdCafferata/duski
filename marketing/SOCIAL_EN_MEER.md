@@ -910,7 +910,7 @@ Teksten staan in `/Volumes/Backup-Ed/AI/scratch_marketing/<platform>/versturen/`
   `note/versturen/duski-note-japan.md`
 - [x] **Ameba Blog (Japan)** — ✅ 21 dec: blog https://ameblo.jp/duski-jp/ (ontwerp 夜空, profiel ingevuld) en eerste bericht gepubliceerd: https://ameblo.jp/duski-jp/entry-12988174291.html. Gratis blog "Duski 開発日記": profiel + eerste (ander) bericht, geen externe advertenties.
   `ameblo/versturen/duski-ameblo-japan.md`
-- [ ] **Instagram (DE)** — 3 Duitse captions voor @ed_cafferata (optie: apart account @duski.sleep met bio).
+- [ ] **Instagram (DE)** — 21 dec: post 1 (witte ruis + AAP-regel) gedeeld op @ed_cafferata: https://www.instagram.com/ed_cafferata/p/DhOiojHh8Oo/ ; posts 2 en 3 volgen later. 3 Duitse captions voor @ed_cafferata (optie: apart account @duski.sleep met bio).
   `instagram/versturen/duski-instagram-de.md`
 - [x] **Pinterest (DE)** — ✅ **3 pins gepubliceerd 21 december 2026** op het nieuwe openbare bord "Babyschlaf: Einschlafhilfen & Tipps" (account The IT Crowd). Geen nieuw account: Duits bord "Babyschlaf: Einschlafhilfen & Tipps" + 3 pins (afbeeldingen
   uit de Duitse App Store-screenshots v1.6, link naar de DE-App Store). `pinterest/versturen/duski-pinterest-de.md`
