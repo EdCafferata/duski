@@ -908,7 +908,7 @@ Teksten staan in `/Volumes/Backup-Ed/AI/scratch_marketing/<platform>/versturen/`
   telling van Japanse tekens). `x/versturen/duski-x-japan.md`
 - [x] **note.com (Japan)** — ✅ 21 dec: account https://note.com/duski_jp (profiel ingevuld) en eerste artikel gepubliceerd: https://note.com/duski_jp/n/ne46dad45c287. Gratis account duski_jp: profiel + eerste artikel over witte ruis en de AAP-regel.
   `note/versturen/duski-note-japan.md`
-- [ ] **Ameba Blog (Japan)** — gratis blog "Duski 開発日記": profiel + eerste (ander) bericht, geen externe advertenties.
+- [x] **Ameba Blog (Japan)** — ✅ 21 dec: blog https://ameblo.jp/duski-jp/ (ontwerp 夜空, profiel ingevuld) en eerste bericht gepubliceerd: https://ameblo.jp/duski-jp/entry-12988174291.html. Gratis blog "Duski 開発日記": profiel + eerste (ander) bericht, geen externe advertenties.
   `ameblo/versturen/duski-ameblo-japan.md`
 - [ ] **Instagram (DE)** — 3 Duitse captions voor @ed_cafferata (optie: apart account @duski.sleep met bio).
   `instagram/versturen/duski-instagram-de.md`
