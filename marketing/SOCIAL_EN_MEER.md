@@ -912,7 +912,7 @@ Teksten staan in `/Volumes/Backup-Ed/AI/scratch_marketing/<platform>/versturen/`
   `ameblo/versturen/duski-ameblo-japan.md`
 - [ ] **Instagram (DE)** — 3 Duitse captions voor @ed_cafferata (optie: apart account @duski.sleep met bio).
   `instagram/versturen/duski-instagram-de.md`
-- [ ] **Pinterest (DE)** — geen nieuw account: Duits bord "Babyschlaf: Einschlafhilfen & Tipps" + 3 pins (afbeeldingen
+- [x] **Pinterest (DE)** — ✅ **3 pins gepubliceerd 21 december 2026** op het nieuwe openbare bord "Babyschlaf: Einschlafhilfen & Tipps" (account The IT Crowd). Geen nieuw account: Duits bord "Babyschlaf: Einschlafhilfen & Tipps" + 3 pins (afbeeldingen
   uit de Duitse App Store-screenshots v1.6, link naar de DE-App Store). `pinterest/versturen/duski-pinterest-de.md`
 - [ ] **Facebook-pagina (DE)** — nieuwe pagina "Duski – Einschlafgeräusche": intro, beschrijving, 3 posts; alleen op de
   eigen pagina posten (oudergroepen verbieden zelfpromotie), nooit boosten. `facebook/versturen/duski-facebook-de.md`
