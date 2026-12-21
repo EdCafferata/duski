@@ -198,7 +198,7 @@ edcafferata@icloud.com
   Chrome, dus de tab blijft niet vanzelf open voor Ed. Tekst staat hieronder klaar
   om handmatig in te vullen of desnoods opnieuw te laten voorbereiden in een
   sessie met toegang tot Eds eigen browser
-- [ ] Oppasland.nl — support@oppasland.nl (lage prioriteit, verkeerde ingang
+- [x] Oppasland.nl — ✅ **gemaild 21 december 2026** naar **info@oppasland.nl** (op verzoek van Ed: "maak daar info@ van"; domein heeft Google-MX) via het SMTP-script, onderwerp "Tip voor jullie lezers: Duski, slaapgeluiden-app voor baby's (iPhone + Android)", beide store-links, v1.6, aanbod Premium-code, geen betaalde samenwerking, met afmeldregel. Niet nogmaals mailen zonder reactie. Historie: support@oppasland.nl (lage prioriteit, verkeerde ingang
   waarschijnlijk); opnieuw onderzocht 20 augustus 2026, nog steeds geen aparte
   redactie-ingang gevonden. Blijft kandidaat om over te slaan tenzij een beter
   contact opduikt
