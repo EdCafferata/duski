@@ -902,3 +902,18 @@ Premium (geen prijs), aanbod Premium-code, expliciet geen betaalde samenwerking/
   sites, ikujiradio, kosodate-media), DE: urbia.de (Funke, info@urbia.de — zelfde uitgever als ELTERN, eerst reactie
   afwachten), familienleben.ch/AT-oudersites.
 
+### Eigen accounts JP/DE (21 december 2026, op verzoek van Ed) — klaargezet, accounts maakt Ed zelf aan
+Teksten staan in `/Volumes/Backup-Ed/AI/scratch_marketing/<platform>/versturen/` (lokaal, niet in deze repo).
+- [ ] **X (Japan)** — nieuw account @duski_jp: naam, bio, vastgezette post + 5 posts (lengte gecontroleerd op X' dubbele
+  telling van Japanse tekens). `x/versturen/duski-x-japan.md`
+- [ ] **note.com (Japan)** — gratis account duski_jp: profiel + eerste artikel over witte ruis en de AAP-regel.
+  `note/versturen/duski-note-japan.md`
+- [ ] **Ameba Blog (Japan)** — gratis blog "Duski 開発日記": profiel + eerste (ander) bericht, geen externe advertenties.
+  `ameblo/versturen/duski-ameblo-japan.md`
+- [ ] **Instagram (DE)** — 3 Duitse captions voor @ed_cafferata (optie: apart account @duski.sleep met bio).
+  `instagram/versturen/duski-instagram-de.md`
+- [ ] **Pinterest (DE)** — geen nieuw account: Duits bord "Babyschlaf: Einschlafhilfen & Tipps" + 3 pins (afbeeldingen
+  uit de Duitse App Store-screenshots v1.6, link naar de DE-App Store). `pinterest/versturen/duski-pinterest-de.md`
+- [ ] **Facebook-pagina (DE)** — nieuwe pagina "Duski – Einschlafgeräusche": intro, beschrijving, 3 posts; alleen op de
+  eigen pagina posten (oudergroepen verbieden zelfpromotie), nooit boosten. `facebook/versturen/duski-facebook-de.md`
+
