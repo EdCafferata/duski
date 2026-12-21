@@ -853,9 +853,15 @@ spreekt (nl, en, de, fr, es, it, ja, pt-BR). Alleen gezocht, **niets gemaild**.
   App Store (AE, v1.6 gecontroleerd via de iTunes-lookup) + Google Play, optioneel Premium (geen prijs genoemd), aanbod
   Premium-code, geen betaalde samenwerking, met afmeldregel. Bij een bounce: online editor daniel.shepherd@ proberen.
   Niet nogmaals mailen zonder reactie.
-- [ ] **Baby Calendar / ベビーカレンダー** (JP, "grootste opvoedsite van Japan" volgens eigen zeggen, met jaarlijkse
+- [x] **Baby Calendar / ベビーカレンダー** (JP, "grootste opvoedsite van Japan" volgens eigen zeggen, met jaarlijkse
   "ベビーカレンダーアワード"). Persadres in hun eigen persberichten (feb 2025): **info@baby-calendar.jp**. Nog niet gecontroleerd
-  of app-tips welkom zijn of dat opname betaald is (corp.baby-calendar.jp nalopen). Japanse pitch nodig.
+  of app-tips welkom zijn of dat opname betaald is. ✅ **Gemaild 21 december 2026** (op verzoek van Ed) naar
+  info@baby-calendar.jp (Google-MX) via het SMTP-script, onderwerp "【アプリ紹介】赤ちゃんの寝かしつけ用サウンドアプリ「Duski」
+  （iPhone・Android）". **Eerste contact.** Japanstalige pitch (aan 編集部 ご担当者様): 499 geluiden, offline, leeftijdssuggesties,
+  timer en babymodus gratis, eerste geluid per rij gratis + 30 s voorproef, geen account/reclame/tracking, optioneel
+  Premium, App Store (JP, v1.6 gecontroleerd) + Google Play, aanbod Premium-code, expliciet geen betaalde
+  掲載/タイアップ/広告, met afmeldregel. Niet nogmaals mailen zonder reactie. Biedt Baby Calendar alleen betaalde opname
+  aan, dan niet ingaan.
 - [ ] **Babyology / Parents Domain** (AU): alleen een contactformulier (babyology.com.au/contact-us/, "story tips: use the
   form above"), geen adres. Formulierkandidaat; eerst de Editorial Standards-pagina lezen.
 - **Afgevallen/niet bruikbaar:** Mum Central (AU; productcoverage via betaalde sponsored-/sampling-campagnes), ELTERN (DE;
