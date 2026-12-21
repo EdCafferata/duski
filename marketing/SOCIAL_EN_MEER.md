@@ -869,3 +869,12 @@ spreekt (nl, en, de, fr, es, it, ja, pt-BR). Alleen gezocht, **niets gemaild**.
   lezen, niet gecontroleerd), Japanse app-reviewsites zoals Appliv (affiliate met betaalde app-promotie).
 - Volgende stap: familie.de mailen; daarna Mother, Baby & Child (na een check van de site) en Baby Calendar (na een check
   van de regels). Verder zoeken in JP (ママリ, コノビー, ninaru) en FR (Parents.fr, Famili).
+
+## 🎯 FOCUS sinds 21 december 2026 (besluit Ed): Japan en Duitsland
+Volgende Duski-mails en -promotie richten zich **eerst op Japan en Duitsland** (veel geboortes + hoge betaalbereidheid,
+UI al in ja/de). Andere markten pas als er in JP/DE deze run niets bruikbaars te vinden is. Openstaande leads:
+- **JP:** ママリ (mamari), コノビー (Conobie), ninaru, en de eerder gevonden formulierkandidaten iPhone Mania, AppBank,
+  Danshi Hack, taisy0 (regels nog nalopen). Baby Calendar is al gemaild (21 dec). Pitch in het Japans, JP-App Store-link.
+- **DE:** Eltern/Wort & Bild (redactieadres zoeken), rund-ums-baby.de (via browser nalopen), Echte Mamas, Netmoms,
+  babyclub.de, Brigitte Mom, Utopia Eltern. familie.de en iTopnews zijn al gemaild. Pitch in het Duits, DE-App Store-link.
+
