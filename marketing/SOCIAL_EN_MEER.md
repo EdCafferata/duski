@@ -914,6 +914,6 @@ Teksten staan in `/Volumes/Backup-Ed/AI/scratch_marketing/<platform>/versturen/`
   `instagram/versturen/duski-instagram-de.md`
 - [x] **Pinterest (DE)** — ✅ **3 pins gepubliceerd 21 december 2026** op het nieuwe openbare bord "Babyschlaf: Einschlafhilfen & Tipps" (account The IT Crowd). Geen nieuw account: Duits bord "Babyschlaf: Einschlafhilfen & Tipps" + 3 pins (afbeeldingen
   uit de Duitse App Store-screenshots v1.6, link naar de DE-App Store). `pinterest/versturen/duski-pinterest-de.md`
-- [ ] **Facebook-pagina (DE)** — nieuwe pagina "Duski – Einschlafgeräusche": intro, beschrijving, 3 posts; alleen op de
+- [x] **Facebook-pagina (DE)** — ✅ 21 dec: pagina "Duski Einschlafgeräusche" https://www.facebook.com/profile.php?id=61597654361106 (icoon, omslag, Duitse bio, website) en welkomstpost geplaatst. Nieuwe pagina "Duski – Einschlafgeräusche": intro, beschrijving, 3 posts; alleen op de
   eigen pagina posten (oudergroepen verbieden zelfpromotie), nooit boosten. `facebook/versturen/duski-facebook-de.md`
 
