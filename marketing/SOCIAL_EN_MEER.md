@@ -844,10 +844,15 @@ spreekt (nl, en, de, fr, es, it, ja, pt-BR). Alleen gezocht, **niets gemaild**.
   30 s voorproef, geen account/reclame/tracking, optioneel Premium (geen prijs genoemd), App Store (DE, v1.6 gecontroleerd
   via de iTunes-lookup) + Google Play, aanbod Premium-code, geen betaalde samenwerking, met afmeldregel. Niet nogmaals
   mailen zonder reactie.
-- [ ] **Mother, Baby & Child** (VAE, Dubai, CPI Media Group; maandblad + motherbabychild.com voor expat-ouders). Colofon van
+- [x] **Mother, Baby & Child** (VAE, Dubai, CPI Media Group; maandblad + motherbabychild.com voor expat-ouders). Colofon van
   de nummers uit 2025: editor **ella.ryan@cpimediagroup.com**, online editor daniel.shepherd@cpimediagroup.com;
   advertenties lopen via aparte sales-adressen. De website had op 21 dec een verlopen TLS-certificaat, dus de actuele
-  colofon/regels zijn nog niet op de site zelf gecontroleerd. Engelstalige pitch met AE-App Store-link.
+  colofon/regels zijn nog niet op de site zelf gecontroleerd. ✅ **Gemaild 21 december 2026** (op verzoek
+  van Ed) naar ella.ryan@cpimediagroup.com (domein heeft Microsoft 365-MX) via het SMTP-script, onderwerp "App suggestion
+  for your readers: Duski, 499 offline sleep sounds for babies (iPhone + Android)". **Eerste contact.** Engelstalige pitch,
+  App Store (AE, v1.6 gecontroleerd via de iTunes-lookup) + Google Play, optioneel Premium (geen prijs genoemd), aanbod
+  Premium-code, geen betaalde samenwerking, met afmeldregel. Bij een bounce: online editor daniel.shepherd@ proberen.
+  Niet nogmaals mailen zonder reactie.
 - [ ] **Baby Calendar / ベビーカレンダー** (JP, "grootste opvoedsite van Japan" volgens eigen zeggen, met jaarlijkse
   "ベビーカレンダーアワード"). Persadres in hun eigen persberichten (feb 2025): **info@baby-calendar.jp**. Nog niet gecontroleerd
   of app-tips welkom zijn of dat opname betaald is (corp.baby-calendar.jp nalopen). Japanse pitch nodig.
