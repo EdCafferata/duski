@@ -878,3 +878,27 @@ UI al in ja/de). Andere markten pas als er in JP/DE deze run niets bruikbaars te
 - **DE:** Eltern/Wort & Bild (redactieadres zoeken), rund-ums-baby.de (via browser nalopen), Echte Mamas, Netmoms,
   babyclub.de, Brigitte Mom, Utopia Eltern. familie.de en iTopnews zijn al gemaild. Pitch in het Duits, DE-App Store-link.
 
+### Run 21 december 2026 (avond) — JP/DE-leads gemaild op verzoek van Ed ("mail de Japanse en Duitse leads ook maar gewoon")
+Alle zes via het SMTP-script, 1-op-1 en gepersonaliseerd (geen bulk), App Store (DE/JP, v1.6) + Google Play, optioneel
+Premium (geen prijs), aanbod Premium-code, expliciet geen betaalde samenwerking/掲載・タイアップ・広告, met afmeldregel.
+**Eerste contact** bij alle zes; niet nogmaals mailen zonder reactie.
+- [x] **ELTERN** (DE, Funke) — **redaktion@eltern.de** (impressum eltern.de, in de browser gelezen). Sie-vorm.
+- [x] **Rund ums Baby** (DE, USMedia GmbH) — **redaktion@rund-ums-baby.de** (impressum). Sie-vorm, ook gericht op hun forum.
+- [x] **Echte Mamas** (DE) — **mamas@echtemamas.de** (impressum; enige adres, ook voor kooperaties — wij vragen geen
+  betaalde samenwerking). Du-vorm.
+- [x] **babyclub.de** (DE, Agilnova GmbH) — **info@babyclub.de** (impressum; geen apart redactieadres). Du-vorm.
+- [x] **AppBank** (JP) — **pressrelease@appbank.net** (eigen pagina "プレスリリース送付先"; "レビュー依頼" verwijst daarheen).
+  Let op: "営業メールの送付はおやめください" geldt voor salesmails; dit is een app-introductie/persbericht.
+- [x] **iPhone Mania** (JP) — **pr-iphone@red-consulting.jp** (persadres op 運営者情報, als afbeelding; site zegt dat
+  opname niet gegarandeerd is en dat gegarandeerde plaatsing via advertenties loopt — daar vragen we niet om).
+- **Afgevallen:**
+  - **ママリ / Mamari** (Connehito): "ママリでの商品の紹介" loopt via sales.mamari.jp (advertenties) → betaald kanaal, niet gemaild.
+  - **コノビー (conobie.jp)** en **ninaru (eversense.co.jp)**: domeinen gaven DNS-fouten → niet bereikbaar.
+  - **Danshi Hack**: contactpagina 404. **taisy0**: alleen een openbaar reactieformulier → geen kanaal.
+  - **Netmoms**: netmoms.de stuurt door naar FOCUS online (opgeheven) → afgevallen.
+  - **Brigitte Mom**: zelfde uitgever als ELTERN (Funke); ELTERN is hun oudermerk → niet apart gemaild.
+  - **Utopia**: duurzaamheidssite; impressum beantwoordt geen productplaatsingsverzoeken en geeft geen kaufberatung → geen match.
+- Volgende JP/DE-leads zoeken: Japanse babyslaap-/oudermedia met een redactie- of persadres (bv. ベビーカレンダー-achtige
+  sites, ikujiradio, kosodate-media), DE: urbia.de (Funke, info@urbia.de — zelfde uitgever als ELTERN, eerst reactie
+  afwachten), familienleben.ch/AT-oudersites.
+
