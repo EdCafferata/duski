@@ -904,7 +904,7 @@ Premium (geen prijs), aanbod Premium-code, expliciet geen betaalde samenwerking/
 
 ### Eigen accounts JP/DE (21 december 2026, op verzoek van Ed) — klaargezet, accounts maakt Ed zelf aan
 Teksten staan in `/Volumes/Backup-Ed/AI/scratch_marketing/<platform>/versturen/` (lokaal, niet in deze repo).
-- [ ] **X (Japan)** — nieuw account @duski_jp: naam, bio, vastgezette post + 5 posts (lengte gecontroleerd op X' dubbele
+- [x] **X (Japan)** — ✅ 21 dec: géén nieuw account; Eds eigen **@Ed_Cafferata** omgebouwd tot "The IT Crowd · Duski 🌙" (bio EN+JA, Duski-icoon + banner, openbaar gemaakt, geboortedatum verborgen) en de Japanse introductiepost vastgezet: https://x.com/Ed_Cafferata/status/2135123021060874543. Oorspronkelijk plan was een nieuw account @duski_jp: naam, bio, vastgezette post + 5 posts (lengte gecontroleerd op X' dubbele
   telling van Japanse tekens). `x/versturen/duski-x-japan.md`
 - [ ] **note.com (Japan)** — gratis account duski_jp: profiel + eerste artikel over witte ruis en de AAP-regel.
   `note/versturen/duski-note-japan.md`
