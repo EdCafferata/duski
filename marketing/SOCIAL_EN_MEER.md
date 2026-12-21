@@ -817,3 +817,39 @@ Eerst de checklist in dit bestand nagelopen: iPhone in Canada stond er nog niet 
   voorproef, geen account/reclame/tracking, optioneel Premium), App Store (GB, v1.6 gecontroleerd via de iTunes-lookup) +
   Google Play, aanbod van een Premium-code of screenshots, geen betaalde samenwerking, met afmeldregel. Niet nogmaals mailen
   zonder reactie.
+
+## Zoekronde 21 december 2026 — markten met veel geboortes én hoge betaalbereidheid (op verzoek van Ed)
+Doel: landen waar veel kinderen worden geboren **en** waar mensen makkelijk voor apps betalen, binnen de talen die Duski
+spreekt (nl, en, de, fr, es, it, ja, pt-BR). Alleen gezocht, **niets gemaild**.
+
+**Marktkeuze** (geboortes 2025 volgens projecties/CIA Factbook; app-uitgaven volgens Appfigures/Statista):
+- **VS** (~3,6 mln geboortes, grootste app-markt ter wereld, $47,6 mld in 2024): al goed bewerkt (Lucie's List, Babylist,
+  Techlicious, The Bump, Sleep Foundation). Blijft de belangrijkste markt.
+- **Japan** (~750.000, zeer hoge uitgaven per gebruiker; ja-UI aanwezig): tot nu toe alleen Apple-blogs geprobeerd, nog
+  geen oudersites → **prioriteit**.
+- **Duitsland** (~710.000, hoge betaalbereidheid; de-UI): alleen Apple-blogs gemaild (iTopnews) → oudersites openen.
+- **VK** (~680.000) en **Frankrijk** (~635.000): VK deels gedaan (MadeForMums, Mother&Baby); Frankrijk alleen iPhoneSoft.
+- **Golfstaten** (Saoedi-Arabië ~565.000 geboortes, VAE; zeer koopkrachtig): geen Arabische UI, dus alleen de grote
+  Engelstalige expat-ouderdoelgroep (Dubai/Abu Dhabi).
+- **Australië** (~290.000, hoge uitgaven, Engels).
+- Bewust **lage prioriteit**: Brazilië/Mexico/India (veel geboortes, maar weinig betaalde abonnementen) en Israël/Korea
+  (geen UI-taal resp. weinig geboortes). China blijft uitgesloten.
+
+**Kandidaten (eerst laatste check, dan mailen):**
+- [ ] **familie.de** (DE, Ströer; grote oudersite met productaanbevelingen van de redactie). Impressum: "Redaktionelle
+  Anfragen richten Sie bitte an: **info@familie.de**". Alleen affiliate-links, advertenties apart (sales); geen
+  zelfpromotie- of AI-verbod gevonden. **Klaar om te mailen** (Duitstalige pitch, de-App Store-link).
+- [ ] **Mother, Baby & Child** (VAE, Dubai, CPI Media Group; maandblad + motherbabychild.com voor expat-ouders). Colofon van
+  de nummers uit 2025: editor **ella.ryan@cpimediagroup.com**, online editor daniel.shepherd@cpimediagroup.com;
+  advertenties lopen via aparte sales-adressen. De website had op 21 dec een verlopen TLS-certificaat, dus de actuele
+  colofon/regels zijn nog niet op de site zelf gecontroleerd. Engelstalige pitch met AE-App Store-link.
+- [ ] **Baby Calendar / ベビーカレンダー** (JP, "grootste opvoedsite van Japan" volgens eigen zeggen, met jaarlijkse
+  "ベビーカレンダーアワード"). Persadres in hun eigen persberichten (feb 2025): **info@baby-calendar.jp**. Nog niet gecontroleerd
+  of app-tips welkom zijn of dat opname betaald is (corp.baby-calendar.jp nalopen). Japanse pitch nodig.
+- [ ] **Babyology / Parents Domain** (AU): alleen een contactformulier (babyology.com.au/contact-us/, "story tips: use the
+  form above"), geen adres. Formulierkandidaat; eerst de Editorial Standards-pagina lezen.
+- **Afgevallen/niet bruikbaar:** Mum Central (AU; productcoverage via betaalde sponsored-/sampling-campagnes), ELTERN (DE;
+  geen redactieadres gevonden), Magicmaman (FR; geen contactpagina gevonden), rund-ums-baby.de (403 voor geautomatiseerd
+  lezen, niet gecontroleerd), Japanse app-reviewsites zoals Appliv (affiliate met betaalde app-promotie).
+- Volgende stap: familie.de mailen; daarna Mother, Baby & Child (na een check van de site) en Baby Calendar (na een check
+  van de regels). Verder zoeken in JP (ママリ, コノビー, ninaru) en FR (Parents.fr, Famili).
