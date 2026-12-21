@@ -906,7 +906,7 @@ Premium (geen prijs), aanbod Premium-code, expliciet geen betaalde samenwerking/
 Teksten staan in `/Volumes/Backup-Ed/AI/scratch_marketing/<platform>/versturen/` (lokaal, niet in deze repo).
 - [x] **X (Japan)** — ✅ 21 dec: géén nieuw account; Eds eigen **@Ed_Cafferata** omgebouwd tot "The IT Crowd · Duski 🌙" (bio EN+JA, Duski-icoon + banner, openbaar gemaakt, geboortedatum verborgen) en de Japanse introductiepost vastgezet: https://x.com/Ed_Cafferata/status/2135123021060874543. Oorspronkelijk plan was een nieuw account @duski_jp: naam, bio, vastgezette post + 5 posts (lengte gecontroleerd op X' dubbele
   telling van Japanse tekens). `x/versturen/duski-x-japan.md`
-- [ ] **note.com (Japan)** — gratis account duski_jp: profiel + eerste artikel over witte ruis en de AAP-regel.
+- [x] **note.com (Japan)** — ✅ 21 dec: account https://note.com/duski_jp (profiel ingevuld) en eerste artikel gepubliceerd: https://note.com/duski_jp/n/ne46dad45c287. Gratis account duski_jp: profiel + eerste artikel over witte ruis en de AAP-regel.
   `note/versturen/duski-note-japan.md`
 - [ ] **Ameba Blog (Japan)** — gratis blog "Duski 開発日記": profiel + eerste (ander) bericht, geen externe advertenties.
   `ameblo/versturen/duski-ameblo-japan.md`
