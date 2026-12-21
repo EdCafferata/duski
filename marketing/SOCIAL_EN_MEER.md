@@ -836,9 +836,14 @@ spreekt (nl, en, de, fr, es, it, ja, pt-BR). Alleen gezocht, **niets gemaild**.
   (geen UI-taal resp. weinig geboortes). China blijft uitgesloten.
 
 **Kandidaten (eerst laatste check, dan mailen):**
-- [ ] **familie.de** (DE, Ströer; grote oudersite met productaanbevelingen van de redactie). Impressum: "Redaktionelle
+- [x] **familie.de** (DE, Ströer; grote oudersite met productaanbevelingen van de redactie). Impressum: "Redaktionelle
   Anfragen richten Sie bitte an: **info@familie.de**". Alleen affiliate-links, advertenties apart (sales); geen
-  zelfpromotie- of AI-verbod gevonden. **Klaar om te mailen** (Duitstalige pitch, de-App Store-link).
+  zelfpromotie- of AI-verbod gevonden. ✅ **Gemaild 21 december 2026** (op verzoek van Ed) via het SMTP-script,
+  onderwerp "App-Tipp für eure Leser: Duski, 499 Einschlafgeräusche für Babys (iPhone + Android)". **Eerste contact.**
+  Duitstalige pitch: 499 geluiden, offline, leeftijdssuggesties, timer en babymodus gratis, eerste geluid per rij gratis +
+  30 s voorproef, geen account/reclame/tracking, optioneel Premium (geen prijs genoemd), App Store (DE, v1.6 gecontroleerd
+  via de iTunes-lookup) + Google Play, aanbod Premium-code, geen betaalde samenwerking, met afmeldregel. Niet nogmaals
+  mailen zonder reactie.
 - [ ] **Mother, Baby & Child** (VAE, Dubai, CPI Media Group; maandblad + motherbabychild.com voor expat-ouders). Colofon van
   de nummers uit 2025: editor **ella.ryan@cpimediagroup.com**, online editor daniel.shepherd@cpimediagroup.com;
   advertenties lopen via aparte sales-adressen. De website had op 21 dec een verlopen TLS-certificaat, dus de actuele
