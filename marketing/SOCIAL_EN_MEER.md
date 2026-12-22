@@ -917,3 +917,20 @@ Teksten staan in `/Volumes/Backup-Ed/AI/scratch_marketing/<platform>/versturen/`
 - [x] **Facebook-pagina (DE)** — ✅ 21 dec: pagina "Duski Einschlafgeräusche" https://www.facebook.com/profile.php?id=61597654361106 (icoon, omslag, Duitse bio, website) en welkomstpost geplaatst. Nieuwe pagina "Duski – Einschlafgeräusche": intro, beschrijving, 3 posts; alleen op de
   eigen pagina posten (oudergroepen verbieden zelfpromotie), nooit boosten. `facebook/versturen/duski-facebook-de.md`
 
+### Run 22 december 2026 (ochtend) — 2 DE-kanalen gemaild (JP: geen bruikbaar adres gevonden)
+Via het SMTP-script, 1-op-1, Duits, DE-App Store (v1.6 live in DE, gecontroleerd via de iTunes-lookup) + Google Play,
+optioneel Premium (geen prijs), aanbod Premium-code, expliciet geen betaalde samenwerking, met afmeldregel. **Eerste
+contact** bij beide; niet nogmaals mailen zonder reactie.
+- [x] **Apotheken Umschau – Familie** (DE, Wort & Bild Verlag; baby-und-familie.de stuurt nu door naar apotheken-umschau.de)
+  — **info@wubv.de**: volgens het impressum "auch für Anfragen an die Redaktion". Sie-vorm, gezondheidstoon (volumebegrenzing,
+  "ersetzt keine ärztliche Beratung"). Onderwerp "Für die Familien-Redaktion: Duski – Einschlafgeräusche-App jetzt auf Deutsch".
+- [x] **mobiFlip.de** (DE, mobiel-/app-blog iOS + Android, René Hesse) — **presse@mobiflip.de** (contactpagina: persberichten
+  naar presse@). Du-vorm, tech-invalshoek (eigen audio-engine, offline, geen tracking, 1.6-preview). Geen verbod gevonden.
+- **Afgevallen / gecheckt:**
+  - **HugKum** (Shogakukan, JP): geen redactie- of persadres; alleen een advertentieportal (adpocket) → betaald, overgeslagen.
+  - **Appliv** (app-liv.jp, JP): "review request" is een promotiedienst (vermoedelijk betaald) → overgeslagen.
+  - **Octoba** (octoba.net, JP Android): site offline (Cloudflare 522) → later opnieuw proberen.
+  - **appgefahren.de**: al gemaild op 17 oktober 2026 → niet opnieuw.
+- Volgende JP-ideeën: Japanse Android-/iPhone-appblogs met een eigen persadres (Octoba als die weer online is, andronavi,
+  blogs met "情報提供"), kosodate-media met 運営者情報 + mailadres.
+
