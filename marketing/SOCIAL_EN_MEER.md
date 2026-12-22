@@ -934,3 +934,15 @@ contact** bij beide; niet nogmaals mailen zonder reactie.
 - Volgende JP-ideeën: Japanse Android-/iPhone-appblogs met een eigen persadres (Octoba als die weer online is, andronavi,
   blogs met "情報提供"), kosodate-media met 運営者情報 + mailadres.
 
+### Run 22 december 2026 (middag, op verzoek van Ed "proceed") — eerste JP-kanaal gemaild
+- [x] **Game-i Topics** (JP, game-i.daa.jp + @game_idaa op X) — **game.idaa.jp+pr@gmail.com**, volgens hun eigen note-artikel
+  "【掲載無料】Game-iで個人開発のスマホゲーム・アプリの情報を掲載しませんか？" (note.com/game_i/n/ne0fd2a7b3c59, bijgewerkt 21 dec 2026).
+  **Gratis** plaatsing voor indie-apps; ook apps die geen game zijn zijn welkom (aanvulling 7 juni 2026); Japanstalige apps krijgen
+  voorrang. Geen verbod op zelfpromotie: de rubriek bestaat juist voor inzendingen van ontwikkelaars. Gemaild op 22 december 2026
+  via het SMTP-script, in het Japans, met de door hen gevraagde velden (naam, maker, JP-App Store + Google Play, site, X
+  @Ed_Cafferata, note duski_jp, v1.6-update, beschrijving, store-screenshots als beeldmateriaal, geen voorkeursdatum), expliciet
+  geen betaalde plaatsing, met afmeldregel. **Eerste contact.** Een tweede inzending mag volgens hen, maar alleen bij een grote update.
+- **Afgevallen:** **アプリゲット / AppGet** (appget.com): is nu een pure game-/gacha-site → past niet bij Duski. **Octoba**: nog steeds
+  offline (522). Bronnenlijsten voor volgende runs: kingmo.jp (lijst van gratis media voor persberichten/reviews), devoch.jp (Japanse
+  sites waar indie-apps gratis vermeld kunnen worden: Devoch, izanami, Tsukutta, 個人dev, Solomaker) — eerst per site de regels checken.
+
