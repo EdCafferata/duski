@@ -191,7 +191,9 @@ edcafferata@icloud.com
   (op verzoek van Ed, ingebouwde browser, bevestiging "Gelukt! Je ontvangt snel een reactie").
   Bijgewerkte tekst: iOS + Android, 499 geluiden, v1.6, gepositioneerd als aanvulling op hun
   eigen Slaaptips+ (geen coaching, alleen geluiden), antwoordadres the-it-crowd@cafferata.info,
-  aanbod Premium-code, geen betaalde samenwerking. Historie: formulier eerder ingevuld (17 september
+  aanbod Premium-code, geen betaalde samenwerking. **Afgewezen 23 december 2026:** vriendelijk
+  antwoord, maar hun eigen app heeft ook white noise; bedankt, niet opnieuw benaderen.
+  Historie: formulier eerder ingevuld (17 september
   2026, via Claude's ingebouwde browser: naam/e-mail/bericht staan klaar op
   slaaptipsvoorbabys.nl/contact/ met de positionerings-tekst t.o.v. Slaaptips+),
   **niet verzonden** — dit is Claude's eigen geïsoleerde browserpane, niet Eds
