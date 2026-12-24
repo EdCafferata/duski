@@ -16,7 +16,7 @@ Rond oud en nieuw is het dagenlang onrustig op straat. Een gelijkmatig achtergro
 minder op te laten vallen, zodat je kleintje (en jij) wat makkelijker doorslaapt.
 
 Duski heeft 499 rustige geluiden: regen, bruine ruis, ventilator, zee en nog veel meer. Alles wordt live op je telefoon
-gemaakt, dus het werkt ook zonder internet. En met de babymodus blijft het volume binnen een veilige grens.
+gemaakt, dus het werkt ook zonder internet. En in de babymodus zit een vaste bovengrens op het volume.
 
 Geen account, geen advertenties.
 📱 iPhone: https://apps.apple.com/app/id6806373286
@@ -30,6 +30,22 @@ Fireworks outside, sleep inside. 🎆
 A steady background sound can make sudden bangs stand out less. Duski has 499 calm sounds (rain, brown noise, fan,
 ocean…), generated live on your phone and fully offline, with a baby mode that caps the volume. No account, no ads.
 iPhone: https://apps.apple.com/app/id6806373286 · Android: https://play.google.com/store/apps/details?id=info.cafferata.duski
+
+## Social post DE (Duitsland is focusland; Silvester)
+
+Draußen knallt's, drinnen wird geschlafen. 🎆🌙
+
+Rund um Silvester ist es oft tagelang unruhig. Ein gleichmäßiges Hintergrundgeräusch kann dafür sorgen, dass einzelne
+Knaller weniger auffallen.
+
+Duski hat 499 ruhige Geräusche: Regen, braunes Rauschen, Ventilator, Wellen und viele mehr. Alles wird live auf dem Handy
+erzeugt und funktioniert deshalb auch ohne Internet. Im Babymodus ist die Lautstärke nach oben begrenzt.
+
+Kein Konto, keine Werbung.
+📱 iPhone: https://apps.apple.com/de/app/id6806373286
+🤖 Android: https://play.google.com/store/apps/details?id=info.cafferata.duski&hl=de
+
+#silvester #feuerwerk #babyschlaf #weissesrauschen #einschlafen #duski
 
 ## 10-s Shorts/TikTok-concept
 

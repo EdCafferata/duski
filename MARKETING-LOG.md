@@ -113,3 +113,6 @@
 
 ## 20 dec 2026 (inbox-run ~21:2x)
 - **Oud en nieuw / vuurwerk (draft)**: `marketing/OUD-EN-NIEUW-VUURWERK.md` bevat een NL- en een EN-post (met beide store-links), een Shorts-concept van 10 s en één DM-zin. Bedoeld voor 27 tot 31 dec. Zonder medische claims. Niets gepubliceerd.
+
+## 24 dec 2026 (inbox-run 15:18)
+- **Vuurwerkpost ook in het Duits (draft)**: DE-versie voor Silvester toegevoegd aan `marketing/OUD-EN-NIEUW-VUURWERK.md`, met beide store-links. In de NL-post "veilige grens" vervangen door "vaste bovengrens" (geen veiligheidsclaim). Niets gepubliceerd.
