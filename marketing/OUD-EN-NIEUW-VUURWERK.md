@@ -47,6 +47,23 @@ Kein Konto, keine Werbung.
 
 #silvester #feuerwerk #babyschlaf #weissesrauschen #einschlafen #duski
 
+## Social post JA (Japan is focusland; 年末年始の帰省)
+
+In Japan hoort vuurwerk niet bij de jaarwisseling, maar reizen gezinnen dan massaal naar (groot)ouders (帰省). De invalshoek
+is daarom slapen op een andere plek, niet vuurwerk. Moment: 27 dec tot 3 jan. Native check gewenst.
+
+年末年始の帰省、いつもと違う部屋で寝かしつけ。🌙
+
+Duskiは、雨音、ブラウンノイズ、扇風機、波の音など499種類の音をスマホの中でその場で生成するアプリです。
+インターネットにつながらない場所でも使えるので、移動中や帰省先でも、いつもと同じ音を流せます。
+赤ちゃんモードでは音量に上限があります。
+
+アカウント登録なし、広告なし。各列の最初の音は無料、ほかの音は30秒試聴できます。
+📱 iPhone: https://apps.apple.com/jp/app/id6806373286
+🤖 Android: https://play.google.com/store/apps/details?id=info.cafferata.duski&hl=ja
+
+#帰省 #年末年始 #寝かしつけ #ホワイトノイズ #赤ちゃんのいる生活 #duski
+
 ## 10-s Shorts/TikTok-concept
 
 1. (0–3 s) Donkere babykamer, buiten flitsen en een gedempte knal. Tekst: *"Oud en nieuw, dag 3…"*
@@ -61,4 +78,5 @@ Audio: opnemen uit de app-engine (zoals de eerdere Shorts), vuurwerk alleen als 
 ## Ed doet dit
 
 - [ ] Kiezen of en waar de post komt (IG, FB, LinkedIn), plaatsen rond 27 of 28 dec
+- [ ] JA-post laten nalezen en kiezen waar hij komt (X, note.com, Ameba)
 - [ ] Shorts-clip opnemen (of overslaan)

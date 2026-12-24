@@ -116,3 +116,6 @@
 
 ## 24 dec 2026 (inbox-run 15:18)
 - **Vuurwerkpost ook in het Duits (draft)**: DE-versie voor Silvester toegevoegd aan `marketing/OUD-EN-NIEUW-VUURWERK.md`, met beide store-links. In de NL-post "veilige grens" vervangen door "vaste bovengrens" (geen veiligheidsclaim). Niets gepubliceerd.
+
+## 24 dec 2026 (inbox-run 22:18)
+- **Japanse jaarwisselingspost (draft)**: JA-versie toegevoegd aan `marketing/OUD-EN-NIEUW-VUURWERK.md`, met beide store-links. Invalshoek is 帰省 (familiebezoek), niet vuurwerk. Zonder medische claims, native check gewenst. Niets gepubliceerd.
