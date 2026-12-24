@@ -946,3 +946,25 @@ contact** bij beide; niet nogmaals mailen zonder reactie.
   offline (522). Bronnenlijsten voor volgende runs: kingmo.jp (lijst van gratis media voor persberichten/reviews), devoch.jp (Japanse
   sites waar indie-apps gratis vermeld kunnen worden: Devoch, izanami, Tsukutta, 個人dev, Solomaker) — eerst per site de regels checken.
 
+
+### Run 24 december 2026 — 2 DE-kanalen + ゴリミー (JP) gemaild
+Alle drie via het SMTP-script, 1-op-1, App Store (DE/JP, v1.6 gecontroleerd via de iTunes-lookup) + Google Play, optioneel
+Premium (geen prijs), aanbod Premium-code, expliciet geen betaalde samenwerking, met afmeldregel. **Eerste contact** bij alle
+drie; niet nogmaals mailen zonder reactie.
+- [x] **Netpapa** (DE, vadermagazine sinds 2013, Mario Förster) — **post@netpapa.de** (impressum en leitlinien: ook het adres
+  voor aanvragen). Du-vorm, invalshoek "Digitaler Familienalltag". Geen verbod op tips of AI-content gevonden; de leitlinien
+  noemen eigen tests en redactionele productaanbevelingen.
+- [x] **Caschys Blog** (DE, stadt-bremerhaven.de, Carsten Knobloch) — **carsten.knobloch@gmail.com** (impressum: "Tipps,
+  Vorschlägen, Testgeräten" direct naar dit adres). Du-vorm, tech-invalshoek (audio-engine, offline, 1.6-preview).
+- [x] **ゴリミー / gori.me** (JP, Apple-blog, ca. 1 mln pageviews/maand) — **info@gori.me** (contactpagina: mail mag, formulier heeft
+  de voorkeur). Neemt reviewverzoeken aan; een geleverd product wordt als "提供品" vermeld en betaalde artikelen als "PR". In
+  de mail staat dat die vermelding prima is en dat we geen PR-artikel vragen.
+- **Nieuwe kandidaten voor een volgende run:** **Daddylicious** (DE, vadermagazine met rubriek "Apps & Digitales";
+  redactie info@daddylicious.de; kai@ is voor betaalde advertorials, niet gebruiken), **papa.de** (DE, redaktion@papa.de,
+  rubriek Baby/Schlaf), **SmartDroid** (DE, Android-blog, adres in het impressum), **familienleben.ch** (CH,
+  redaktion@familienleben.ch). Regels per site nog nalopen.
+- **Alleen een formulier (Ed vult zelf in):** **すまほん!! / smhn.info** (JP) neemt reviewverzoeken en persberichten aan via
+  https://smhn.info/contact ("レビューの依頼"). **Devoch** (devoch.jp, JP): plaatsing vraagt een account; regels nog niet gelezen.
+- **Afgevallen:** **AppMatch** (JP): alleen betaald (indie-plan 9.800 yen), gratis plaatsing expliciet uitgesloten.
+  **Appliv**: de reviewaanvraagpagina geeft nu een 404. **Octoba**: nog steeds offline (522).
+- Social: geen nieuwe post. Instagram-posts 2 en 3 (DE) staan nog klaar in `scratch_marketing/instagram/versturen/`.
