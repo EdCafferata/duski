@@ -968,3 +968,33 @@ drie; niet nogmaals mailen zonder reactie.
 - **Afgevallen:** **AppMatch** (JP): alleen betaald (indie-plan 9.800 yen), gratis plaatsing expliciet uitgesloten.
   **Appliv**: de reviewaanvraagpagina geeft nu een 404. **Octoba**: nog steeds offline (522).
 - Social: geen nieuwe post. Instagram-posts 2 en 3 (DE) staan nog klaar in `scratch_marketing/instagram/versturen/`.
+
+### Run 25 december 2026 — Daddylicious (DE) en familienleben.ch (CH) gemaild, JP-formulieren voorbereid
+Beide via het SMTP-script, 1-op-1, Duits, App Store (DE/CH, v1.6 gecontroleerd via de iTunes-lookup) + Google Play (1.6 staat
+live volgens "Neuerungen"), optioneel Premium (geen prijs), aanbod Premium-code, expliciet geen betaalde samenwerking, met
+afmeldregel. **Eerste contact**; niet nogmaals mailen zonder reactie.
+- [x] **Daddylicious** (DE, vadermagazine, Kai Bösel) — **info@daddylicious.de** (impressum). Ihr-vorm, invalshoek rubriek "Apps &
+  Digitales". Geen verbod gezien op impressum, über-uns en werbung; kai@ is voor advertenties en niet gebruikt.
+- [x] **familienleben.ch** (CH, Relevanto GmbH) — **redaktion@familienleben.ch** (impressum). Ihr-vorm, Zwitserse spelling, verwijst
+  naar hun artikel over vuurwerk met oud en nieuw. Geen verbod gezien op impressum en über-uns; AGB niet gelezen.
+- ⚠️ **Google Play-beschrijving is verouderd:** de vermelding noemt in DE, JA, NL en EN nog **29 geluiden**, terwijl de app er 499
+  heeft (gezien 25 dec). Eerst aanpassen in Play Console, daarna Android-kanalen benaderen.
+- [ ] **SmartDroid** (DE, Android-blog, Denny Fischer) — dennyfischer (at) smartdroid.de (impressum) of het formulier
+  https://www.smartdroid.de/tipp-senden/. Bewust uitgesteld tot de Play-beschrijving klopt.
+- [ ] **papa.de** (DE, Michael Schöttler) — redaktion@papa.de, rubriek Baby/Schlaf. Regels nog nalopen, volgende run.
+- [ ] 🏆 **アプリみっけ！** (JP, https://appmikke.com/publish) — voorbereid, wacht op verzending door Ed. Gewone plaatsing gratis (PR
+  is een aparte betaalde optie, niet kiezen); iOS + Android, app moet Japans zijn; controle duurt max. 3 dagen, daarna ook
+  X/Instagram/Threads. Invullen:
+  - App Store: https://apps.apple.com/jp/app/id6806373286
+  - Google Play: https://play.google.com/store/apps/details?id=info.cafferata.duski
+  - Website: https://cafferata.info
+  - Tekst (native check gewenst): 「赤ちゃんの寝かしつけや、大人の入眠に使える睡眠音アプリです。雨音、ブラウンノイズ、扇風機、胎内音など499種類の音を
+    スマホの中でその場で生成するので、オフラインでも使えます。赤ちゃんモードでは音量に上限があり、スリープタイマーも付いています。各列の最初の音は無料、
+    ほかの音は30秒試聴できます。アカウント登録なし、広告なし。」
+- [ ] **APPBASE** (JP, https://app.fivenine-design.com/submit) — formulier, wacht op Ed. Gratis, alleen iPhone/iPad met Japanse
+  versie; plaatsing op zijn vroegst na 90 dagen. Alleen de JP-App Store-link, naam en e-mail nodig; dezelfde tekst kan erbij.
+- **Bron voor volgende runs:** https://appmikke.com/developers/free-listing-sites (vergelijking van 13 Japanse plaatsingssites, nov.
+  2026). Verder o.a. AppVillage, izanami, IDEAVALU en 個人dev: vragen een account, dus alleen via Ed; regels nog niet gelezen.
+- **Afgevallen:** **AppLibrary** (laatste artikelen uit 2019, bedrijven betalen) en **AppLink** (nieuws uit 2019, tarief onbekend).
+  **アプリ学園** (appgaku.com): alleen een formulier en schrijft bewust grappend; recente activiteit onduidelijk.
+- Social: niets gepost. De Silvester- en 帰省-posts in `OUD-EN-NIEUW-VUURWERK.md` zijn bedoeld voor 27 dec t/m 3 jan en wachten op Ed.
