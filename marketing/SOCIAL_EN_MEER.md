@@ -979,6 +979,7 @@ afmeldregel. **Eerste contact**; niet nogmaals mailen zonder reactie.
   naar hun artikel over vuurwerk met oud en nieuw. Geen verbod gezien op impressum en über-uns; AGB niet gelezen.
 - ⚠️ **Google Play-beschrijving is verouderd:** de vermelding noemt in DE, JA, NL en EN nog **29 geluiden**, terwijl de app er 499
   heeft (gezien 25 dec). Eerst aanpassen in Play Console, daarna Android-kanalen benaderen.
+  ✅ 25 dec: nieuwe beschrijving (499 geluiden, privacyblok, 9 talen) ingediend bij Google; wacht op goedkeuring. Pas als hij live is, SmartDroid mailen.
 - [ ] **SmartDroid** (DE, Android-blog, Denny Fischer) — dennyfischer (at) smartdroid.de (impressum) of het formulier
   https://www.smartdroid.de/tipp-senden/. Bewust uitgesteld tot de Play-beschrijving klopt.
 - [ ] **papa.de** (DE, Michael Schöttler) — redaktion@papa.de, rubriek Baby/Schlaf. Regels nog nalopen, volgende run.
