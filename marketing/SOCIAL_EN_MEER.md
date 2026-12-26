@@ -980,10 +980,10 @@ afmeldregel. **Eerste contact**; niet nogmaals mailen zonder reactie.
 - ⚠️ **Google Play-beschrijving is verouderd:** de vermelding noemt in DE, JA, NL en EN nog **29 geluiden**, terwijl de app er 499
   heeft (gezien 25 dec). Eerst aanpassen in Play Console, daarna Android-kanalen benaderen.
   ✅ 25 dec: nieuwe beschrijving (499 geluiden, privacyblok, 9 talen) ingediend bij Google; wacht op goedkeuring. Pas als hij live is, SmartDroid mailen.
-- [ ] **SmartDroid** (DE, Android-blog, Denny Fischer) — dennyfischer (at) smartdroid.de (impressum) of het formulier
+- [x] **SmartDroid** ✅ gemaild 26 dec, zie de run hieronder (DE, Android-blog, Denny Fischer) — dennyfischer (at) smartdroid.de (impressum) of het formulier
   https://www.smartdroid.de/tipp-senden/. Bewust uitgesteld tot de Play-beschrijving klopt.
-- [ ] **papa.de** (DE, Michael Schöttler) — redaktion@papa.de, rubriek Baby/Schlaf. Regels nog nalopen, volgende run.
-- [ ] 🏆 **アプリみっけ！** (JP, https://appmikke.com/publish) — voorbereid, wacht op verzending door Ed. Gewone plaatsing gratis (PR
+- [x] **papa.de** ✅ gemaild 26 dec, zie de run hieronder (DE, Michael Schöttler) — redaktion@papa.de, rubriek Baby/Schlaf. Regels nog nalopen, volgende run.
+- [ ] 🏆 **アプリみっけ！** (JP, https://appmikke.com/publish) — ⚠️ 26 dec: site in onderhoud (verhuizing), later proberen. Voorbereid, wacht op verzending door Ed. Gewone plaatsing gratis (PR
   is een aparte betaalde optie, niet kiezen); iOS + Android, app moet Japans zijn; controle duurt max. 3 dagen, daarna ook
   X/Instagram/Threads. Invullen:
   - App Store: https://apps.apple.com/jp/app/id6806373286
@@ -999,3 +999,19 @@ afmeldregel. **Eerste contact**; niet nogmaals mailen zonder reactie.
 - **Afgevallen:** **AppLibrary** (laatste artikelen uit 2019, bedrijven betalen) en **AppLink** (nieuws uit 2019, tarief onbekend).
   **アプリ学園** (appgaku.com): alleen een formulier en schrijft bewust grappend; recente activiteit onduidelijk.
 - Social: niets gepost. De Silvester- en 帰省-posts in `OUD-EN-NIEUW-VUURWERK.md` zijn bedoeld voor 27 dec t/m 3 jan en wachten op Ed.
+
+### Run 26 december 2026 — papa.de en SmartDroid (DE) gemaild
+Beide via het SMTP-script, 1-op-1, Duits, du-vorm, DE-App Store (v1.6 gecontroleerd via de iTunes-lookup) + Google Play, optioneel
+Premium (geen prijs), aanbod Premium-code, expliciet geen betaalde samenwerking, met afmeldregel. **Eerste contact**; niet
+nogmaals mailen zonder reactie.
+- ✅ **De nieuwe Play-beschrijving staat live** (26 dec gecontroleerd in DE en JA: 499 geluiden, 29 komt niet meer voor).
+  Android-kanalen mogen dus weer.
+- [x] **papa.de** (DE, vadersite sinds 2016, Michael Schöttler) — **redaktion@papa.de** (impressum). Invalshoek: rubriek Baby/Schlaf.
+  AGB nagelezen op reclame: het verbod geldt voor forumberichten van gebruikers, dus **niet in het forum posten**.
+- [x] **SmartDroid** (DE, Android-blog, Denny Fischer) — **kontakt@smartdroid.de** (pagina "Tipps / Kontakt", vraagt om tips en
+  testaanbod; er is geen formulier meer). Invalshoek: alle klanken live op het toestel gemaakt, offline, 1.6-preview.
+- **Afgevallen:** **Kindaling** (DE, kindaling.de/magazin): het artikel over Einschlafgeräusche draait om één aanbieder (Jolma
+  Collective), vermoedelijk een samenwerking → niet gemaild. **babyartikel.de, Rossmann, dm en Weleda**: magazines van winkels of merken.
+- **JP:** drie zoekopdrachten, geen nieuw oudermedium of appblog met een redactie- of persadres gevonden. **アプリみっけ！** is in
+  onderhoud; daardoor is ook hun lijst met 13 plaatsingssites nu niet te lezen. Volgende run opnieuw proberen.
+- Social: niets gepost. De Silvester- en 帰省-posts (`OUD-EN-NIEUW-VUURWERK.md`, 27 dec t/m 3 jan) wachten op Ed.
