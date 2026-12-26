@@ -1,4 +1,10 @@
-# Duski: oud en nieuw / vuurwerk (DRAFT, niets gepubliceerd)
+# Duski: oud en nieuw / vuurwerk
+
+**Status 26 dec 2026 (akkoord van Ed voor DE en JA):**
+- **DE:** ingepland op de Facebook-pagina "Duski Einschlafgeräusche" voor **27 dec 19:49**, openbaar, niet gepromoot.
+- **JA:** staat klaar in de Ameba-editor (ameblo.jp/duski-jp), **nog niet gepubliceerd**: de browser laat de publicatie-popup alleen
+  na Eds eigen klik toe (投稿する → カバーなしで投稿する). Tekst niet nagelezen door een moedertaalspreker.
+- **NL en EN:** niet geplaatst, geen akkoord gevraagd.
 
 Gemaakt door de inbox-run van 20 dec 2026. Het moment is **27 tot 31 dec**: in NL en BE knalt het vuurwerk al dagen
 voor de jaarwisseling, en ouders zoeken dan naar manieren om de baby te laten doorslapen. Ed beslist of en waar dit
