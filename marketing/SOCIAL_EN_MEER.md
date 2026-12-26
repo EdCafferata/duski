@@ -1008,6 +1008,8 @@ nogmaals mailen zonder reactie.
   Android-kanalen mogen dus weer.
 - [x] **papa.de** (DE, vadersite sinds 2016, Michael Schöttler) — **redaktion@papa.de** (impressum). Invalshoek: rubriek Baby/Schlaf.
   AGB nagelezen op reclame: het verbod geldt voor forumberichten van gebruikers, dus **niet in het forum posten**.
+  **Antwoord 26 dec: afgewezen.** Schrijft alleen betaalde artikelen (400 euro netto); een Premium-code telt niet als honorarium. Niet
+  opnieuw mailen.
 - [x] **SmartDroid** (DE, Android-blog, Denny Fischer) — **kontakt@smartdroid.de** (pagina "Tipps / Kontakt", vraagt om tips en
   testaanbod; er is geen formulier meer). Invalshoek: alle klanken live op het toestel gemaakt, offline, 1.6-preview.
 - **Afgevallen:** **Kindaling** (DE, kindaling.de/magazin): het artikel over Einschlafgeräusche draait om één aanbieder (Jolma
