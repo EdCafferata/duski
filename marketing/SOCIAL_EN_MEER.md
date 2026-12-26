@@ -983,7 +983,7 @@ afmeldregel. **Eerste contact**; niet nogmaals mailen zonder reactie.
 - [x] **SmartDroid** ✅ gemaild 26 dec, zie de run hieronder (DE, Android-blog, Denny Fischer) — dennyfischer (at) smartdroid.de (impressum) of het formulier
   https://www.smartdroid.de/tipp-senden/. Bewust uitgesteld tot de Play-beschrijving klopt.
 - [x] **papa.de** ✅ gemaild 26 dec, zie de run hieronder (DE, Michael Schöttler) — redaktion@papa.de, rubriek Baby/Schlaf. Regels nog nalopen, volgende run.
-- [ ] 🏆 **アプリみっけ！** (JP, https://appmikke.com/publish) — ⚠️ 26 dec: site in onderhoud (verhuizing), later proberen. Voorbereid, wacht op verzending door Ed. Gewone plaatsing gratis (PR
+- ⛔ **アプリみっけ！** (JP, https://appmikke.com/publish) — **AFGEVALLEN 26 dec: plaatsing kost nu 280 yen**, dus niet meer invullen. Oude notitie: voorbereid, wacht op verzending door Ed. Gewone plaatsing gratis (PR
   is een aparte betaalde optie, niet kiezen); iOS + Android, app moet Japans zijn; controle duurt max. 3 dagen, daarna ook
   X/Instagram/Threads. Invullen:
   - App Store: https://apps.apple.com/jp/app/id6806373286
@@ -1017,3 +1017,16 @@ nogmaals mailen zonder reactie.
 - **JP:** drie zoekopdrachten, geen nieuw oudermedium of appblog met een redactie- of persadres gevonden. **アプリみっけ！** is in
   onderhoud; daardoor is ook hun lijst met 13 plaatsingssites nu niet te lezen. Volgende run opnieuw proberen.
 - Social: niets gepost. De Silvester- en 帰省-posts (`OUD-EN-NIEUW-VUURWERK.md`, 27 dec t/m 3 jan) wachten op Ed.
+
+### Run 26 december 2026 (middag, op verzoek van Ed "proceed") — eerste drie Japanse oudermedia via hun persadres gemaild
+Alle drie vragen op hun eigen site om persberichten per mail; plaatsing is niet gegarandeerd. 1-op-1 via het SMTP-script, in het
+Japans, JP-App Store + Google Play (ja), geen prijs, aanbod Premium-code, expliciet geen 広告・タイアップ, met afmeldregel. **Eerste
+contact**; niet nogmaals mailen of naar plaatsing vragen.
+- [x] 🏆 **ママスタセレクト** (JP, groot moedermedium, Interspace) — **info@mamastar.jp** (pagina 情報提供窓口). Invalshoek: 年末年始の帰省.
+- [x] **おはママ** (JP, Argano) — **contact@argano.co.jp** (ohamama.jp/press/). Laatste artikelen november 2026.
+- [x] **元気ママ応援プロジェクト** (JP) — **press@genki-mama.com** (genki-mama.com/contact-page). Zij beantwoorden geen vragen over plaatsing.
+- **Kandidaat:** **パピマミ** (papimami.jp, heeft een pagina 広告掲載・プレスリリース窓口): gaf een 403, adres en regels in de browser nalopen.
+- **Bewust niet gemaild:** **famitasu** (gaat over postnatale depressie, klein bereik, app-promotie past daar niet goed) en **4yuuu**
+  (alleen een advertentieadres gezien).
+- **Afgevallen:** **アプリみっけ！** (nu 280 yen) en **Applogy** (laatste berichten uit 2013). Uit hun lijst van 13 sites blijven gratis
+  over, maar met account (dus via Ed): AppVillage, izanami, DevCircle, IDEAVALU. APPBASE heeft alleen een formulier nodig.
