@@ -1030,3 +1030,22 @@ contact**; niet nogmaals mailen of naar plaatsing vragen.
   (alleen een advertentieadres gezien).
 - **Afgevallen:** **アプリみっけ！** (nu 280 yen) en **Applogy** (laatste berichten uit 2013). Uit hun lijst van 13 sites blijven gratis
   over, maar met account (dus via Ed): AppVillage, izanami, DevCircle, IDEAVALU. APPBASE heeft alleen een formulier nodig.
+
+### Run 27 december 2026 — cozre (JP), Leben & erziehen en Apfelpage (DE) gemaild
+Alle drie via het SMTP-script, 1-op-1, App Store (v1.6 gecontroleerd via de iTunes-lookup) + Google Play, optioneel Premium (geen
+prijs), aanbod Premium-code, expliciet geen betaalde samenwerking, met afmeldregel. **Eerste contact**; niet nogmaals mailen zonder
+reactie.
+- [x] **cozre / コズレ子育てマガジン** (JP; noemt zelf 3 miljoen gebruikers per maand) — **info@cozre.jp** (feature.cozre.jp/press:
+  vraagt om productinformatie per mail, plaatsing niet gegarandeerd). In het Japans. Het verbod op commercieel gebruik in de
+  利用規約 gaat over gebruik van het platform zelf: **dus geen account aanmaken om daar te posten**.
+- [x] **Leben & erziehen** (DE, Junior Medien, Hamburg) — **info@junior-medien.de** (impressum; geen apart redactieadres,
+  s.pulkowski@ is voor advertenties). Invalshoek: hun artikel over de voor- en nadelen van witte ruis voor baby's.
+- [x] **Apfelpage** (DE, Apple-blog) — **support@apfelpage.de** (pagina "Kontakt / Tipp geben"). redaktion@wakeup-media.de
+  bewust niet gebruikt ("KEINE Presseverteiler"); content@wakeup-media.de is voor sponsoring.
+- **Kandidaten:** **babelli.de** (info@babelli.de; heeft een eigen app en cursussen, dus eerst kijken of Duski daarmee
+  concurreert) en **hallo-eltern.de** (info@hallo-eltern.de; de "Redaktionelle Leitlinien" nog lezen).
+- **Afgevallen:** **kidsgo.de** (Presse-Newsticker wordt betaald aangeboden, 169 euro) en **ReseMom** (JP: releases komen via
+  PR TIMES e.d.; verder alleen een formulier gezien).
+- **Niet te beoordelen:** **papimami.jp** (weer een 403), **mamatenna.jp** en **liliput-lounge.de** (niet bereikbaar).
+  **vaterfreuden.de**: niet verder nagelopen.
+- Social: niets gepost.
