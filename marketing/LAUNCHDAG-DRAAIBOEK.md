@@ -10,7 +10,7 @@ hieronder verwijst naar drafts die al klaarstaan. **Status 26 sep 03:15: WAITING
 > antwoorden kan de routine niet zien, dus daar is niet nagemaild).
 
 ## 0. Trigger — hoe weten we dat hij live is?
-ASC-API (Admin-key `5R3497VHF5`, issuer `69a6de7f-…`), app-id **6806373286**:
+ASC-API (Admin-key `5R3497VHF5`, issuer in `~/.appstoreconnect/issuer_id`), app-id **6806373286**:
 `GET /v1/apps/6806373286/appStoreVersions?limit=1` → `appStoreState`.
 - **Let op:** `releaseType` staat op **AFTER_APPROVAL** (gecheckt 26 sep) → hij gaat **automatisch live** zodra Apple
   goedkeurt, ook midden in de nacht/het weekend. De routine moet dus zelf fase 1 oppakken bij de eerstvolgende run.
