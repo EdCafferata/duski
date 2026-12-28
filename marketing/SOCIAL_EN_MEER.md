@@ -1049,3 +1049,23 @@ reactie.
 - **Niet te beoordelen:** **papimami.jp** (weer een 403), **mamatenna.jp** en **liliput-lounge.de** (niet bereikbaar).
   **vaterfreuden.de**: niet verder nagelopen.
 - Social: niets gepost.
+
+### Run 28 december 2026 — mamagirl (JP), babelli en Papammunity (DE) gemaild
+Alle drie via het SMTP-script, 1-op-1, App Store (v1.6 gecontroleerd via de iTunes-lookup) + Google Play, optioneel Premium (geen
+prijs), aanbod Premium-code, expliciet geen betaalde samenwerking, met afmeldregel. **Eerste contact**; niet nogmaals mailen zonder
+reactie.
+- [x] **mamagirl** (JP, DONUTS) — **pr@mamagirl.jp** (mamagirl.jp/special/mamagirl-contact: vraagt om nieuwsberichten per mail,
+  plaatsing niet gegarandeerd). In het Japans.
+- [x] **babelli.de** (DE, fabulabs GmbH) — **info@babelli.de** (impressum). Invalshoek: hun artikel over wit geruis (volume en
+  duur). Ze hebben een zwangerschapsapp, een slaapcursus en een eigen playlist, maar geen vergelijkbare geluidenapp gezien.
+  Geen verbod gezien in de Richtlinien. patrick@fabulabs.net is voor betaalde samenwerking en niet gebruikt.
+- [x] **Papammunity** (DE, vader-/ouderblog, Richard Wenner) — **hi@papammunity.de** (contactpagina). Invalshoek: Produkttests.
+  Geen verbod gezien op impressum, contact- en samenwerkingspagina.
+- **Kandidaat:** **saita** (JP, 40+) — pr@saita-puls.com (persadres in de footer); zelfde uitgever als ママスタセレクト (gemaild 26 dec),
+  dus eerst een reactie daar afwachten. Invalshoek: slaap van volwassenen. Content policy nog lezen.
+- **Kandidaat:** **hallo-eltern.de** — geen verbod gezien in de Leitlinien, maar alleen het algemene adres van Ippen. Lage prioriteit.
+- **Kandidaten, nog nalopen:** **Stadt Land Mama** (adres afgeschermd in de broncode), **swissmom.ch** (CH, contactpagina),
+  **KidsLife** (DE, mvs@kidslife-magazin.de), **ベビカム** (JP, site in onderhoud).
+- **Afgevallen:** **elternleben.de** (impressum wijst ongevraagde reclame af), **kufura** (410, bestaat niet meer).
+- **Alleen een formulier gezien:** トモニテ, こそだてハック (dicht t/m 3 januari).
+- Social: niets gepost.
