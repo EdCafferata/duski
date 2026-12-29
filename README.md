@@ -9,11 +9,10 @@
 
 ## Functies
 
-- 🎚️ **Geluidenkiezer** — losse geluiden met eigen volumeslider, gegroepeerd per categorie (één geluid tegelijk actief, kiezen wisselt automatisch):
-  - **Ruis** — wit, roze, bruin, grijs en blauw
-  - **Natuur** — regen, golven, wind, kampvuur, kabbelende beek
-  - **Lichaam & baby** — hartslag, baarmoedergeluiden, ademhaling, sussen (shhh), föhn
-  - **Overige** — klankschaal, ventilator, trein, tikkende klok, vliegtuigcabine, autorijden, en eigen arrangementen geïnspireerd op rechtenvrije klassieke stukken (Bach, Pachelbel, Satie, Debussy)
+- 🎚️ **499 geluiden in 12 rijen** — ruis, regen, water, wind & weer, natuur & dieren, vuur, lichaam & baby, huis & apparaten, reizen, tonen & meditatie, muziek (eigen arrangementen van rechtenvrije stukken) en mixen. Eén geluid tegelijk actief, met volumeslider
+- 🔎 **Zoeken en favorieten** — zoek op naam in alle talen; lang indrukken bewaart een geluid als favoriet
+- ✨ **Voor jou** — een gratis mix die past bij de gekozen leeftijd
+- 🎧 **Gratis proberen** — het eerste geluid van elke rij is gratis, elk ander geluid kun je 30 seconden beluisteren
 - 👶 **Leeftijdsgroepen** — onboarding kiest tussen Baby/Kind/Tiener/Volwassene/Oudere; content en een veilige volumelimiet passen zich automatisch aan
 - ⏱️ **Sleeptimer** — 15 tot 90 minuten, dooft geleidelijk uit in de laatste 30 seconden
 - 🌌 **Screensaver-kiezer** — eigen SwiftUI/emoji-animaties per categorie (sterrenhemel, schaapjes tellen, kaarsvlam, wolkendek, en meer)
@@ -22,7 +21,7 @@
 
 ## Vereisten
 
-- iOS 26.4 of nieuwer
+- iOS 18.0 of nieuwer
 - iPhone en iPad
 
 ## Zelf bouwen
