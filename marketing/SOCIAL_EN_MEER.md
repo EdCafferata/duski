@@ -1064,8 +1064,25 @@ reactie.
 - **Kandidaat:** **saita** (JP, 40+) — pr@saita-puls.com (persadres in de footer); zelfde uitgever als ママスタセレクト (gemaild 26 dec),
   dus eerst een reactie daar afwachten. Invalshoek: slaap van volwassenen. Content policy nog lezen.
 - **Kandidaat:** **hallo-eltern.de** — geen verbod gezien in de Leitlinien, maar alleen het algemene adres van Ippen. Lage prioriteit.
-- **Kandidaten, nog nalopen:** **Stadt Land Mama** (adres afgeschermd in de broncode), **swissmom.ch** (CH, contactpagina),
+- **Kandidaten (✅ nagelopen 29 dec, zie de run hieronder; alleen ベビカム staat nog open):** **Stadt Land Mama** (adres afgeschermd in de broncode), **swissmom.ch** (CH, contactpagina),
   **KidsLife** (DE, mvs@kidslife-magazin.de), **ベビカム** (JP, site in onderhoud).
 - **Afgevallen:** **elternleben.de** (impressum wijst ongevraagde reclame af), **kufura** (410, bestaat niet meer).
 - **Alleen een formulier gezien:** トモニテ, こそだてハック (dicht t/m 3 januari).
 - Social: niets gepost.
+
+### Run 29 december 2026 — CoRRiENTE (JP), Stadt Land Mama en KidsLife (DE) gemaild
+Alle drie via het SMTP-script, 1-op-1, App Store (JP/DE, v1.6 gecontroleerd via de iTunes-lookup) + Google Play, optioneel Premium
+(geen prijs), aanbod Premium-code, expliciet geen betaalde samenwerking, met afmeldregel. **Eerste contact**; niet nogmaals mailen
+zonder reactie.
+- [x] **CoRRiENTE** (JP, Apple-/gadgetnieuws, schrijft ook over apps) — **corriente.top.pressrelease@gmail.com** (contactpagina:
+  adres alleen voor persberichten). In het Japans, als nieuwsbericht over 1.6. **Reviews van nieuwe apps zijn daar een betaalde
+  advertentievorm** (corriente.jp/advertisement): dus nooit om een review vragen.
+- [x] **Stadt Land Mama** (DE, Lisa Harmann & Katharina Nachtsheim; noemt zelf ca. 2 mln pageviews/maand) —
+  **info@stadtlandmama.de** (contactpagina). Ihr-vorm. Ze stellen producten voor die bij hen passen, maar samenwerkingen hebben ook
+  prijzen en kant-en-klare teksten weigeren ze. Komt er een prijsopgave terug: niet op ingaan.
+- [x] **KidsLife** (DE, ouderblog, Martina Voigt-Schmid) — **mvs@kidslife-magazin.de** (contactpagina). Sie-vorm, invalshoek
+  rubriek "KidsLife Produkttest". Geen verbod gezien op contact-, impressum- en über-uns-pagina.
+- **Afgevallen:** **swissmom.ch** (geen redactie meer, contact niet mogelijk) en **isuta** (JP, gesloten sinds 30 november 2025).
+- **Kandidaten, nog nalopen:** **マイナビ子育て** (JP, kosodate.mynavi.jp/pages/contact), **Touch Lab** (JP, touchlab.jp/about),
+  **wireltern.ch** (CH, nu niet bereikbaar).
+- Social: niets gepost. Instagram-posts 2 en 3 (DE) staan nog klaar in `scratch_marketing/instagram/versturen/`.
