@@ -1102,3 +1102,14 @@ reactie.
 - **Geen e-mailadres gevonden:** **マイナビ子育て** en **happy-note.com** (JP). **Niet bereikbaar:** **wireltern.ch**.
   **ベビカム**: nog in onderhoud.
 - Social: niets gepost.
+
+### Run 30 december 2026 (middag, op verzoek van Ed "proceed") — Einer schreit immer (AT) gemaild
+- [x] **Einer schreit immer** (AT, tweelingblog) — **einerschreitimmer@gmx.at** (pagina Mediadaten/Kooperationen: "Redaktionelle
+  Anfragen" zijn welkom op dit adres). Via het SMTP-script, in het Duits, AT-App Store (v1.6) + Google Play, aanbod Premium-code, met
+  afmeldregel. De mail zegt dat er geen budget is voor betaalde samenwerking; ze testen producten, maar verkopen ook reclame. Komt er een
+  prijsopgave terug: niet op ingaan. **Eerste contact**; niet nogmaals mailen zonder reactie.
+- **Les voor volgende pitches:** ゴリミー schreef op 23 dec (gori.me/apps/iphone-app-news/174148/) dat ze 5-6 app-pitches per dag krijgen,
+  bijna allemaal met een AI-achtige standaardtekst, en iphone-ticker.de ruim 100 per dag. Dus: korter, concreter, geen lof over artikelen
+  en alleen verwijzen naar iets wat echt bij Duski past.
+- **Alleen een formulier:** **Mac OTAKARA** en **赤ママWeb** (JP). **Appliv**: reviewpagina nog steeds 404. **andronavi**: niet bereikbaar.
+- **Rechtzetting:** de Silvesterpost (DE) en de 帰省-post (JA) wachten niet meer op Ed; zie de status bovenaan `OUD-EN-NIEUW-VUURWERK.md`.
