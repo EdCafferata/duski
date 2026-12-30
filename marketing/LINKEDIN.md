@@ -21,6 +21,24 @@
 <!-- Nieuwste bovenaan. Elke entry: datum, welke app, status (klaargezet/
      gepost), de tekst zelf. -->
 
+## 2026-12-30 — Duski
+**Status:** klaargezet in composer (nog niet verzonden door Ed) — ingebouwde browser van de Claude-app, ingelogd als in/ed-cafferata. Beurt via rotatie: Duski laatst op 9 dec (Dicom Viewer 16 dec, Riskonacci 23 dec). Invalshoek: vuurwerk rond oud en nieuw plus v1.6. Tijdgebonden: plaatsen op 30 of 31 dec, daarna past de tekst niet meer.
+
+Buiten knalt het vuurwerk al dagen, binnen probeer je een kind in slaap te krijgen. Veel ouders kennen die laatste week van december.
+
+Een gelijkmatig achtergrondgeluid kan helpen om losse knallen minder te laten opvallen. Daarvoor zitten er in Duski, mijn app met slaapgeluiden, onder meer ruis, regen en golven. De geluiden worden op je eigen telefoon gemaakt, dus ook zonder internet. In de babystand heeft het volume een bovengrens.
+
+Sinds versie 1.6, vorige week uitgekomen, is het eerste geluid van elke rij gratis: twaalf in totaal. De andere kun je eerst 30 seconden beluisteren. Zo hoor je zelf wat werkt voordat je iets beslist. Premium probeer je daarna 30 dagen gratis.
+
+Geen account, geen reclame.
+
+👉 iOS: https://apps.apple.com/nl/app/duski-by-the-it-crowd/id6806373286
+👉 Android: https://play.google.com/store/apps/details?id=info.cafferata.duski
+
+Een rustige jaarwisseling gewenst!
+
+#indiedev #buildinpublic #babyslaap
+
 ## 2026-12-09 — Duski
 **Status:** gepost door Ed op 9 dec 2026 (vanuit de composer in Chrome). Eerst klaargezet in de ingebouwde browser, ingelogd als linkedin.com/in/ed-cafferata/ (het juiste account). Invalshoek: v1.5 (499 geluiden, zoeken, favorieten) plus de ASO-refresh van de store-teksten van 7 dec.
 
