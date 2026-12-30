@@ -1113,3 +1113,46 @@ reactie.
   en alleen verwijzen naar iets wat echt bij Duski past.
 - **Alleen een formulier:** **Mac OTAKARA** en **赤ママWeb** (JP). **Appliv**: reviewpagina nog steeds 404. **andronavi**: niet bereikbaar.
 - **Rechtzetting:** de Silvesterpost (DE) en de 帰省-post (JA) wachten niet meer op Ed; zie de status bovenaan `OUD-EN-NIEUW-VUURWERK.md`.
+
+### Zoekronde Japan, 30 december 2026 (op verzoek van Ed) — Jetstream gemaild, 3 redacties klaar voor 5 januari
+Ruim 50 Japanse sites nagelopen. Adressen komen van de sites zelf. Drie mails wachten bewust: rond de jaarwisseling zijn Japanse
+kantoren meestal dicht en verdwijnt een persbericht snel in de stapel.
+- [x] **Jetstream** (JP, Android-/gadgetblog van 石井 順, noemt zelf 2,45 mln pageviews in april 2025) — **info@jetstream.blog**
+  (about-pagina: 情報提供 en productreviews welkom; linkverkoop niet). Gemaild 30 dec. **Eerste contact**; niet nogmaals mailen.
+- [ ] **テクノエッジ / TechnoEdge** (JP, technieuws) — **pr@techno-edge.net** ("プレスリリース送付先" op de bedrijfspagina). **Mailen vanaf
+  5 januari 2027.**
+- [ ] **Pouch** (JP, vrouwen 25-34, lifestyle) — **press@youpouch.com** (persadres op de contactpagina). **Mailen vanaf 5 januari 2027.**
+- [ ] **ヨガジャーナルオンライン** (JP, yoga/ontspanning) — **press@yogajournal.jp** (knop "プレスリリースはこちら"; plaatsing niet
+  gegarandeerd). **Mailen vanaf 5 januari 2027**; invalshoek: slaap van volwassenen, geen medische claims.
+
+**Gezamenlijke basistekst** (vervang [NAAM] en [HAAK]; vóór verzending versie en links controleren):
+
+> [NAAM] 編集部 御中
+>
+> はじめまして。オランダの個人開発者、Ed Cafferataと申します。睡眠音アプリ「Duski」のご案内です。
+>
+> [HAAK]
+>
+> ・スリープタイマー、音量に上限のある赤ちゃんモード
+> ・アカウント登録なし、広告なし
+> ・ダウンロード無料。各列の最初の音は無料、ほかの音は30秒試聴できます(全音の利用は任意のPremium)
+>
+> App Store: https://apps.apple.com/jp/app/id6806373286
+> Google Play: https://play.google.com/store/apps/details?id=info.cafferata.duski&hl=ja
+>
+> お試しいただける場合は、Premiumのコードをお送りします。有料の広告掲載やタイアップのお願いではありません。
+> 今後のご案内が不要でしたら、その旨をご返信ください。以後ご連絡いたしません。
+>
+> Ed Cafferata / The IT Crowd(オランダ) https://cafferata.info
+
+- HAAK TechnoEdge: 雨音やブラウンノイズ、扇風機など499種類の音を、録音の再生ではなくスマートフォンの中でその場で生成します。通信なしで動作します。
+- HAAK Pouch: 雨音、波の音、扇風機など499種類の音から、眠る前に流す音を選べます。オフラインで使えるので、旅行先でも同じ音を流せます。
+- HAAK Yoga Journal: 雨音、波の音、ブラウンノイズなど499種類の音を、眠る前やくつろぐ時間に流せます。オフラインで使えます。
+
+**Kandidaten:** **ロケットニュース24** (press@rocketnews24.com; zelfde uitgever als Pouch, dus eerst een reactie daar afwachten),
+**マイナビニュース**, **マイナビウーマン** en **ITmedia Mobile / ねとらぼ** (nemen persberichten per mail aan, maar het adres was niet uit de
+pagina te halen: in de browser nakijken), **ハレルヤ** (press@halleluja.jp; algemeen nieuws, lage prioriteit, recente activiteit niet nagegaan).
+**Afgevallen:** **ネタとぴ** (gestopt op 31 maart 2026), **どれみふぁひろば** (alleen kinderentertainment), **Chiik!** (info@ is voor
+advertenties en interviews), **つくるログ** (sluit buitenlandse makers uit), **アプゲー** (neemt niets meer aan).
+**Alleen via Ed (account nodig):** **アプリ宣伝部** (app-senden.com, gratis plaatsing van indie-apps, 475 apps); regels nog niet gelezen.
+**Bron voor volgende runs:** https://linkdesk.tools/markets/jp (42 Japanse plaatsingssites met kosten en voorwaarden).
