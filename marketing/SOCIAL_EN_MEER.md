@@ -1154,5 +1154,7 @@ kantoren meestal dicht en verdwijnt een persbericht snel in de stapel.
 pagina te halen: in de browser nakijken), **ハレルヤ** (press@halleluja.jp; algemeen nieuws, lage prioriteit, recente activiteit niet nagegaan).
 **Afgevallen:** **ネタとぴ** (gestopt op 31 maart 2026), **どれみふぁひろば** (alleen kinderentertainment), **Chiik!** (info@ is voor
 advertenties en interviews), **つくるログ** (sluit buitenlandse makers uit), **アプゲー** (neemt niets meer aan).
-**Alleen via Ed (account nodig):** **アプリ宣伝部** (app-senden.com, gratis plaatsing van indie-apps, 475 apps); regels nog niet gelezen.
+**Gestopt op verzoek van Ed (30 dec):** **アプリ宣伝部** (app-senden.com, gratis plaatsing van indie-apps, 476 apps). Ed registreerde zich twee
+keer, maar de bevestigingsmail kwam niet aan: hun server maakte geen contact met onze mailserver. Niet opnieuw voorstellen, tenzij Ed
+erom vraagt. Komt de mail alsnog, dan ligt alles klaar in `scratch_marketing/app-senden/versturen/` (lokaal). Regels gelezen: geen verbod gezien.
 **Bron voor volgende runs:** https://linkdesk.tools/markets/jp (42 Japanse plaatsingssites met kosten en voorwaarden).
