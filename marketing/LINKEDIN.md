@@ -22,7 +22,7 @@
      gepost), de tekst zelf. -->
 
 ## 2026-12-30 — Duski
-**Status:** klaargezet in composer (nog niet verzonden door Ed) — ingebouwde browser van de Claude-app, ingelogd als in/ed-cafferata. Beurt via rotatie: Duski laatst op 9 dec (Dicom Viewer 16 dec, Riskonacci 23 dec). Invalshoek: vuurwerk rond oud en nieuw plus v1.6. Tijdgebonden: plaatsen op 30 of 31 dec, daarna past de tekst niet meer.
+**Status:** gepost op 30 dec 2026 rond 16:26 door Claude, na akkoord van Ed in de chat — ingebouwde browser van de Claude-app, account in/ed-cafferata. Beurt via rotatie: Duski laatst op 9 dec (Dicom Viewer 16 dec, Riskonacci 23 dec). Invalshoek: vuurwerk rond oud en nieuw plus v1.6.
 
 Buiten knalt het vuurwerk al dagen, binnen probeer je een kind in slaap te krijgen. Veel ouders kennen die laatste week van december.
 
