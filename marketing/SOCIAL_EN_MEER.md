@@ -1086,3 +1086,19 @@ zonder reactie.
 - **Kandidaten, nog nalopen:** **マイナビ子育て** (JP, kosodate.mynavi.jp/pages/contact), **Touch Lab** (JP, touchlab.jp/about),
   **wireltern.ch** (CH, nu niet bereikbaar).
 - Social: niets gepost. Instagram-posts 2 en 3 (DE) staan nog klaar in `scratch_marketing/instagram/versturen/`.
+
+### Run 30 december 2026 — Touch Lab (JP) en Fratz&Co (AT) gemaild
+Beide via het SMTP-script, 1-op-1, App Store (JP/AT, v1.6 gecontroleerd via de iTunes-lookup) + Google Play, optioneel Premium (geen
+prijs), aanbod Premium-code, expliciet geen betaalde samenwerking, met afmeldregel. **Eerste contact**; niet nogmaals mailen zonder
+reactie.
+- [x] **Touch Lab** (JP, Apple-/Tesla-blog van Nakimo, sinds 2007) — **nakimo@gmail.com** (touchlab.jp/about: ook voor
+  "情報提供"). In het Japans. Geen verbod gezien op de about-pagina en in het advertentiebeleid; een gekregen product wordt bij het
+  artikel vermeld, en de mail zegt dat dit prima is.
+- [x] **Fratz&Co / fratz.at** (AT, familiemagazine, timepublishing) — **redaktion@timepub.at** (impressum). In het Duits, Sie-vorm.
+  Geen verbod gezien in het impressum. sales@fratz.at is voor advertenties en niet gebruikt.
+- **Kandidaat:** **Einer schreit immer** (AT, tweelingblog, blog@einerschreitimmer.com; heeft een pagina Mediadaten/Kooperationen, dus
+  eerst nagaan of tips onbetaald kunnen).
+- **Afgevallen:** **Väterzeit** (zelfde uitgever als kidsgo, dat een betaalde Presse-Newsticker heeft).
+- **Geen e-mailadres gevonden:** **マイナビ子育て** en **happy-note.com** (JP). **Niet bereikbaar:** **wireltern.ch**.
+  **ベビカム**: nog in onderhoud.
+- Social: niets gepost.
