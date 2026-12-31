@@ -1161,3 +1161,20 @@ onze mailserver.
   lezen, link niet openen). Wel mail: meld Ed dat hij op de link kan klikken, de link is 24 uur geldig. Geen mail: meld dat en stop ermee.
   Tekst en beeld liggen lokaal klaar in `scratch_marketing/app-senden/versturen/`.
 **Bron voor volgende runs:** https://linkdesk.tools/markets/jp (42 Japanse plaatsingssites met kosten en voorwaarden).
+
+### Run 31 december 2026 — Dad's Life (AT/DE) en PCtipp (CH) gemaild
+Beide via het SMTP-script, 1-op-1, Duits, App Store (AT/CH, v1.6 gecontroleerd via de iTunes-lookup) + Google Play, optioneel Premium
+(geen prijs), aanbod Premium-code, expliciet geen betaalde samenwerking, met afmeldregel. **Eerste contact**; niet nogmaals mailen
+zonder reactie.
+- [x] **Dad's Life** (AT/DE, vadersite, dadslife.at) — **kooperation@dadslife.at** (contactpagina: ook voor "Produkthinweise"). Ihr-vorm.
+  Productvoorstellen zijn volgens hun kooperationspagina welkom en een vermelding in een Ratgeber is niet te koop. De pakketten
+  (vanaf € 1.690) zijn dat wel: komt er een prijsopgave terug, niet op ingaan.
+- [x] **PCtipp** (CH, computertijdschrift) — **redaktion@pctipp.ch** (contactpagina). Sie-vorm, Zwitserse spelling, invalshoek rubriek
+  "Smartphone & Apps". Geen verbod gezien op de contact-/impressumpagina; AGB niet gelezen.
+- **Afgevallen:** **Sir Apfelot** en **Macerkopf** (impressum wijst ongevraagde reclame af), **familiii** (AT, gericht op 3-14 jaar).
+- **Niet te beoordelen:** **rund-ums-baby.de** (403). **vaterfreuden.de**: geen redactieadres gevonden.
+- **JP:** twee zoekopdrachten, geen nieuw kanaal. Kantoren zijn rond de jaarwisseling meestal dicht; de drie klaargezette redacties
+  volgen vanaf 5 januari.
+- **アプリ宣伝部 (app-senden):** de mailcontrole van vandaag is **niet gedaan**; de geplande run mag Eds mailbox niet lezen. Ed kan zelf
+  zoeken op afzender app-senden. Staat er niets, dan stoppen we ermee.
+- Social: niets gepost.
