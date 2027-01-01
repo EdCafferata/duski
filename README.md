@@ -34,6 +34,6 @@ open Duski.xcodeproj
 
 ## Status
 
-🟢 **Live in de App Store** sinds 27 november 2026 (nu v1.6 — 499 geluiden in 12 rijen, het eerste geluid van elke rij gratis en 30 seconden proberen bij elk vergrendeld geluid). Het abonnement (StoreKit 2, 30 dagen gratis proefperiode) is actief. Download: **[apps.apple.com/nl/app/id6806373286](https://apps.apple.com/nl/app/id6806373286)**.
+🟢 **Live in de App Store** sinds 27 november 2026 (nu v1.6 — 499 geluiden in 12 rijen, het eerste geluid van elke rij gratis en 30 seconden proberen bij elk vergrendeld geluid). Versie 1.6.1 (tekstcorrectie: 84 kant-en-klare mixen in plaats van "onbeperkt mixen") is op 1 januari 2027 ingediend en wacht op beoordeling. Het abonnement (StoreKit 2, 30 dagen gratis proefperiode) is actief. Download: **[apps.apple.com/nl/app/id6806373286](https://apps.apple.com/nl/app/id6806373286)**.
 
 Zie `onderzoek/00_PRODUCTCONCEPT.md` in deze repo voor het volledige productconcept en de onderliggende research.
