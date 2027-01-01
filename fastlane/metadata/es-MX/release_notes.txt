@@ -1,3 +1,3 @@
-Novedades de la 1.6:
-• El primer sonido de cada fila ahora es gratis: 12 sonidos gratis, uno de cada fila.
-• Escucha primero: cada sonido bloqueado tiene un botón para probarlo durante 30 segundos.
+Novedades de la 1.6.1:
+• Información más clara sobre Premium: obtienes los 499 sonidos, incluidas 84 mezclas ya preparadas.
+• Descripción actualizada en el App Store.

@@ -27,7 +27,7 @@ struct PremiumView: View {
                         .font(.system(.title, design: .rounded, weight: .bold))
                         .multilineTextAlignment(.center)
 
-                    Text("Bruine ruis, golven, kampvuur, baarmoedergeluiden, sussen en 5 klassieke stukken.")
+                    Text("Bruine ruis, onweer, een spinnende kat, de nachttrein en klassieke stukken.")
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
                         .multilineTextAlignment(.center)

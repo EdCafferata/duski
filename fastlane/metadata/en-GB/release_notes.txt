@@ -1,3 +1,3 @@
-New in 1.6:
-• The first sound in every row is now free: 12 free sounds, one from each row.
-• Listen first: every locked sound has a button to try it for 30 seconds.
+New in 1.6.1:
+• Clearer information about Premium: you get all 499 sounds, including 84 ready-made mixes.
+• Updated App Store description.

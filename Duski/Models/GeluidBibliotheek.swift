@@ -1,6 +1,6 @@
 import Foundation
 
-/// Eén losse, mixbare geluidslaag uit geluiden.json (#8). `isPremium` bepaalt of
+/// Eén geluid of kant-en-klare mix uit geluiden.json (#8). `isPremium` bepaalt of
 /// het abonnement nodig is; gratis is het eerste geluid van elke rij
 /// (plus altijd de "Voor jou"-mix).
 struct GeluidOptie: Identifiable, Hashable {
@@ -27,6 +27,8 @@ struct GeluidRij: Identifiable {
 enum GeluidBibliotheek {
     static let rijen: [GeluidRij] = laad()
     static let alleOpties: [GeluidOptie] = rijen.flatMap(\.opties)
+    /// Aantal kant-en-klare mixen (de rij "Mixen").
+    static let aantalMixen = rijen.first { $0.id == "mixen" }?.opties.count ?? 0
     private static let index: [String: GeluidOptie] = Dictionary(alleOpties.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
 
     static func optie(id: String) -> GeluidOptie? { index[id] }

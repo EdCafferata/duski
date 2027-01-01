@@ -12,6 +12,11 @@ final class VoorJouMixTests: XCTestCase {
         }
     }
 
+    /// Premium-scherm, App Store-tekst en releasenotities noemen 84 kant-en-klare mixen.
+    func testAantalKantEnKlareMixen() {
+        XCTAssertEqual(GeluidBibliotheek.aantalMixen, 84)
+    }
+
     func testOuderenKrijgenKlassiek() {
         XCTAssertTrue(VoorJouMix.voor(.oudere).laagIDs.contains("clairdelune"))
     }

@@ -22,6 +22,23 @@ final class SmokeUITests: XCTestCase {
         XCTAssertTrue(app.staticTexts["Sleeptimer"].waitForExistence(timeout: 15) || app.swipeUpAndFind("Sleeptimer"))
         XCTAssertTrue(app.buttons["Altijd aan"].exists || app.swipeUpAndFind("Altijd aan", button: true))
     }
+
+    /// Het Premium-scherm belooft alleen wat de app kan: kant-en-klare mixen, niet zelf mengen.
+    func testPremiumNoemtKantEnKlareMixen() {
+        let app = XCUIApplication()
+        app.launchArguments += ["-duski-leeftijdsgroep", "volwassene", "-AppleLanguages", "(nl)"]
+        app.launch()
+        let knop = app.buttons["Premium"].firstMatch
+        XCTAssertTrue(knop.waitForExistence(timeout: 15))
+        knop.tap()
+        XCTAssertTrue(app.staticTexts["84 kant-en-klare mixen"].waitForExistence(timeout: 10))
+        XCTAssertFalse(app.staticTexts["Onbeperkt mixen"].exists)
+        // Golven en kampvuur zijn gratis; de Premium-tekst mag ze niet als extra noemen.
+        XCTAssertTrue(app.staticTexts["Bruine ruis, onweer, een spinnende kat, de nachttrein en klassieke stukken."].exists)
+        let beeld = XCTAttachment(screenshot: app.screenshot())
+        beeld.name = "premium"; beeld.lifetime = .keepAlways
+        add(beeld)
+    }
 }
 
 private extension XCUIApplication {

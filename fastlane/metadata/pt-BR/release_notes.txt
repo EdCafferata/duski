@@ -1,3 +1,3 @@
-Novidades da 1.6:
-• O primeiro som de cada fileira agora é grátis: 12 sons grátis, um de cada fileira.
-• Ouça primeiro: cada som bloqueado tem um botão para experimentá-lo por 30 segundos.
+Novidades da 1.6.1:
+• Informações mais claras sobre o Premium: você recebe todos os 499 sons, incluindo 84 misturas prontas.
+• Descrição atualizada na App Store.

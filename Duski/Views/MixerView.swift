@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// Hoofdscherm: kies losse geluidslagen en mix ze, elk met een eigen volume —
+/// Hoofdscherm: kies één geluid of een kant-en-klare mix, met eigen volume —
 /// zelfde interactiepatroon als de meeste succesvolle slaap-apps (Noisli,
 /// BetterSleep; zie onderzoek/02_muziek_en_geluidscategorieen.md).
 struct MixerView: View {
