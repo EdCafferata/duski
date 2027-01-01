@@ -1178,3 +1178,20 @@ zonder reactie.
 - **アプリ宣伝部 (app-senden):** de mailcontrole van vandaag is **niet gedaan**; de geplande run mag Eds mailbox niet lezen. Ed kan zelf
   zoeken op afzender app-senden. Staat er niets, dan stoppen we ermee.
 - Social: niets gepost.
+
+### Run 1 januari 2027 — netzwelt en iPhoneBlog.de (DE) gemaild
+Beide via het SMTP-script, 1-op-1, Duits, kort gehouden (les van 30 dec), DE-App Store (v1.6 gecontroleerd via de iTunes-lookup) + Google
+Play, optioneel Premium (geen prijs), aanbod Premium-code, expliciet geen betaalde plaatsing, met afmeldregel. **Eerste contact**; niet
+nogmaals mailen zonder reactie.
+- [x] **netzwelt** (DE, technieuws, Hamburg) — **aktuell@netzwelt.de** (impressum: "Newsvorschläge und Pressemitteilungen empfangen wir
+  gerne"). Sie-vorm. Ze zeggen niet of een bericht is aangekomen, dus nooit navragen.
+- [x] **iPhoneBlog.de** (DE, Alexander Olma) — **info@iphoneblog.de** (impressum: neemt software-testmuster en promocodes aan, zonder
+  recht op een bespreking). Du-vorm. Reclame kan daar alleen via een betaald weeksponsorschap: niet op ingaan.
+- **Kandidaat:** **Große Köpfe** (DE, ouderblog, alu@grossekoepfe.de): staat open voor Kooperationen en Anfragen, ook over babyproducten;
+  eerst nagaan of tips onbetaald kunnen.
+- **Afgevallen:** **hebammenblog.de** (producten alleen via geboekte advertorials), **babykindundmeer.de** (leeft van Produktplatzierungen),
+  **GoogleWatchBlog** (gaat over Google, past niet), **berlinmittemom** (advertorials, geen adres gevonden).
+- **Niet verder nagelopen:** **schwanger.at** (kontakt@fokuskind.com, uitgever met eigen apps en advertentieverkoop), **nextpit.de** (geen
+  redactieadres gezien). **android-user.de**: 403.
+- **JP:** bewust niets gedaan; TechnoEdge, Pouch en Yoga Journal Online volgen vanaf 5 januari.
+- Social: niets gepost.
