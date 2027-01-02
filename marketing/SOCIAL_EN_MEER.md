@@ -1195,3 +1195,19 @@ nogmaals mailen zonder reactie.
   redactieadres gezien). **android-user.de**: 403.
 - **JP:** bewust niets gedaan; TechnoEdge, Pouch en Yoga Journal Online volgen vanaf 5 januari.
 - Social: niets gepost.
+
+### Run 2 januari 2027 — Basic Tutorials (DE) gemaild
+- [x] **Basic Tutorials** (DE, techblog sinds 2012, basic-tutorials.de) — **pr@basic-tutorials.de** (impressum: adres voor
+  persberichten). Via het SMTP-script, in het Duits, ihr-vorm, DE-App Store (v1.6 gecontroleerd via de iTunes-lookup) + Google Play,
+  optioneel Premium (geen prijs), aanbod Premium-code, expliciet geen betaalde plaatsing, met afmeldregel. Invalshoek: hun overzicht
+  "Die besten Baby-Apps für iOS und Android" (2021) noemt geen app voor slaapgeluiden. Betaalde artikelen krijgen daar "Werbung" in de
+  titel: komt er een prijsopgave terug, niet op ingaan. **Eerste contact**; niet nogmaals mailen zonder reactie.
+- ⚠️ **mobiFlip** (al gemaild, zie boven) vraagt op de contactpagina dat AI-assistenten zich bekendmaken: "[KI-Anfrage]" in het onderwerp
+  en het AI-systeem plus opdrachtgever bovenaan de mail. App-tips gaan alleen naar app@mobiflip.de, geen herhaalde inzendingen. Houd
+  je daaraan als er ooit een reden is om weer te mailen.
+- **Uitgesteld:** **Große Köpfe** (DE, alu@grossekoepfe.de): open voor Kooperationen en Anfragen, maar de productartikelen die ik zag
+  staan onder "Werbung". Lage prioriteit.
+- **Kandidaat, regels nog nalopen:** **Mutterinstinkte** (DE, info@mutterinstinkte.de).
+- **Niet te beoordelen:** **techbook.de** (403).
+- **JP:** één zoekopdracht, geen nieuw kanaal. TechnoEdge, Pouch en Yoga Journal Online volgen vanaf 5 januari.
+- Social: niets gepost.
